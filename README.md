@@ -9,6 +9,7 @@ Les dossiers d’analyse de Mesurande, un cabinet d’études de données imagin
 | `aurevoise` | centres de radiologie | Combien nous coûtent les rendez-vous manqués ? |
 | `sauvelande` | jardinerie en ligne | Trois chiffres d’affaires : lequel est le bon ? |
 | `donavive` | association | Deux fichiers de donateurs à réunir : combien de personnes ? |
+| `cyclovoise` | association d’usagers du vélo | Rouler est-il plus dangereux ? |
 
 Dans chaque dossier de client : `demande` (les messages du client, à lire dans l’ordre) et `donnees` (les fichiers reçus).
 
@@ -21,4 +22,4 @@ Les corrigés de chaque mission sont sur une branche à part du dépôt, dans un
 3. Chargez la base de Sauvelande dans MySQL : `mysql -u root -p --commands -e "source sauvelande/donnees/sauvelande.sql"`.
 4. Lancez `uv run verifier.py` : chaque ligne doit afficher « OK ».
 
-Toutes les personnes et toutes les entreprises de ces dossiers sont imaginaires, et leurs données sont fabriquées pour l’exercice.
+Toutes les personnes et toutes les entreprises de ces dossiers sont imaginaires. Leurs données sont fabriquées pour l’exercice, sauf celles de Cyclovoise, publiques et réelles : voir `cyclovoise/SOURCE.md`.

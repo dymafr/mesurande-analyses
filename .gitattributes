@@ -1,1 +1,2 @@
 donavive/donnees/*.csv -text
+cyclovoise/donnees/** -text

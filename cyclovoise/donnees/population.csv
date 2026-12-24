@@ -1,0 +1,881 @@
+annee,territoire,age,population
+2005,Hauts-de-Seine,0 à 4 ans,110084
+2005,Hauts-de-Seine,5 à 9 ans,95287
+2005,Hauts-de-Seine,10 à 14 ans,86968
+2005,Hauts-de-Seine,15 à 19 ans,86882
+2005,Hauts-de-Seine,20 à 24 ans,100114
+2005,Hauts-de-Seine,25 à 29 ans,119330
+2005,Hauts-de-Seine,30 à 34 ans,138560
+2005,Hauts-de-Seine,35 à 39 ans,123854
+2005,Hauts-de-Seine,40 à 44 ans,111687
+2005,Hauts-de-Seine,45 à 49 ans,99092
+2005,Hauts-de-Seine,50 à 54 ans,95214
+2005,Hauts-de-Seine,55 à 59 ans,90952
+2005,Hauts-de-Seine,60 à 64 ans,59410
+2005,Hauts-de-Seine,65 à 69 ans,49531
+2005,Hauts-de-Seine,70 à 74 ans,49396
+2005,Hauts-de-Seine,75 à 79 ans,43785
+2005,Hauts-de-Seine,80 à 84 ans,35362
+2005,Hauts-de-Seine,85 à 89 ans,12882
+2005,Hauts-de-Seine,90 à 94 ans,8946
+2005,Hauts-de-Seine,95 ans et plus,2770
+2005,France métropolitaine,0 à 4 ans,3774381
+2005,France métropolitaine,5 à 9 ans,3712794
+2005,France métropolitaine,10 à 14 ans,3752631
+2005,France métropolitaine,15 à 19 ans,4005183
+2005,France métropolitaine,20 à 24 ans,3920198
+2005,France métropolitaine,25 à 29 ans,3717071
+2005,France métropolitaine,30 à 34 ans,4283627
+2005,France métropolitaine,35 à 39 ans,4332367
+2005,France métropolitaine,40 à 44 ans,4378436
+2005,France métropolitaine,45 à 49 ans,4230774
+2005,France métropolitaine,50 à 54 ans,4185003
+2005,France métropolitaine,55 à 59 ans,3919816
+2005,France métropolitaine,60 à 64 ans,2683983
+2005,France métropolitaine,65 à 69 ans,2599991
+2005,France métropolitaine,70 à 74 ans,2544332
+2005,France métropolitaine,75 à 79 ans,2164892
+2005,France métropolitaine,80 à 84 ans,1682667
+2005,France métropolitaine,85 à 89 ans,571607
+2005,France métropolitaine,90 à 94 ans,397132
+2005,France métropolitaine,95 ans et plus,106379
+2006,Hauts-de-Seine,0 à 4 ans,109803
+2006,Hauts-de-Seine,5 à 9 ans,98075
+2006,Hauts-de-Seine,10 à 14 ans,88148
+2006,Hauts-de-Seine,15 à 19 ans,87764
+2006,Hauts-de-Seine,20 à 24 ans,100845
+2006,Hauts-de-Seine,25 à 29 ans,126538
+2006,Hauts-de-Seine,30 à 34 ans,135115
+2006,Hauts-de-Seine,35 à 39 ans,122430
+2006,Hauts-de-Seine,40 à 44 ans,113256
+2006,Hauts-de-Seine,45 à 49 ans,100688
+2006,Hauts-de-Seine,50 à 54 ans,93800
+2006,Hauts-de-Seine,55 à 59 ans,95208
+2006,Hauts-de-Seine,60 à 64 ans,60405
+2006,Hauts-de-Seine,65 à 69 ans,49845
+2006,Hauts-de-Seine,70 à 74 ans,48227
+2006,Hauts-de-Seine,75 à 79 ans,44505
+2006,Hauts-de-Seine,80 à 84 ans,34914
+2006,Hauts-de-Seine,85 à 89 ans,15752
+2006,Hauts-de-Seine,90 à 94 ans,8012
+2006,Hauts-de-Seine,95 ans et plus,2770
+2006,France métropolitaine,0 à 4 ans,3762487
+2006,France métropolitaine,5 à 9 ans,3772607
+2006,France métropolitaine,10 à 14 ans,3723653
+2006,France métropolitaine,15 à 19 ans,4021654
+2006,France métropolitaine,20 à 24 ans,3931079
+2006,France métropolitaine,25 à 29 ans,3785064
+2006,France métropolitaine,30 à 34 ans,4187702
+2006,France métropolitaine,35 à 39 ans,4322627
+2006,France métropolitaine,40 à 44 ans,4396988
+2006,France métropolitaine,45 à 49 ans,4252979
+2006,France métropolitaine,50 à 54 ans,4152608
+2006,France métropolitaine,55 à 59 ans,4164591
+2006,France métropolitaine,60 à 64 ans,2762859
+2006,France métropolitaine,65 à 69 ans,2562575
+2006,France métropolitaine,70 à 74 ans,2514266
+2006,France métropolitaine,75 à 79 ans,2201911
+2006,France métropolitaine,80 à 84 ans,1690946
+2006,France métropolitaine,85 à 89 ans,711714
+2006,France métropolitaine,90 à 94 ans,368902
+2006,France métropolitaine,95 ans et plus,112521
+2007,Hauts-de-Seine,0 à 4 ans,110848
+2007,Hauts-de-Seine,5 à 9 ans,99074
+2007,Hauts-de-Seine,10 à 14 ans,88875
+2007,Hauts-de-Seine,15 à 19 ans,88766
+2007,Hauts-de-Seine,20 à 24 ans,100668
+2007,Hauts-de-Seine,25 à 29 ans,126643
+2007,Hauts-de-Seine,30 à 34 ans,132298
+2007,Hauts-de-Seine,35 à 39 ans,122477
+2007,Hauts-de-Seine,40 à 44 ans,115760
+2007,Hauts-de-Seine,45 à 49 ans,101810
+2007,Hauts-de-Seine,50 à 54 ans,93104
+2007,Hauts-de-Seine,55 à 59 ans,94140
+2007,Hauts-de-Seine,60 à 64 ans,66114
+2007,Hauts-de-Seine,65 à 69 ans,48184
+2007,Hauts-de-Seine,70 à 74 ans,47220
+2007,Hauts-de-Seine,75 à 79 ans,44725
+2007,Hauts-de-Seine,80 à 84 ans,34894
+2007,Hauts-de-Seine,85 à 89 ans,18538
+2007,Hauts-de-Seine,90 à 94 ans,7402
+2007,Hauts-de-Seine,95 ans et plus,2871
+2007,France métropolitaine,0 à 4 ans,3783904
+2007,France métropolitaine,5 à 9 ans,3817278
+2007,France métropolitaine,10 à 14 ans,3719606
+2007,France métropolitaine,15 à 19 ans,3994306
+2007,France métropolitaine,20 à 24 ans,3912484
+2007,France métropolitaine,25 à 29 ans,3861601
+2007,France métropolitaine,30 à 34 ans,4067326
+2007,France métropolitaine,35 à 39 ans,4340026
+2007,France métropolitaine,40 à 44 ans,4419236
+2007,France métropolitaine,45 à 49 ans,4279694
+2007,France métropolitaine,50 à 54 ans,4159917
+2007,France métropolitaine,55 à 59 ans,4179699
+2007,France métropolitaine,60 à 64 ans,3051869
+2007,France métropolitaine,65 à 69 ans,2492628
+2007,France métropolitaine,70 à 74 ans,2489352
+2007,France métropolitaine,75 à 79 ans,2223586
+2007,France métropolitaine,80 à 84 ans,1700120
+2007,France métropolitaine,85 à 89 ans,853207
+2007,France métropolitaine,90 à 94 ans,331627
+2007,France métropolitaine,95 ans et plus,117772
+2008,Hauts-de-Seine,0 à 4 ans,111326
+2008,Hauts-de-Seine,5 à 9 ans,98594
+2008,Hauts-de-Seine,10 à 14 ans,89383
+2008,Hauts-de-Seine,15 à 19 ans,88825
+2008,Hauts-de-Seine,20 à 24 ans,100839
+2008,Hauts-de-Seine,25 à 29 ans,126165
+2008,Hauts-de-Seine,30 à 34 ans,129280
+2008,Hauts-de-Seine,35 à 39 ans,125099
+2008,Hauts-de-Seine,40 à 44 ans,116072
+2008,Hauts-de-Seine,45 à 49 ans,102278
+2008,Hauts-de-Seine,50 à 54 ans,92563
+2008,Hauts-de-Seine,55 à 59 ans,91984
+2008,Hauts-de-Seine,60 à 64 ans,71729
+2008,Hauts-de-Seine,65 à 69 ans,48308
+2008,Hauts-de-Seine,70 à 74 ans,45782
+2008,Hauts-de-Seine,75 à 79 ans,44302
+2008,Hauts-de-Seine,80 à 84 ans,35762
+2008,Hauts-de-Seine,85 à 89 ans,20928
+2008,Hauts-de-Seine,90 à 94 ans,7323
+2008,Hauts-de-Seine,95 ans et plus,3077
+2008,France métropolitaine,0 à 4 ans,3802193
+2008,France métropolitaine,5 à 9 ans,3853251
+2008,France métropolitaine,10 à 14 ans,3714428
+2008,France métropolitaine,15 à 19 ans,3967703
+2008,France métropolitaine,20 à 24 ans,3886787
+2008,France métropolitaine,25 à 29 ans,3903503
+2008,France métropolitaine,30 à 34 ans,3956012
+2008,France métropolitaine,35 à 39 ans,4385102
+2008,France métropolitaine,40 à 44 ans,4421009
+2008,France métropolitaine,45 à 49 ans,4290657
+2008,France métropolitaine,50 à 54 ans,4156163
+2008,France métropolitaine,55 à 59 ans,4171546
+2008,France métropolitaine,60 à 64 ans,3325595
+2008,France métropolitaine,65 à 69 ans,2490964
+2008,France métropolitaine,70 à 74 ans,2448473
+2008,France métropolitaine,75 à 79 ans,2249003
+2008,France métropolitaine,80 à 84 ans,1713535
+2008,France métropolitaine,85 à 89 ans,969456
+2008,France métropolitaine,90 à 94 ans,303296
+2008,France métropolitaine,95 ans et plus,126190
+2009,Hauts-de-Seine,0 à 4 ans,113020
+2009,Hauts-de-Seine,5 à 9 ans,100523
+2009,Hauts-de-Seine,10 à 14 ans,90768
+2009,Hauts-de-Seine,15 à 19 ans,88359
+2009,Hauts-de-Seine,20 à 24 ans,100892
+2009,Hauts-de-Seine,25 à 29 ans,124210
+2009,Hauts-de-Seine,30 à 34 ans,127289
+2009,Hauts-de-Seine,35 à 39 ans,127994
+2009,Hauts-de-Seine,40 à 44 ans,116830
+2009,Hauts-de-Seine,45 à 49 ans,104803
+2009,Hauts-de-Seine,50 à 54 ans,92686
+2009,Hauts-de-Seine,55 à 59 ans,90875
+2009,Hauts-de-Seine,60 à 64 ans,75669
+2009,Hauts-de-Seine,65 à 69 ans,49815
+2009,Hauts-de-Seine,70 à 74 ans,44829
+2009,Hauts-de-Seine,75 à 79 ans,44022
+2009,Hauts-de-Seine,80 à 84 ans,36066
+2009,Hauts-de-Seine,85 à 89 ans,23018
+2009,Hauts-de-Seine,90 à 94 ans,6876
+2009,Hauts-de-Seine,95 ans et plus,3201
+2009,France métropolitaine,0 à 4 ans,3832455
+2009,France métropolitaine,5 à 9 ans,3871806
+2009,France métropolitaine,10 à 14 ans,3757409
+2009,France métropolitaine,15 à 19 ans,3907170
+2009,France métropolitaine,20 à 24 ans,3912210
+2009,France métropolitaine,25 à 29 ans,3908546
+2009,France métropolitaine,30 à 34 ans,3854267
+2009,France métropolitaine,35 à 39 ans,4407429
+2009,France métropolitaine,40 à 44 ans,4395178
+2009,France métropolitaine,45 à 49 ans,4330380
+2009,France métropolitaine,50 à 54 ans,4166315
+2009,France métropolitaine,55 à 59 ans,4132741
+2009,France métropolitaine,60 à 64 ans,3568379
+2009,France métropolitaine,65 à 69 ans,2518252
+2009,France métropolitaine,70 à 74 ans,2433596
+2009,France métropolitaine,75 à 79 ans,2248441
+2009,France métropolitaine,80 à 84 ans,1734032
+2009,France métropolitaine,85 à 89 ans,1066150
+2009,France métropolitaine,90 à 94 ans,287855
+2009,France métropolitaine,95 ans et plus,133098
+2010,Hauts-de-Seine,0 à 4 ans,114107
+2010,Hauts-de-Seine,5 à 9 ans,101449
+2010,Hauts-de-Seine,10 à 14 ans,92082
+2010,Hauts-de-Seine,15 à 19 ans,90562
+2010,Hauts-de-Seine,20 à 24 ans,101321
+2010,Hauts-de-Seine,25 à 29 ans,121566
+2010,Hauts-de-Seine,30 à 34 ans,125293
+2010,Hauts-de-Seine,35 à 39 ans,129565
+2010,Hauts-de-Seine,40 à 44 ans,116112
+2010,Hauts-de-Seine,45 à 49 ans,108106
+2010,Hauts-de-Seine,50 à 54 ans,94727
+2010,Hauts-de-Seine,55 à 59 ans,88438
+2010,Hauts-de-Seine,60 à 64 ans,78553
+2010,Hauts-de-Seine,65 à 69 ans,51729
+2010,Hauts-de-Seine,70 à 74 ans,44326
+2010,Hauts-de-Seine,75 à 79 ans,43441
+2010,Hauts-de-Seine,80 à 84 ans,35613
+2010,Hauts-de-Seine,85 à 89 ans,24562
+2010,Hauts-de-Seine,90 à 94 ans,7046
+2010,Hauts-de-Seine,95 ans et plus,3892
+2010,France métropolitaine,0 à 4 ans,3857040
+2010,France métropolitaine,5 à 9 ans,3885996
+2010,France métropolitaine,10 à 14 ans,3800975
+2010,France métropolitaine,15 à 19 ans,3862581
+2010,France métropolitaine,20 à 24 ans,3912160
+2010,France métropolitaine,25 à 29 ans,3907759
+2010,France métropolitaine,30 à 34 ans,3818337
+2010,France métropolitaine,35 à 39 ans,4375797
+2010,France métropolitaine,40 à 44 ans,4361022
+2010,France métropolitaine,45 à 49 ans,4363924
+2010,France métropolitaine,50 à 54 ans,4180716
+2010,France métropolitaine,55 à 59 ans,4103897
+2010,France métropolitaine,60 à 64 ans,3795165
+2010,France métropolitaine,65 à 69 ans,2549392
+2010,France métropolitaine,70 à 74 ans,2414375
+2010,France métropolitaine,75 à 79 ans,2256435
+2010,France métropolitaine,80 à 84 ans,1751325
+2010,France métropolitaine,85 à 89 ans,1140520
+2010,France métropolitaine,90 à 94 ans,287189
+2010,France métropolitaine,95 ans et plus,140630
+2011,Hauts-de-Seine,0 à 4 ans,114746
+2011,Hauts-de-Seine,5 à 9 ans,101443
+2011,Hauts-de-Seine,10 à 14 ans,93922
+2011,Hauts-de-Seine,15 à 19 ans,90597
+2011,Hauts-de-Seine,20 à 24 ans,101206
+2011,Hauts-de-Seine,25 à 29 ans,120108
+2011,Hauts-de-Seine,30 à 34 ans,126542
+2011,Hauts-de-Seine,35 à 39 ans,128838
+2011,Hauts-de-Seine,40 à 44 ans,115944
+2011,Hauts-de-Seine,45 à 49 ans,110743
+2011,Hauts-de-Seine,50 à 54 ans,95754
+2011,Hauts-de-Seine,55 à 59 ans,87357
+2011,Hauts-de-Seine,60 à 64 ans,82148
+2011,Hauts-de-Seine,65 à 69 ans,52156
+2011,Hauts-de-Seine,70 à 74 ans,44380
+2011,Hauts-de-Seine,75 à 79 ans,42055
+2011,Hauts-de-Seine,80 à 84 ans,36192
+2011,Hauts-de-Seine,85 à 89 ans,25004
+2011,Hauts-de-Seine,90 à 94 ans,8970
+2011,Hauts-de-Seine,95 ans et plus,3523
+2011,France métropolitaine,0 à 4 ans,3881587
+2011,France métropolitaine,5 à 9 ans,3872227
+2011,France métropolitaine,10 à 14 ans,3855290
+2011,France métropolitaine,15 à 19 ans,3831304
+2011,France métropolitaine,20 à 24 ans,3896019
+2011,France métropolitaine,25 à 29 ans,3872433
+2011,France métropolitaine,30 à 34 ans,3878777
+2011,France métropolitaine,35 à 39 ans,4284634
+2011,France métropolitaine,40 à 44 ans,4357104
+2011,France métropolitaine,45 à 49 ans,4384280
+2011,France métropolitaine,50 à 54 ans,4200453
+2011,France métropolitaine,55 à 59 ans,4066201
+2011,France métropolitaine,60 à 64 ans,4022812
+2011,France métropolitaine,65 à 69 ans,2619791
+2011,France métropolitaine,70 à 74 ans,2379320
+2011,France métropolitaine,75 à 79 ans,2229365
+2011,France métropolitaine,80 à 84 ans,1783971
+2011,France métropolitaine,85 à 89 ans,1154205
+2011,France métropolitaine,90 à 94 ans,368722
+2011,France métropolitaine,95 ans et plus,131849
+2012,Hauts-de-Seine,0 à 4 ans,115121
+2012,Hauts-de-Seine,5 à 9 ans,102722
+2012,Hauts-de-Seine,10 à 14 ans,94344
+2012,Hauts-de-Seine,15 à 19 ans,90242
+2012,Hauts-de-Seine,20 à 24 ans,102277
+2012,Hauts-de-Seine,25 à 29 ans,119190
+2012,Hauts-de-Seine,30 à 34 ans,126156
+2012,Hauts-de-Seine,35 à 39 ans,126590
+2012,Hauts-de-Seine,40 à 44 ans,116997
+2012,Hauts-de-Seine,45 à 49 ans,111821
+2012,Hauts-de-Seine,50 à 54 ans,98031
+2012,Hauts-de-Seine,55 à 59 ans,87117
+2012,Hauts-de-Seine,60 à 64 ans,80177
+2012,Hauts-de-Seine,65 à 69 ans,57378
+2012,Hauts-de-Seine,70 à 74 ans,43890
+2012,Hauts-de-Seine,75 à 79 ans,41181
+2012,Hauts-de-Seine,80 à 84 ans,35511
+2012,Hauts-de-Seine,85 à 89 ans,24531
+2012,Hauts-de-Seine,90 à 94 ans,9927
+2012,Hauts-de-Seine,95 ans et plus,3231
+2012,France métropolitaine,0 à 4 ans,3879144
+2012,France métropolitaine,5 à 9 ans,3900742
+2012,France métropolitaine,10 à 14 ans,3897176
+2012,France métropolitaine,15 à 19 ans,3780594
+2012,France métropolitaine,20 à 24 ans,3866825
+2012,France métropolitaine,25 à 29 ans,3853596
+2012,France métropolitaine,30 à 34 ans,3956021
+2012,France métropolitaine,35 à 39 ans,4156120
+2012,France métropolitaine,40 à 44 ans,4376737
+2012,France métropolitaine,45 à 49 ans,4403965
+2012,France métropolitaine,50 à 54 ans,4223816
+2012,France métropolitaine,55 à 59 ans,4073530
+2012,France métropolitaine,60 à 64 ans,4034993
+2012,France métropolitaine,65 à 69 ans,2900797
+2012,France métropolitaine,70 à 74 ans,2320263
+2012,France métropolitaine,75 à 79 ans,2213072
+2012,France métropolitaine,80 à 84 ans,1806438
+2012,France métropolitaine,85 à 89 ans,1167613
+2012,France métropolitaine,90 à 94 ans,443489
+2012,France métropolitaine,95 ans et plus,121040
+2013,Hauts-de-Seine,0 à 4 ans,113752
+2013,Hauts-de-Seine,5 à 9 ans,103138
+2013,Hauts-de-Seine,10 à 14 ans,95838
+2013,Hauts-de-Seine,15 à 19 ans,90149
+2013,Hauts-de-Seine,20 à 24 ans,103008
+2013,Hauts-de-Seine,25 à 29 ans,118109
+2013,Hauts-de-Seine,30 à 34 ans,124568
+2013,Hauts-de-Seine,35 à 39 ans,124825
+2013,Hauts-de-Seine,40 à 44 ans,118976
+2013,Hauts-de-Seine,45 à 49 ans,111937
+2013,Hauts-de-Seine,50 à 54 ans,99470
+2013,Hauts-de-Seine,55 à 59 ans,86060
+2013,Hauts-de-Seine,60 à 64 ans,80299
+2013,Hauts-de-Seine,65 à 69 ans,61411
+2013,Hauts-de-Seine,70 à 74 ans,44783
+2013,Hauts-de-Seine,75 à 79 ans,40371
+2013,Hauts-de-Seine,80 à 84 ans,36286
+2013,Hauts-de-Seine,85 à 89 ans,24544
+2013,Hauts-de-Seine,90 à 94 ans,11020
+2013,Hauts-de-Seine,95 ans et plus,2859
+2013,France métropolitaine,0 à 4 ans,3878245
+2013,France métropolitaine,5 à 9 ans,3926927
+2013,France métropolitaine,10 à 14 ans,3939597
+2013,France métropolitaine,15 à 19 ans,3768327
+2013,France métropolitaine,20 à 24 ans,3838311
+2013,France métropolitaine,25 à 29 ans,3823406
+2013,France métropolitaine,30 à 34 ans,4007187
+2013,France métropolitaine,35 à 39 ans,4045158
+2013,France métropolitaine,40 à 44 ans,4425542
+2013,France métropolitaine,45 à 49 ans,4401907
+2013,France métropolitaine,50 à 54 ans,4239759
+2013,France métropolitaine,55 à 59 ans,4071977
+2013,France métropolitaine,60 à 64 ans,4029597
+2013,France métropolitaine,65 à 69 ans,3164486
+2013,France métropolitaine,70 à 74 ans,2318433
+2013,France métropolitaine,75 à 79 ans,2186894
+2013,France métropolitaine,80 à 84 ans,1837760
+2013,France métropolitaine,85 à 89 ans,1180302
+2013,France métropolitaine,90 à 94 ans,501425
+2013,France métropolitaine,95 ans et plus,112625
+2014,Hauts-de-Seine,0 à 4 ans,112012
+2014,Hauts-de-Seine,5 à 9 ans,104073
+2014,Hauts-de-Seine,10 à 14 ans,96700
+2014,Hauts-de-Seine,15 à 19 ans,90121
+2014,Hauts-de-Seine,20 à 24 ans,101831
+2014,Hauts-de-Seine,25 à 29 ans,118904
+2014,Hauts-de-Seine,30 à 34 ans,124811
+2014,Hauts-de-Seine,35 à 39 ans,122184
+2014,Hauts-de-Seine,40 à 44 ans,121320
+2014,Hauts-de-Seine,45 à 49 ans,111844
+2014,Hauts-de-Seine,50 à 54 ans,102005
+2014,Hauts-de-Seine,55 à 59 ans,87562
+2014,Hauts-de-Seine,60 à 64 ans,79003
+2014,Hauts-de-Seine,65 à 69 ans,65543
+2014,Hauts-de-Seine,70 à 74 ans,45059
+2014,Hauts-de-Seine,75 à 79 ans,40257
+2014,Hauts-de-Seine,80 à 84 ans,35593
+2014,Hauts-de-Seine,85 à 89 ans,24520
+2014,Hauts-de-Seine,90 à 94 ans,11787
+2014,Hauts-de-Seine,95 ans et plus,2641
+2014,France métropolitaine,0 à 4 ans,3852925
+2014,France métropolitaine,5 à 9 ans,3961915
+2014,France métropolitaine,10 à 14 ans,3963636
+2014,France métropolitaine,15 à 19 ans,3810232
+2014,France métropolitaine,20 à 24 ans,3772257
+2014,France métropolitaine,25 à 29 ans,3845963
+2014,France métropolitaine,30 à 34 ans,4015154
+2014,France métropolitaine,35 à 39 ans,3951845
+2014,France métropolitaine,40 à 44 ans,4445179
+2014,France métropolitaine,45 à 49 ans,4380970
+2014,France métropolitaine,50 à 54 ans,4288197
+2014,France métropolitaine,55 à 59 ans,4091976
+2014,France métropolitaine,60 à 64 ans,3998555
+2014,France métropolitaine,65 à 69 ans,3407367
+2014,France métropolitaine,70 à 74 ans,2348789
+2014,France métropolitaine,75 à 79 ans,2185347
+2014,France métropolitaine,80 à 84 ans,1846527
+2014,France métropolitaine,85 à 89 ans,1201183
+2014,France métropolitaine,90 à 94 ans,549922
+2014,France métropolitaine,95 ans et plus,110019
+2015,Hauts-de-Seine,0 à 4 ans,111543
+2015,Hauts-de-Seine,5 à 9 ans,103927
+2015,Hauts-de-Seine,10 à 14 ans,97534
+2015,Hauts-de-Seine,15 à 19 ans,91216
+2015,Hauts-de-Seine,20 à 24 ans,99963
+2015,Hauts-de-Seine,25 à 29 ans,118179
+2015,Hauts-de-Seine,30 à 34 ans,125401
+2015,Hauts-de-Seine,35 à 39 ans,121622
+2015,Hauts-de-Seine,40 à 44 ans,121294
+2015,Hauts-de-Seine,45 à 49 ans,110302
+2015,Hauts-de-Seine,50 à 54 ans,103017
+2015,Hauts-de-Seine,55 à 59 ans,89237
+2015,Hauts-de-Seine,60 à 64 ans,77801
+2015,Hauts-de-Seine,65 à 69 ans,68599
+2015,Hauts-de-Seine,70 à 74 ans,46462
+2015,Hauts-de-Seine,75 à 79 ans,39575
+2015,Hauts-de-Seine,80 à 84 ans,35570
+2015,Hauts-de-Seine,85 à 89 ans,24628
+2015,Hauts-de-Seine,90 à 94 ans,12868
+2015,Hauts-de-Seine,95 ans et plus,2831
+2015,France métropolitaine,0 à 4 ans,3820594
+2015,France métropolitaine,5 à 9 ans,3989352
+2015,France métropolitaine,10 à 14 ans,3987174
+2015,France métropolitaine,15 à 19 ans,3854658
+2015,France métropolitaine,20 à 24 ans,3706730
+2015,France métropolitaine,25 à 29 ans,3844761
+2015,France métropolitaine,30 à 34 ans,4018562
+2015,France métropolitaine,35 à 39 ans,3921307
+2015,France métropolitaine,40 à 44 ans,4408327
+2015,France métropolitaine,45 à 49 ans,4352770
+2015,France métropolitaine,50 à 54 ans,4318989
+2015,France métropolitaine,55 à 59 ans,4109186
+2015,France métropolitaine,60 à 64 ans,3979695
+2015,France métropolitaine,65 à 69 ans,3630899
+2015,France métropolitaine,70 à 74 ans,2390025
+2015,France métropolitaine,75 à 79 ans,2172088
+2015,France métropolitaine,80 à 84 ans,1864561
+2015,France métropolitaine,85 à 89 ans,1223848
+2015,France métropolitaine,90 à 94 ans,590959
+2015,France métropolitaine,95 ans et plus,116336
+2016,Hauts-de-Seine,0 à 4 ans,108877
+2016,Hauts-de-Seine,5 à 9 ans,104754
+2016,Hauts-de-Seine,10 à 14 ans,96674
+2016,Hauts-de-Seine,15 à 19 ans,92372
+2016,Hauts-de-Seine,20 à 24 ans,99478
+2016,Hauts-de-Seine,25 à 29 ans,118285
+2016,Hauts-de-Seine,30 à 34 ans,122837
+2016,Hauts-de-Seine,35 à 39 ans,121942
+2016,Hauts-de-Seine,40 à 44 ans,119299
+2016,Hauts-de-Seine,45 à 49 ans,110067
+2016,Hauts-de-Seine,50 à 54 ans,104516
+2016,Hauts-de-Seine,55 à 59 ans,91232
+2016,Hauts-de-Seine,60 à 64 ans,77015
+2016,Hauts-de-Seine,65 à 69 ans,71874
+2016,Hauts-de-Seine,70 à 74 ans,47878
+2016,Hauts-de-Seine,75 à 79 ans,39743
+2016,Hauts-de-Seine,80 à 84 ans,35245
+2016,Hauts-de-Seine,85 à 89 ans,24678
+2016,Hauts-de-Seine,90 à 94 ans,13153
+2016,Hauts-de-Seine,95 ans et plus,3349
+2016,France métropolitaine,0 à 4 ans,3759130
+2016,France métropolitaine,5 à 9 ans,4011185
+2016,France métropolitaine,10 à 14 ans,3967810
+2016,France métropolitaine,15 à 19 ans,3907401
+2016,France métropolitaine,20 à 24 ans,3658412
+2016,France métropolitaine,25 à 29 ans,3827005
+2016,France métropolitaine,30 à 34 ans,3973960
+2016,France métropolitaine,35 à 39 ans,3978842
+2016,France métropolitaine,40 à 44 ans,4311262
+2016,France métropolitaine,45 à 49 ans,4342644
+2016,France métropolitaine,50 à 54 ans,4338795
+2016,France métropolitaine,55 à 59 ans,4131337
+2016,France métropolitaine,60 à 64 ans,3949846
+2016,France métropolitaine,65 à 69 ans,3855200
+2016,France métropolitaine,70 à 74 ans,2461147
+2016,France métropolitaine,75 à 79 ans,2148557
+2016,France métropolitaine,80 à 84 ans,1849914
+2016,France métropolitaine,85 à 89 ans,1253297
+2016,France métropolitaine,90 à 94 ans,600361
+2016,France métropolitaine,95 ans et plus,142687
+2017,Hauts-de-Seine,0 à 4 ans,107944
+2017,Hauts-de-Seine,5 à 9 ans,103553
+2017,Hauts-de-Seine,10 à 14 ans,97245
+2017,Hauts-de-Seine,15 à 19 ans,93966
+2017,Hauts-de-Seine,20 à 24 ans,99405
+2017,Hauts-de-Seine,25 à 29 ans,118481
+2017,Hauts-de-Seine,30 à 34 ans,121988
+2017,Hauts-de-Seine,35 à 39 ans,121522
+2017,Hauts-de-Seine,40 à 44 ans,117678
+2017,Hauts-de-Seine,45 à 49 ans,110670
+2017,Hauts-de-Seine,50 à 54 ans,105819
+2017,Hauts-de-Seine,55 à 59 ans,92617
+2017,Hauts-de-Seine,60 à 64 ans,77856
+2017,Hauts-de-Seine,65 à 69 ans,70885
+2017,Hauts-de-Seine,70 à 74 ans,52128
+2017,Hauts-de-Seine,75 à 79 ans,39996
+2017,Hauts-de-Seine,80 à 84 ans,35081
+2017,Hauts-de-Seine,85 à 89 ans,25032
+2017,Hauts-de-Seine,90 à 94 ans,13288
+2017,Hauts-de-Seine,95 ans et plus,4152
+2017,France métropolitaine,0 à 4 ans,3709490
+2017,France métropolitaine,5 à 9 ans,3994525
+2017,France métropolitaine,10 à 14 ans,3979223
+2017,France métropolitaine,15 à 19 ans,3932910
+2017,France métropolitaine,20 à 24 ans,3626906
+2017,France métropolitaine,25 à 29 ans,3786050
+2017,France métropolitaine,30 à 34 ans,3952377
+2017,France métropolitaine,35 à 39 ans,4054702
+2017,France métropolitaine,40 à 44 ans,4184581
+2017,France métropolitaine,45 à 49 ans,4355098
+2017,France métropolitaine,50 à 54 ans,4345019
+2017,France métropolitaine,55 à 59 ans,4143774
+2017,France métropolitaine,60 à 64 ans,3953989
+2017,France métropolitaine,65 à 69 ans,3865519
+2017,France métropolitaine,70 à 74 ans,2721989
+2017,France métropolitaine,75 à 79 ans,2097117
+2017,France métropolitaine,80 à 84 ans,1851781
+2017,France métropolitaine,85 à 89 ans,1288518
+2017,France métropolitaine,90 à 94 ans,622611
+2017,France métropolitaine,95 ans et plus,172954
+2018,Hauts-de-Seine,0 à 4 ans,107705
+2018,Hauts-de-Seine,5 à 9 ans,103491
+2018,Hauts-de-Seine,10 à 14 ans,98553
+2018,Hauts-de-Seine,15 à 19 ans,95144
+2018,Hauts-de-Seine,20 à 24 ans,100268
+2018,Hauts-de-Seine,25 à 29 ans,119126
+2018,Hauts-de-Seine,30 à 34 ans,122239
+2018,Hauts-de-Seine,35 à 39 ans,122116
+2018,Hauts-de-Seine,40 à 44 ans,116695
+2018,Hauts-de-Seine,45 à 49 ans,112280
+2018,Hauts-de-Seine,50 à 54 ans,106259
+2018,Hauts-de-Seine,55 à 59 ans,94524
+2018,Hauts-de-Seine,60 à 64 ans,77635
+2018,Hauts-de-Seine,65 à 69 ans,70632
+2018,Hauts-de-Seine,70 à 74 ans,55504
+2018,Hauts-de-Seine,75 à 79 ans,39446
+2018,Hauts-de-Seine,80 à 84 ans,34450
+2018,Hauts-de-Seine,85 à 89 ans,25234
+2018,Hauts-de-Seine,90 à 94 ans,13232
+2018,Hauts-de-Seine,95 ans et plus,4587
+2018,France métropolitaine,0 à 4 ans,3648535
+2018,France métropolitaine,5 à 9 ans,3995075
+2018,France métropolitaine,10 à 14 ans,3996391
+2018,France métropolitaine,15 à 19 ans,3971514
+2018,France métropolitaine,20 à 24 ans,3604988
+2018,France métropolitaine,25 à 29 ans,3761001
+2018,France métropolitaine,30 à 34 ans,3932520
+2018,France métropolitaine,35 à 39 ans,4108264
+2018,France métropolitaine,40 à 44 ans,4077262
+2018,France métropolitaine,45 à 49 ans,4397043
+2018,France métropolitaine,50 à 54 ans,4345416
+2018,France métropolitaine,55 à 59 ans,4157278
+2018,France métropolitaine,60 à 64 ans,3951924
+2018,France métropolitaine,65 à 69 ans,3857210
+2018,France métropolitaine,70 à 74 ans,2971211
+2018,France métropolitaine,75 à 79 ans,2097675
+2018,France métropolitaine,80 à 84 ans,1836240
+2018,France métropolitaine,85 à 89 ans,1315697
+2018,France métropolitaine,90 à 94 ans,628935
+2018,France métropolitaine,95 ans et plus,189858
+2019,Hauts-de-Seine,0 à 4 ans,108002
+2019,Hauts-de-Seine,5 à 9 ans,104403
+2019,Hauts-de-Seine,10 à 14 ans,99658
+2019,Hauts-de-Seine,15 à 19 ans,95682
+2019,Hauts-de-Seine,20 à 24 ans,95203
+2019,Hauts-de-Seine,25 à 29 ans,115181
+2019,Hauts-de-Seine,30 à 34 ans,123015
+2019,Hauts-de-Seine,35 à 39 ans,123032
+2019,Hauts-de-Seine,40 à 44 ans,116763
+2019,Hauts-de-Seine,45 à 49 ans,114272
+2019,Hauts-de-Seine,50 à 54 ans,105986
+2019,Hauts-de-Seine,55 à 59 ans,96456
+2019,Hauts-de-Seine,60 à 64 ans,79909
+2019,Hauts-de-Seine,65 à 69 ans,70484
+2019,Hauts-de-Seine,70 à 74 ans,58961
+2019,Hauts-de-Seine,75 à 79 ans,40081
+2019,Hauts-de-Seine,80 à 84 ans,34063
+2019,Hauts-de-Seine,85 à 89 ans,25480
+2019,Hauts-de-Seine,90 à 94 ans,13010
+2019,Hauts-de-Seine,95 ans et plus,4716
+2019,France métropolitaine,0 à 4 ans,3579574
+2019,France métropolitaine,5 à 9 ans,3970985
+2019,France métropolitaine,10 à 14 ans,4026412
+2019,France métropolitaine,15 à 19 ans,4007945
+2019,France métropolitaine,20 à 24 ans,3647846
+2019,France métropolitaine,25 à 29 ans,3689389
+2019,France métropolitaine,30 à 34 ans,3952133
+2019,France métropolitaine,35 à 39 ans,4117979
+2019,France métropolitaine,40 à 44 ans,3992856
+2019,France métropolitaine,45 à 49 ans,4427332
+2019,France métropolitaine,50 à 54 ans,4324808
+2019,France métropolitaine,55 à 59 ans,4204559
+2019,France métropolitaine,60 à 64 ans,3974120
+2019,France métropolitaine,65 à 69 ans,3828989
+2019,France métropolitaine,70 à 74 ans,3201098
+2019,France métropolitaine,75 à 79 ans,2133364
+2019,France métropolitaine,80 à 84 ans,1841798
+2019,France métropolitaine,85 à 89 ans,1331071
+2019,France métropolitaine,90 à 94 ans,641623
+2019,France métropolitaine,95 ans et plus,202887
+2020,Hauts-de-Seine,0 à 4 ans,102614
+2020,Hauts-de-Seine,5 à 9 ans,103547
+2020,Hauts-de-Seine,10 à 14 ans,99028
+2020,Hauts-de-Seine,15 à 19 ans,96912
+2020,Hauts-de-Seine,20 à 24 ans,98855
+2020,Hauts-de-Seine,25 à 29 ans,113606
+2020,Hauts-de-Seine,30 à 34 ans,122423
+2020,Hauts-de-Seine,35 à 39 ans,122157
+2020,Hauts-de-Seine,40 à 44 ans,115494
+2020,Hauts-de-Seine,45 à 49 ans,114831
+2020,Hauts-de-Seine,50 à 54 ans,105260
+2020,Hauts-de-Seine,55 à 59 ans,98758
+2020,Hauts-de-Seine,60 à 64 ans,81279
+2020,Hauts-de-Seine,65 à 69 ans,68987
+2020,Hauts-de-Seine,70 à 74 ans,62497
+2020,Hauts-de-Seine,75 à 79 ans,41721
+2020,Hauts-de-Seine,80 à 84 ans,34089
+2020,Hauts-de-Seine,85 à 89 ans,25888
+2020,Hauts-de-Seine,90 à 94 ans,13368
+2020,Hauts-de-Seine,95 ans et plus,4899
+2020,France métropolitaine,0 à 4 ans,3512032
+2020,France métropolitaine,5 à 9 ans,3944822
+2020,France métropolitaine,10 à 14 ans,4044781
+2020,France métropolitaine,15 à 19 ans,4011223
+2020,France métropolitaine,20 à 24 ans,3676834
+2020,France métropolitaine,25 à 29 ans,3649445
+2020,France métropolitaine,30 à 34 ans,3962893
+2020,France métropolitaine,35 à 39 ans,4118626
+2020,France métropolitaine,40 à 44 ans,3965102
+2020,France métropolitaine,45 à 49 ans,4391889
+2020,France métropolitaine,50 à 54 ans,4296187
+2020,France métropolitaine,55 à 59 ans,4242290
+2020,France métropolitaine,60 à 64 ans,4001853
+2020,France métropolitaine,65 à 69 ans,3814073
+2020,France métropolitaine,70 à 74 ans,3413549
+2020,France métropolitaine,75 à 79 ans,2166860
+2020,France métropolitaine,80 à 84 ans,1838327
+2020,France métropolitaine,85 à 89 ans,1349136
+2020,France métropolitaine,90 à 94 ans,655331
+2020,France métropolitaine,95 ans et plus,213901
+2021,Hauts-de-Seine,0 à 4 ans,97837
+2021,Hauts-de-Seine,5 à 9 ans,102943
+2021,Hauts-de-Seine,10 à 14 ans,100436
+2021,Hauts-de-Seine,15 à 19 ans,96821
+2021,Hauts-de-Seine,20 à 24 ans,104065
+2021,Hauts-de-Seine,25 à 29 ans,113380
+2021,Hauts-de-Seine,30 à 34 ans,123436
+2021,Hauts-de-Seine,35 à 39 ans,121432
+2021,Hauts-de-Seine,40 à 44 ans,116563
+2021,Hauts-de-Seine,45 à 49 ans,114952
+2021,Hauts-de-Seine,50 à 54 ans,106090
+2021,Hauts-de-Seine,55 à 59 ans,99986
+2021,Hauts-de-Seine,60 à 64 ans,83237
+2021,Hauts-de-Seine,65 à 69 ans,68249
+2021,Hauts-de-Seine,70 à 74 ans,65232
+2021,Hauts-de-Seine,75 à 79 ans,42487
+2021,Hauts-de-Seine,80 à 84 ans,33791
+2021,Hauts-de-Seine,85 à 89 ans,25349
+2021,Hauts-de-Seine,90 à 94 ans,13783
+2021,Hauts-de-Seine,95 ans et plus,5222
+2021,France métropolitaine,0 à 4 ans,3446505
+2021,France métropolitaine,5 à 9 ans,3894867
+2021,France métropolitaine,10 à 14 ans,4086292
+2021,France métropolitaine,15 à 19 ans,3989563
+2021,France métropolitaine,20 à 24 ans,3742414
+2021,France métropolitaine,25 à 29 ans,3641889
+2021,France métropolitaine,30 à 34 ans,3980012
+2021,France métropolitaine,35 à 39 ans,4101313
+2021,France métropolitaine,40 à 44 ans,4040598
+2021,France métropolitaine,45 à 49 ans,4317243
+2021,France métropolitaine,50 à 54 ans,4300860
+2021,France métropolitaine,55 à 59 ans,4271625
+2021,France métropolitaine,60 à 64 ans,4028109
+2021,France métropolitaine,65 à 69 ans,3787880
+2021,France métropolitaine,70 à 74 ans,3622361
+2021,France métropolitaine,75 à 79 ans,2227492
+2021,France métropolitaine,80 à 84 ans,1805291
+2021,France métropolitaine,85 à 89 ans,1335243
+2021,France métropolitaine,90 à 94 ans,666672
+2021,France métropolitaine,95 ans et plus,218984
+2022,Hauts-de-Seine,0 à 4 ans,95041
+2022,Hauts-de-Seine,5 à 9 ans,100688
+2022,Hauts-de-Seine,10 à 14 ans,101069
+2022,Hauts-de-Seine,15 à 19 ans,98124
+2022,Hauts-de-Seine,20 à 24 ans,107992
+2022,Hauts-de-Seine,25 à 29 ans,114713
+2022,Hauts-de-Seine,30 à 34 ans,123372
+2022,Hauts-de-Seine,35 à 39 ans,121699
+2022,Hauts-de-Seine,40 à 44 ans,119452
+2022,Hauts-de-Seine,45 à 49 ans,113958
+2022,Hauts-de-Seine,50 à 54 ans,107154
+2022,Hauts-de-Seine,55 à 59 ans,101283
+2022,Hauts-de-Seine,60 à 64 ans,84200
+2022,Hauts-de-Seine,65 à 69 ans,68934
+2022,Hauts-de-Seine,70 à 74 ans,64347
+2022,Hauts-de-Seine,75 à 79 ans,46671
+2022,Hauts-de-Seine,80 à 84 ans,33521
+2022,Hauts-de-Seine,85 à 89 ans,25158
+2022,Hauts-de-Seine,90 à 94 ans,14499
+2022,Hauts-de-Seine,95 ans et plus,5560
+2022,France métropolitaine,0 à 4 ans,3403509
+2022,France métropolitaine,5 à 9 ans,3847475
+2022,France métropolitaine,10 à 14 ans,4087044
+2022,France métropolitaine,15 à 19 ans,4009291
+2022,France métropolitaine,20 à 24 ans,3799045
+2022,France métropolitaine,25 à 29 ans,3667445
+2022,France métropolitaine,30 à 34 ans,3993676
+2022,France métropolitaine,35 à 39 ans,4113930
+2022,France métropolitaine,40 à 44 ans,4144393
+2022,France métropolitaine,45 à 49 ans,4208485
+2022,France métropolitaine,50 à 54 ans,4329738
+2022,France métropolitaine,55 à 59 ans,4300877
+2022,France métropolitaine,60 à 64 ans,4051405
+2022,France métropolitaine,65 à 69 ans,3797626
+2022,France métropolitaine,70 à 74 ans,3639284
+2022,France métropolitaine,75 à 79 ans,2462518
+2022,France métropolitaine,80 à 84 ans,1756262
+2022,France métropolitaine,85 à 89 ans,1329164
+2022,France métropolitaine,90 à 94 ans,679230
+2022,France métropolitaine,95 ans et plus,225858
+2023,Hauts-de-Seine,0 à 4 ans,92901
+2023,Hauts-de-Seine,5 à 9 ans,95175
+2023,Hauts-de-Seine,10 à 14 ans,100711
+2023,Hauts-de-Seine,15 à 19 ans,98225
+2023,Hauts-de-Seine,20 à 24 ans,112671
+2023,Hauts-de-Seine,25 à 29 ans,116630
+2023,Hauts-de-Seine,30 à 34 ans,123217
+2023,Hauts-de-Seine,35 à 39 ans,121332
+2023,Hauts-de-Seine,40 à 44 ans,118755
+2023,Hauts-de-Seine,45 à 49 ans,113329
+2023,Hauts-de-Seine,50 à 54 ans,109049
+2023,Hauts-de-Seine,55 à 59 ans,102566
+2023,Hauts-de-Seine,60 à 64 ans,85220
+2023,Hauts-de-Seine,65 à 69 ans,69102
+2023,Hauts-de-Seine,70 à 74 ans,64152
+2023,Hauts-de-Seine,75 à 79 ans,50559
+2023,Hauts-de-Seine,80 à 84 ans,34193
+2023,Hauts-de-Seine,85 à 89 ans,25834
+2023,Hauts-de-Seine,90 à 94 ans,14924
+2023,Hauts-de-Seine,95 ans et plus,6167
+2023,France métropolitaine,0 à 4 ans,3352185
+2023,France métropolitaine,5 à 9 ans,3776225
+2023,France métropolitaine,10 à 14 ans,4089150
+2023,France métropolitaine,15 à 19 ans,4023132
+2023,France métropolitaine,20 à 24 ans,3836929
+2023,France métropolitaine,25 à 29 ans,3691092
+2023,France métropolitaine,30 à 34 ans,3997859
+2023,France métropolitaine,35 à 39 ans,4117162
+2023,France métropolitaine,40 à 44 ans,4214595
+2023,France métropolitaine,45 à 49 ans,4117474
+2023,France métropolitaine,50 à 54 ans,4384950
+2023,France métropolitaine,55 à 59 ans,4316844
+2023,France métropolitaine,60 à 64 ans,4076428
+2023,France métropolitaine,65 à 69 ans,3802223
+2023,France métropolitaine,70 à 74 ans,3634883
+2023,France métropolitaine,75 à 79 ans,2698657
+2023,France métropolitaine,80 à 84 ans,1764018
+2023,France métropolitaine,85 à 89 ans,1332114
+2023,France métropolitaine,90 à 94 ans,707979
+2023,France métropolitaine,95 ans et plus,231916
+2024,Hauts-de-Seine,0 à 4 ans,91072
+2024,Hauts-de-Seine,5 à 9 ans,91431
+2024,Hauts-de-Seine,10 à 14 ans,100605
+2024,Hauts-de-Seine,15 à 19 ans,99265
+2024,Hauts-de-Seine,20 à 24 ans,112229
+2024,Hauts-de-Seine,25 à 29 ans,119364
+2024,Hauts-de-Seine,30 à 34 ans,123566
+2024,Hauts-de-Seine,35 à 39 ans,121716
+2024,Hauts-de-Seine,40 à 44 ans,118959
+2024,Hauts-de-Seine,45 à 49 ans,112679
+2024,Hauts-de-Seine,50 à 54 ans,110785
+2024,Hauts-de-Seine,55 à 59 ans,102365
+2024,Hauts-de-Seine,60 à 64 ans,87420
+2024,Hauts-de-Seine,65 à 69 ans,70302
+2024,Hauts-de-Seine,70 à 74 ans,62652
+2024,Hauts-de-Seine,75 à 79 ans,54016
+2024,Hauts-de-Seine,80 à 84 ans,34813
+2024,Hauts-de-Seine,85 à 89 ans,26389
+2024,Hauts-de-Seine,90 à 94 ans,15387
+2024,Hauts-de-Seine,95 ans et plus,6450
+2024,France métropolitaine,0 à 4 ans,3269284
+2024,France métropolitaine,5 à 9 ans,3715476
+2024,France métropolitaine,10 à 14 ans,4073822
+2024,France métropolitaine,15 à 19 ans,4058595
+2024,France métropolitaine,20 à 24 ans,3839358
+2024,France métropolitaine,25 à 29 ans,3747587
+2024,France métropolitaine,30 à 34 ans,3967227
+2024,France métropolitaine,35 à 39 ans,4163887
+2024,France métropolitaine,40 à 44 ans,4237867
+2024,France métropolitaine,45 à 49 ans,4042568
+2024,France métropolitaine,50 à 54 ans,4416048
+2024,France métropolitaine,55 à 59 ans,4295988
+2024,France métropolitaine,60 à 64 ans,4125195
+2024,France métropolitaine,65 à 69 ans,3818472
+2024,France métropolitaine,70 à 74 ans,3605419
+2024,France métropolitaine,75 à 79 ans,2905367
+2024,France métropolitaine,80 à 84 ans,1793807
+2024,France métropolitaine,85 à 89 ans,1337995
+2024,France métropolitaine,90 à 94 ans,724031
+2024,France métropolitaine,95 ans et plus,241858
+2025,Hauts-de-Seine,0 à 4 ans,89161
+2025,Hauts-de-Seine,5 à 9 ans,87853
+2025,Hauts-de-Seine,10 à 14 ans,100299
+2025,Hauts-de-Seine,15 à 19 ans,99770
+2025,Hauts-de-Seine,20 à 24 ans,112556
+2025,Hauts-de-Seine,25 à 29 ans,123016
+2025,Hauts-de-Seine,30 à 34 ans,122895
+2025,Hauts-de-Seine,35 à 39 ans,122016
+2025,Hauts-de-Seine,40 à 44 ans,119320
+2025,Hauts-de-Seine,45 à 49 ans,112233
+2025,Hauts-de-Seine,50 à 54 ans,112262
+2025,Hauts-de-Seine,55 à 59 ans,101810
+2025,Hauts-de-Seine,60 à 64 ans,89773
+2025,Hauts-de-Seine,65 à 69 ans,71371
+2025,Hauts-de-Seine,70 à 74 ans,61853
+2025,Hauts-de-Seine,75 à 79 ans,56843
+2025,Hauts-de-Seine,80 à 84 ans,36314
+2025,Hauts-de-Seine,85 à 89 ans,26170
+2025,Hauts-de-Seine,90 à 94 ans,15871
+2025,Hauts-de-Seine,95 ans et plus,6889
+2025,France métropolitaine,0 à 4 ans,3176621
+2025,France métropolitaine,5 à 9 ans,3653391
+2025,France métropolitaine,10 à 14 ans,4058593
+2025,France métropolitaine,15 à 19 ans,4087632
+2025,France métropolitaine,20 à 24 ans,3841437
+2025,France métropolitaine,25 à 29 ans,3803455
+2025,France métropolitaine,30 à 34 ans,3944145
+2025,France métropolitaine,35 à 39 ans,4193588
+2025,France métropolitaine,40 à 44 ans,4256610
+2025,France métropolitaine,45 à 49 ans,4029124
+2025,France métropolitaine,50 à 54 ans,4395254
+2025,France métropolitaine,55 à 59 ans,4276263
+2025,France métropolitaine,60 à 64 ans,4167877
+2025,France métropolitaine,65 à 69 ans,3841881
+2025,France métropolitaine,70 à 74 ans,3584062
+2025,France métropolitaine,75 à 79 ans,3105367
+2025,France métropolitaine,80 à 84 ans,1828120
+2025,France métropolitaine,85 à 89 ans,1338968
+2025,France métropolitaine,90 à 94 ans,744672
+2025,France métropolitaine,95 ans et plus,251487
+2026,Hauts-de-Seine,0 à 4 ans,87688
+2026,Hauts-de-Seine,5 à 9 ans,84401
+2026,Hauts-de-Seine,10 à 14 ans,99493
+2026,Hauts-de-Seine,15 à 19 ans,100538
+2026,Hauts-de-Seine,20 à 24 ans,110336
+2026,Hauts-de-Seine,25 à 29 ans,128907
+2026,Hauts-de-Seine,30 à 34 ans,122177
+2026,Hauts-de-Seine,35 à 39 ans,123093
+2026,Hauts-de-Seine,40 à 44 ans,118108
+2026,Hauts-de-Seine,45 à 49 ans,113931
+2026,Hauts-de-Seine,50 à 54 ans,111855
+2026,Hauts-de-Seine,55 à 59 ans,102007
+2026,Hauts-de-Seine,60 à 64 ans,91961
+2026,Hauts-de-Seine,65 à 69 ans,73085
+2026,Hauts-de-Seine,70 à 74 ans,61131
+2026,Hauts-de-Seine,75 à 79 ans,59523
+2026,Hauts-de-Seine,80 à 84 ans,37503
+2026,Hauts-de-Seine,85 à 89 ans,26546
+2026,Hauts-de-Seine,90 à 94 ans,16126
+2026,Hauts-de-Seine,95 ans et plus,7495
+2026,France métropolitaine,0 à 4 ans,3089484
+2026,France métropolitaine,5 à 9 ans,3591617
+2026,France métropolitaine,10 à 14 ans,4014019
+2026,France métropolitaine,15 à 19 ans,4129848
+2026,France métropolitaine,20 à 24 ans,3813646
+2026,France métropolitaine,25 à 29 ans,3874479
+2026,France métropolitaine,30 à 34 ans,3937597
+2026,France métropolitaine,35 à 39 ans,4217488
+2026,France métropolitaine,40 à 44 ans,4238883
+2026,France métropolitaine,45 à 49 ans,4114704
+2026,France métropolitaine,50 à 54 ans,4321317
+2026,France métropolitaine,55 à 59 ans,4285025
+2026,France métropolitaine,60 à 64 ans,4201106
+2026,France métropolitaine,65 à 69 ans,3871186
+2026,France métropolitaine,70 à 74 ans,3564588
+2026,France métropolitaine,75 à 79 ans,3293534
+2026,France métropolitaine,80 à 84 ans,1888242
+2026,France métropolitaine,85 à 89 ans,1326566
+2026,France métropolitaine,90 à 94 ans,753590
+2026,France métropolitaine,95 ans et plus,265926

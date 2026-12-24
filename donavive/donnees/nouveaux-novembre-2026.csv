@@ -1,0 +1,215 @@
+Numéro;Civilité;Nom;Prénom;Adresse;Code postal;Ville;Courriel;Naissance;Dernier don;Montant;Canal;Ne plus écrire
+07274;Mme;Rault;Agnès;40 route de Paris;28110;Lucé;;1962;30/11/2026;10,00 €;Collecte;O
+07275;M.;Tavernier;Raymond;47 rue Pasteur;49300;Cholet;;1948;08/11/2026;20,00 €;En ligne;N
+07276;M.;Barreau;Christian;19 rue Jean-Jaurès;05100;Briançon;;1985;05/11/2026;20,00 €;En ligne;N
+07277;Mme;Renault;Françoise;111 rue des Tilleuls;45160;Olivet;francoise.renault11@poste-net.example;1959;13/11/2026;10,00 €;Courrier;N
+07278;Mme;Langlois;Marie-Christine;74 rue Pasteur;02200;Soissons;;1974;09/11/2026;30,00 €;Courrier;N
+07279;Mme;Tournier;Valérie;42 rue Saint-Martin;18100;Vierzon;;1958;17/11/2026;30,00 €;En ligne;N
+07280;Mme;Bodin;Marie;40 route de Paris;49000;Angers;;1999;07/11/2026;30,00 €;En ligne;N
+07281;Mme;Launay;Renée;94 rue Pasteur;37400;Amboise;;1973;17/11/2026;50,00 €;Collecte;N
+07282;M.;Bertrandon;Paul;105 rue de la Fontaine;45000;Orléans;paul.bertrandon11@messagerie.example;1987;22/11/2026;10,00 €;En ligne;N
+07283;Mme;Maurin;Marie-Christine;37 route de Paris;03000;Moulins;;1955;01/11/2026;10,00 €;Collecte;N
+07284;M.;Imbert;François;63 rue Jean-Jaurès;58000;Nevers;;1942;14/11/2026;20,00 €;Courrier;O
+07285;Mme;Rocher;Laurence;68 place du Marché;45400;Fleury-les-Aubrais;laurence.rocher@courriel.example;1990;15/11/2026;20,00 €;En ligne;N
+07286;Mme;Fleury;Chloé;18 rue des Lilas;37400;Amboise;;1970;11/11/2026;30,00 €;En ligne;O
+07287;M.;Aubry;Jean-Luc;81 rue Saint-Martin;03200;Vichy;;1956;01/11/2026;20,00 €;Collecte;N
+07288;M.;Carré;Jean-Marc;3 rue Jean-Jaurès;58000;Nevers;;1996;02/11/2026;30,00 €;Courrier;O
+07289;M.;Besnard;Rémi;81 avenue de la Gare;72000;Le Mans;;1963;15/11/2026;20,00 €;Courrier;N
+07290;M.;Dupont;Alain;73 rue des Lilas;49300;Cholet;;1979;11/11/2026;20,00 €;En ligne;N
+07291;Mme;Sanchez;Sylvie;5 rue Pasteur;28110;Lucé;;1948;04/11/2026;30,00 €;En ligne;N
+07292;Mme;Ferrand;Marie-Thérèse;94 rue Saint-Martin;05100;Briançon;;1953;23/11/2026;100,00 €;Collecte;N
+07293;M.;Rousselet;Stéphane;95 bis rue du Stade;41100;Vendôme;stephane.rousselet79@messagerie.example;;04/11/2026;30,00 €;Courrier;N
+07294;Mme;Dumas;Céline;89 chemin des Vignes;49400;Saumur;;1985;09/11/2026;50,00 €;Collecte;N
+07295;Mme;Pelletier;Chloé;104 rue de la Fontaine;45800;Saint-Jean-de-Braye;chloe.pelletier99@courriel.example;1982;01/11/2026;100,00 €;En ligne;N
+07296;M.;Lacombe;Claude;2 rue de l’Église;18000;Bourges;claude.lacombe@messagerie.example;1944;23/11/2026;15,00 €;Collecte;N
+07297;Mme;Schneider;Camille;93 rue du Stade;36000;Châteauroux;;1960;22/11/2026;50,00 €;Courrier;N
+07298;M.;Lelièvre;François;13 chemin du Lavoir;02000;Laon;;1966;22/11/2026;30,00 €;Collecte;N
+07299;Mme;Carpentier;Colette;98 route de Paris;18000;Bourges;;1998;27/11/2026;10,00 €;Courrier;N
+07300;M.;Chauvet;Christian;83 rue de l’Église;49000;Angers;;1971;01/11/2026;10,00 €;En ligne;N
+07301;Mme;Guillot;Josiane;55 rue Victor-Hugo;18000;Bourges;;1968;22/11/2026;10,00 €;Collecte;N
+07302;Mme;Rolin;Sylvie;39 rue Jean-Jaurès;02100;Saint-Quentin;sylvie.rolin@poste-net.example;1941;27/11/2026;30,00 €;Courrier;O
+07303;Mme;Morvan;Mireille;66 chemin des Vignes;72200;La Flèche;;1979;19/11/2026;30,00 €;Courrier;N
+07304;M.;Charpentier;Laurent;20 rue de la Fontaine;37400;Amboise;laurent.charpentier34@poste-net.example;1979;21/11/2026;15,00 €;Courrier;N
+07305;M.;Gaillard;Jean;14 place du Marché;45000;Orléans;;1995;25/11/2026;10,00 €;En ligne;N
+07306;Mme;Vasseur;Marie-Claude;60 rue de la Fontaine;01100;Oyonnax;;1956;05/11/2026;20,00 €;En ligne;N
+07307;M.;Hoarau;Jean-Claude;90 rue des Tilleuls;02400;Château-Thierry;;1954;06/11/2026;10,00 €;Collecte;N
+07308;M.;Wagner;André;55 rue des Écoles;89000;Auxerre;;1979;25/11/2026;20,00 €;Collecte;N
+07309;M.;Marion;Paul;27 rue des Tilleuls;89100;Sens;;1963;16/11/2026;50,00 €;Courrier;N
+07310;M.;Guillaume;Théo;62 rue des Écoles;72200;La Flèche;;1973;05/11/2026;20,00 €;Collecte;N
+07311;Mme;Carré;Jeanne;85 rue Saint-Martin;45160;Olivet;;1973;09/11/2026;50,00 €;Collecte;N
+07312;Mme;Henry;Hélène;39 rue de la Fontaine;49000;Angers;helene.henry29@poste-net.example;1948;06/11/2026;50,00 €;En ligne;N
+07313;Mme;Thierry;Zoé;;45500;Gien;zoe.thierry59@messagerie.example;1979;29/11/2026;10,00 €;Courrier;O
+07314;Mme;Brun;Nathalie;83 rue Victor-Hugo;41200;Romorantin-Lanthenay;;1954;03/11/2026;30,00 €;En ligne;N
+07315;M.;Cordier;Christian;45 rue du Stade;45400;Fleury-les-Aubrais;christian.cordier28@poste-net.example;1966;15/11/2026;15,00 €;En ligne;N
+07316;Mme;Toussaint;Annie;78 rue Pasteur;45160;Olivet;;1972;25/11/2026;100,00 €;Courrier;N
+07317;Mme;Buron;Émilie;13 place du Marché;37000;Tours;;1980;10/11/2026;20,00 €;Collecte;N
+07318;Mme;Collet;Chantal;26 avenue de la Gare;58000;Nevers;;1993;01/11/2026;20,00 €;Courrier;N
+07319;M.;Costa;Jean;55 rue Jean-Jaurès;45160;Olivet;;1948;21/11/2026;100,00 €;En ligne;N
+07320;M.;Bénard;Jean-Luc;9 avenue de la Gare;37400;Amboise;jean-luc.benard63@messagerie.example;1950;11/11/2026;30,00 €;Collecte;N
+07321;Mme;Tanguy;Marie-Claude;64 bis impasse des Acacias;18100;Vierzon;marie-claude.tanguy48@messagerie.example;1955;25/11/2026;20,00 €;En ligne;N
+07322;Mme;Morel;Renée;56 rue Victor-Hugo;28100;Dreux;;1968;23/11/2026;10,00 €;En ligne;N
+07323;Mme;Marty;Nicole;17 rue des Lilas;01300;Belley;;1975;05/11/2026;20,00 €;En ligne;N
+07324;M.;Ledoux;Henri;39 chemin du Lavoir;18000;Bourges;;1967;28/11/2026;10,00 €;Courrier;N
+07325;Mme;Étienne;Annie;14 rue du Moulin;41000;Blois;;1969;16/11/2026;15,00 €;En ligne;N
+07326;M.;Schmitt;Daniel;60 rue des Jardins;04100;Manosque;;1970;27/11/2026;20,00 €;Collecte;N
+07327;Mme;Bertin;Julie;93 boulevard de la République;01500;Ambérieu-en-Bugey;;1969;30/11/2026;15,00 €;Collecte;N
+07328;Mme;Olivier;Jeanne;63 chemin des Vignes;02100;Saint-Quentin;;1969;19/11/2026;50,00 €;Collecte;N
+07329;M.;Lemaître;Philippe;8 place du Marché;37500;Chinon;;1951;22/11/2026;20,00 €;En ligne;N
+07330;M.;Grondin;Jean-Luc;95 rue Saint-Martin;72300;Sablé-sur-Sarthe;;1982;19/11/2026;20,00 €;Collecte;N
+07331;Mme;Morel;Marie-Claude;87 rue des Écoles;05000;Gap;;1972;30/11/2026;10,00 €;Collecte;N
+07332;M.;Lebreton;Raymond;11 chemin du Lavoir;02400;Château-Thierry;;1952;08/11/2026;20,00 €;Courrier;N
+07333;M.;Merle;Pierre;62 rue des Tilleuls;37000;Tours;;1980;20/11/2026;20,00 €;En ligne;N
+07334;Mme;Schneider;Valérie;56 rue Victor-Hugo;37400;Amboise;;1967;28/11/2026;30,00 €;En ligne;N
+07335;M.;Clément;Christian;31 place du Marché;07000;Privas;;1977;11/11/2026;20,00 €;Courrier;N
+07336;Mme;Millet;Annie;70 rue Pasteur;45000;Orléans;;1961;10/11/2026;15,00 €;En ligne;N
+07337;Mme;Mathieu;Éliane;109 route de Paris;28110;Lucé;;1969;06/11/2026;100,00 €;Courrier;N
+07338;M.;Vasseur;Patrick;67 rue Victor-Hugo;37500;Chinon;;1964;09/11/2026;10,00 €;Collecte;N
+07339;M.;Grondin;Robert;75 rue Pasteur;37000;Tours;;1971;29/11/2026;100,00 €;Courrier;N
+07340;Mme;Navarro;Sandrine;7 rue des Écoles;49000;Angers;sandrine.navarro26@courriel.example;1961;04/11/2026;10,00 €;En ligne;N
+07341;Mme;Jacquot;Françoise;87 rue du Stade;45800;Saint-Jean-de-Braye;;1965;25/11/2026;30,00 €;En ligne;N
+07342;M.;Louis;Julien;2 impasse des Acacias;37300;Joué-lès-Tours;;1951;07/11/2026;20,00 €;Collecte;N
+07343;Mme;Gros;Simone;71 boulevard de la République;45400;Fleury-les-Aubrais;;1972;08/11/2026;20,00 €;Collecte;O
+07344;M.;Launay;Christian;12 place du Marché;01100;Oyonnax;;;16/11/2026;100,00 €;En ligne;N
+07345;Mme;Samson;Sylvie;85 impasse des Acacias;45500;Gien;;1957;04/11/2026;30,00 €;Courrier;N
+07346;Mme;Dufour;Christine;38 rue Pasteur;72000;Le Mans;;1961;01/11/2026;10,00 €;En ligne;N
+07347;M.;Legrand;Georges;54 rue du Moulin;07100;Annonay;;1966;05/11/2026;50,00 €;En ligne;N
+07348;Mme;Noël;Simone;73 rue des Tilleuls;41100;Vendôme;;1984;27/11/2026;30,00 €;Courrier;N
+07349;Mme;Pasquier;Renée;92 chemin des Vignes;45400;Fleury-les-Aubrais;;1948;29/11/2026;30,00 €;En ligne;N
+07350;M.;Letellier;Claude;8 route de Paris;49000;Angers;;1945;14/11/2026;30,00 €;Collecte;N
+07351;Mme;Wagner;Isabelle;80 chemin du Lavoir;18000;Bourges;;1982;30/11/2026;50,00 €;Collecte;N
+07352;M.;Bodin;Patrick;32 rue du Stade;37000;Tours;patrick.bodin10@poste-net.example;1973;19/11/2026;50,00 €;Courrier;N
+07353;Mme;Chauvin;Nicole;61 bis rue Pasteur;41100;Vendôme;;1964;15/11/2026;30,00 €;Collecte;N
+07354;M.;Labbé;Raymond;89 rue du Stade;45000;Orléans;;1955;28/11/2026;50,00 €;En ligne;N
+07355;Mme;Jacquet;Brigitte;89 chemin des Vignes;72200;La Flèche;;1957;02/11/2026;50,00 €;Courrier;N
+07356;M.;Jacquet;Jean;54 rue du Stade;89100;Sens;;1974;10/11/2026;10,00 €;Collecte;N
+07357;M.;Breton;Hugo;96 rue de l’Église;72200;La Flèche;;1963;08/11/2026;15,00 €;Courrier;O
+07358;M.;Guichard;Jean-Marc;7 rue Pasteur;37000;Tours;;1958;04/11/2026;10,00 €;En ligne;N
+07359;M.;Merlin;Gérard;7 rue du Moulin;41000;Blois;;1961;03/11/2026;30,00 €;Collecte;N
+07360;M.;Deschamps;Thierry;85 rue du Stade;36000;Châteauroux;;1957;21/11/2026;50,00 €;En ligne;N
+07361;M.;Mahé;Gaël;94 boulevard de la République;06000;Nice;;1968;16/11/2026;100,00 €;Courrier;N
+07362;M.;Hardy;Jacques;8 bis rue de la Fontaine;45160;Olivet;jacques.hardy61@messagerie.example;1983;28/11/2026;30,00 €;Courrier;N
+07363;Mme;Bertrandon;Agnès;49 rue Jean-Jaurès;72700;Allonnes;;1991;22/11/2026;10,00 €;Collecte;N
+07364;M.;Brun;Robert;47 rue Jean-Jaurès;28000;Chartres;;1953;04/11/2026;50,00 €;Courrier;N
+07365;Mme;Texier;Marie-Thérèse;98 rue des Tilleuls;36000;Châteauroux;;1962;06/11/2026;20,00 €;En ligne;O
+07366;Mme;Laporte;Renée;31 boulevard de la République;72300;Sablé-sur-Sarthe;;1980;01/11/2026;30,00 €;En ligne;N
+07367;Mme;Chevalier;Émilie;87 chemin du Lavoir;45000;Orléans;;1970;27/11/2026;30,00 €;En ligne;N
+07368;Mme;Nicolas;Odette;4 chemin des Vignes;45000;Orléans;odette.nicolas44@courriel.example;1961;21/11/2026;50,00 €;Courrier;N
+07369;Mme;Blanchard;Camille;41 impasse des Acacias;41000;Blois;;1964;17/11/2026;30,00 €;En ligne;N
+07370;Mme;Paris;Marie-Christine;48 rue Saint-Martin;45000;Orléans;;1968;19/11/2026;10,00 €;Collecte;N
+07371;M.;Collet;Lucas;63 boulevard de la République;28100;Dreux;;1962;05/11/2026;30,00 €;Courrier;N
+07372;M.;Mounier;Gérard;56 boulevard de la République;45200;Montargis;;1954;20/11/2026;20,00 €;En ligne;N
+07373;Mme;Brun;Véronique;80 allée des Peupliers;37500;Chinon;;1969;15/11/2026;15,00 €;En ligne;O
+07374;Mme;Blanchard;Sandrine;13 rue de la Fontaine;41000;Blois;;1955;09/11/2026;10,00 €;Collecte;N
+07375;Mme;Rivière;Laurence;48 rue de l’Église;03100;Montluçon;;1958;08/11/2026;50,00 €;En ligne;N
+07376;M.;Toussaint;Olivier;9 bis boulevard de la République;45000;Orléans;olivier.toussaint@messagerie.example;1960;24/11/2026;20,00 €;Courrier;N
+07377;Mme;Rivière;Sylvie;22 bis rue des Tilleuls;41100;Vendôme;;1958;17/11/2026;50,00 €;Courrier;N
+07378;Mme;Maurin;Monique;45 rue des Lilas;45160;Olivet;;1953;14/11/2026;50,00 €;En ligne;N
+07379;M.;Auger;Nicolas;16 rue Victor-Hugo;03200;Vichy;;1987;12/11/2026;30,00 €;Courrier;N
+07380;Mme;Reynaud;Agnès;65 rue de l’Église;07100;Annonay;;1948;12/11/2026;50,00 €;Collecte;N
+07381;Mme;Marin;Véronique;13 chemin des Vignes;02200;Soissons;;1979;18/11/2026;100,00 €;Collecte;N
+07382;Mme;Richard;Marie-Claude;83 route de Paris;72000;Le Mans;;1987;15/11/2026;20,00 €;Courrier;N
+07383;Mme;Baudry;Camille;12 rue des Lilas;06000;Nice;;1970;19/11/2026;10,00 €;Courrier;N
+07384;M.;Barthélemy;Benoît;10 rue des Tilleuls;41200;Romorantin-Lanthenay;;1975;05/11/2026;30,00 €;En ligne;N
+07385;M.;Blin;Michel;41 boulevard de la République;49400;Saumur;;1954;12/11/2026;20,00 €;Courrier;N
+07386;M.;Barthélemy;Daniel;88 place du Marché;72000;Le Mans;;1963;12/11/2026;50,00 €;Courrier;N
+07387;M.;Wagner;Bernard;13 rue du Stade;03000;Moulins;;1985;22/11/2026;50,00 €;En ligne;O
+07388;Mme;Durand;Chloé;47 boulevard de la République;37000;Tours;;1973;19/11/2026;50,00 €;Courrier;N
+07389;Mme;Mallet;Nathalie;26 rue de l’Église;45300;Pithiviers;nathalie.mallet@messagerie.example;1974;18/11/2026;30,00 €;En ligne;N
+07390;Mme;Fernandez;Renée;66 impasse des Acacias;41200;Romorantin-Lanthenay;;1965;14/11/2026;50,00 €;Courrier;N
+07391;M.;Pons;Thomas;39 rue des Tilleuls;01000;Bourg-en-Bresse;;1971;27/11/2026;30,00 €;Collecte;N
+07392;M.;Carlier;Georges;18 rue des Tilleuls;03100;Montluçon;;1986;25/11/2026;15,00 €;En ligne;N
+07393;M.;Perrot;Gaël;77 rue Saint-Martin;41000;Blois;;1951;15/11/2026;50,00 €;En ligne;N
+07394;Mme;Pelletier;Inès;6 place du Marché;89000;Auxerre;ines.pelletier67@messagerie.example;1971;27/11/2026;20,00 €;Courrier;N
+07395;Mme;Guillot;Jacqueline;74 route de Paris;41100;Vendôme;;1987;29/11/2026;20,00 €;Collecte;N
+07396;Mme;Fischer;Marie-Christine;98 place du Marché;49000;Angers;;1965;17/11/2026;50,00 €;Courrier;N
+07397;Mme;Giraud;Colette;73 rue Victor-Hugo;01500;Ambérieu-en-Bugey;;1996;27/11/2026;50,00 €;Courrier;N
+07398;Mme;Faure;Sandrine;21 rue du Stade;06600;Antibes;sandrine.faure93@poste-net.example;1957;29/11/2026;20,00 €;En ligne;N
+07399;M.;Guillaume;François;16 rue Pasteur;45000;Orléans;;1957;27/11/2026;30,00 €;Collecte;N
+07400;M.;Meyer;Éric;11 route de Paris;41100;Vendôme;;1955;08/11/2026;50,00 €;En ligne;N
+07401;M.;Bourgeois;Michel;44 rue du Moulin;49000;Angers;;1979;27/11/2026;30,00 €;Courrier;N
+07402;Mme;Hébert;Céline;15 route de Paris;45160;Olivet;;1961;18/11/2026;20,00 €;En ligne;N
+07403;M.;Valentin;Thomas;98 rue du Moulin;45000;Orléans;thomas.valentin21@poste-net.example;;06/11/2026;50,00 €;Courrier;N
+07404;M.;Jolivet;Raymond;9 boulevard de la République;05100;Briançon;;1967;12/11/2026;30,00 €;Collecte;N
+07405;Mme;Camus;Monique;49 rue Jean-Jaurès;04000;Digne-les-Bains;;1959;16/11/2026;10,00 €;Courrier;N
+07406;Mme;Julien;Nicole;99 rue des Jardins;06130;Grasse;;1993;06/11/2026;100,00 €;En ligne;N
+07407;Mme;Gilbert;Odette;70 rue Saint-Martin;36000;Châteauroux;;1967;13/11/2026;30,00 €;En ligne;N
+07408;Mme;Delmas;Isabelle;65 rue Victor-Hugo;01500;Ambérieu-en-Bugey;;1989;16/11/2026;20,00 €;En ligne;N
+07409;Mme;Forestier;Léa;16 rue des Lilas;45190;Beaugency;;1976;11/11/2026;15,00 €;En ligne;N
+07410;Mme;Regnier;Nicole;77 chemin des Vignes;28100;Dreux;;1979;29/11/2026;30,00 €;Collecte;N
+07411;Mme;Brossard;Mireille;106 rue des Lilas;41200;Romorantin-Lanthenay;mireille.brossard@messagerie.example;1938;19/11/2026;20,00 €;Courrier;N
+07412;M.;Costa;Jean-Marc;87 rue des Lilas;49300;Cholet;;1950;21/11/2026;30,00 €;En ligne;N
+07413;M.;Gaillard;Nicolas;7 rue du Stade;45300;Pithiviers;;1951;03/11/2026;15,00 €;Courrier;N
+07414;Mme;Guyot;Marie;29 rue de la Fontaine;06130;Grasse;;1963;07/11/2026;20,00 €;En ligne;N
+07415;Mme;Potier;Camille;6 avenue de la Gare;45300;Pithiviers;camille.potier26@poste-net.example;;22/11/2026;10,00 €;Collecte;N
+07416;M.;Hamon;Jacques;51 chemin du Lavoir;41100;Vendôme;;1961;04/11/2026;50,00 €;En ligne;N
+07417;Mme;Leroy;Céline;74 rue des Tilleuls;45800;Saint-Jean-de-Braye;celine.leroy42@poste-net.example;1980;10/11/2026;100,00 €;Collecte;N
+07418;Mme;Morvan;Odette;62 chemin des Vignes;49000;Angers;;1980;12/11/2026;50,00 €;En ligne;N
+07419;Mme;Bouchet;Valérie;11 rue Jean-Jaurès;10000;Troyes;valerie.bouchet@poste-net.example;1974;03/11/2026;20,00 €;Courrier;O
+07420;M.;Benoît;François;13 chemin des Vignes;28000;Chartres;;1997;23/11/2026;20,00 €;Courrier;N
+07421;Mme;Lejeune;Geneviève;9 rue Victor-Hugo;72700;Allonnes;;1995;25/11/2026;15,00 €;Courrier;N
+07422;Mme;Vincent;Denise;93 rue du Moulin;37550;Saint-Avertin;;1979;23/11/2026;15,00 €;Collecte;N
+07423;Mme;Laporte;Zoé;29 bis avenue de la Gare;45000;Orléans;zoe.laporte@poste-net.example;1969;22/11/2026;50,00 €;Courrier;N
+07424;Mme;Rivière;Nicole;69 boulevard de la République;28110;Lucé;;1999;18/11/2026;30,00 €;Collecte;N
+07425;Mme;Bocquet;Manon;64 rue Pasteur;45400;Fleury-les-Aubrais;manon.bocquet54@courriel.example;1970;09/11/2026;20,00 €;Collecte;N
+07426;M.;Perrier;Lucien;83 rue des Tilleuls;02200;Soissons;;1980;28/11/2026;10,00 €;Courrier;N
+07427;M.;Lecomte;Robert;39 allée des Peupliers;41100;Vendôme;;1981;04/11/2026;50,00 €;Collecte;N
+07428;M.;Joubert;Lucas;58 rue de l’Église;89100;Sens;;1969;14/11/2026;20,00 €;Collecte;N
+07429;M.;Seguin;Christian;25 chemin du Lavoir;49300;Cholet;;1979;30/11/2026;20,00 €;En ligne;N
+07430;Mme;Humbert;Jacqueline;31 chemin du Lavoir;37000;Tours;;1979;02/11/2026;20,00 €;Courrier;N
+07431;Mme;Lacombe;Isabelle;84 rue des Lilas;37400;Amboise;;1959;24/11/2026;50,00 €;Collecte;N
+07432;Mme;Bonneau;Hélène;78 rue Pasteur;37550;Saint-Avertin;;1963;05/11/2026;50,00 €;Courrier;N
+07433;M.;Rolin;Lucas;64 rue Pasteur;02400;Château-Thierry;;1965;16/11/2026;20,00 €;Collecte;O
+07434;M.;Masson;François;23 impasse des Acacias;45400;Fleury-les-Aubrais;;1946;16/11/2026;30,00 €;Collecte;N
+07435;M.;Poirier;Frédéric;1 bis rue Pasteur;28400;Nogent-le-Rotrou;frederic.poirier10@messagerie.example;;26/11/2026;50,00 €;Courrier;N
+07436;M.;Pineau;Christian;54 impasse des Acacias;72700;Allonnes;;1988;20/11/2026;30,00 €;Collecte;N
+07437;Mme;Perrot;Zoé;68 rue du Moulin;28100;Dreux;;1971;28/11/2026;50,00 €;Courrier;N
+07438;Mme;Coste;Camille;25 impasse des Acacias;01300;Belley;;1987;22/11/2026;100,00 €;Collecte;N
+07439;M.;Lacaze;Christian;86 allée des Peupliers;06130;Grasse;;;06/11/2026;100,00 €;Collecte;N
+07440;Mme;Rault;Delphine;13 avenue de la Gare;06600;Antibes;;1947;23/11/2026;10,00 €;Collecte;N
+07441;Mme;Brun;Annie;26 impasse des Acacias;36000;Châteauroux;;1977;03/11/2026;15,00 €;Courrier;N
+07442;Mme;Lamy;Denise;98 boulevard de la République;41100;Vendôme;;1949;14/11/2026;20,00 €;Courrier;N
+07443;Mme;Deschamps;Chloé;1 rue Jean-Jaurès;41000;Blois;chloe.deschamps81@courriel.example;1970;11/11/2026;15,00 €;En ligne;O
+07444;M.;Pelletier;Robert;83 avenue de la Gare;28100;Dreux;;1976;21/11/2026;100,00 €;Collecte;N
+07445;Mme;Millet;Monique;101 avenue de la Gare;41100;Vendôme;monique.millet@courriel.example;1988;26/11/2026;10,00 €;Courrier;N
+07446;M.;Montagne;Laurent;43 rue Pasteur;41100;Vendôme;;1970;26/11/2026;20,00 €;Courrier;N
+07447;Mme;Marchand;Émilie;51 avenue de la Gare;03100;Montluçon;;1940;16/11/2026;20,00 €;Courrier;O
+07448;Mme;Chauvin;Sylvie;2 rue du Moulin;89000;Auxerre;;1969;07/11/2026;20,00 €;Collecte;O
+07449;M.;Legrand;Paul;26 rue Saint-Martin;72200;La Flèche;;1948;15/11/2026;30,00 €;Collecte;N
+07450;Mme;Laporte;Sylvie;54 avenue de la Gare;41100;Vendôme;;1949;12/11/2026;50,00 €;En ligne;N
+07451;Mme;Colin;Marie-Thérèse;63 allée des Peupliers;45000;Orléans;;1966;20/11/2026;100,00 €;Courrier;N
+07452;M.;Montagne;Jean-Michel;45 rue des Écoles;72200;La Flèche;;1975;22/11/2026;30,00 €;Collecte;N
+07453;Mme;Hébert;Éliane;28 chemin des Vignes;45400;Fleury-les-Aubrais;;1964;27/11/2026;30,00 €;Courrier;N
+07454;Mme;Olivier;Céline;52 impasse des Acacias;72000;Le Mans;;1993;07/11/2026;15,00 €;Courrier;N
+07455;M.;Dufour;Jean-Luc;70 impasse des Acacias;49400;Saumur;;1980;20/11/2026;20,00 €;Courrier;N
+07456;Mme;Barbier;Marie-Claude;20 rue des Jardins;02200;Soissons;;1964;05/11/2026;20,00 €;Collecte;N
+07457;Mme;Moreau;Chantal;118 rue Pasteur;37550;Saint-Avertin;;1971;13/11/2026;20,00 €;Courrier;N
+07458;Mme;Lebrun;Sylvie;39 chemin des Vignes;45000;Orléans;;1965;12/11/2026;30,00 €;Courrier;N
+07459;Mme;Pruvost;Marie-Christine;37 rue des Lilas;45190;Beaugency;;1961;29/11/2026;20,00 €;En ligne;N
+07460;M.;Grondin;Loïc;53 rue des Lilas;02100;Saint-Quentin;;1988;02/11/2026;30,00 €;Courrier;O
+07461;M.;Charles;Jean-Pierre;24 rue des Lilas;37000;Tours;jean-pierre.charles@messagerie.example;;02/11/2026;15,00 €;Collecte;N
+07462;M.;Dupont;Pierre;49 rue Victor-Hugo;04100;Manosque;;1954;24/11/2026;15,00 €;Courrier;N
+07463;Mme;Labbé;Marie-Claude;9 bis boulevard de la République;02100;Saint-Quentin;marie-claude.labbe@courriel.example;1956;10/11/2026;20,00 €;Collecte;N
+07464;Mme;Étienne;Manon;65 rue des Écoles;37400;Amboise;;1961;20/11/2026;10,00 €;Collecte;N
+07465;Mme;Boucher;Catherine;3 impasse des Acacias;37000;Tours;catherine.boucher97@courriel.example;1983;02/11/2026;20,00 €;Courrier;N
+07466;Mme;Rémy;Nathalie;79 rue Jean-Jaurès;45160;Olivet;;1958;25/11/2026;20,00 €;En ligne;N
+07467;Mme;Roux;Jacqueline;80 rue du Stade;89000;Auxerre;;1992;19/11/2026;50,00 €;Collecte;N
+07468;M.;Guérin;Théo;99 rue Jean-Jaurès;36000;Châteauroux;;1984;15/11/2026;20,00 €;Collecte;N
+07469;Mme;Meyer;Éliane;65 rue Saint-Martin;03000;Moulins;;1952;08/11/2026;30,00 €;Courrier;N
+07470;M.;Durand;Henri;51 rue du Moulin;06000;Nice;;1971;13/11/2026;30,00 €;Courrier;N
+07471;M.;Germain;Thierry;66 rue des Lilas;01500;Ambérieu-en-Bugey;;1964;08/11/2026;50,00 €;Courrier;N
+07472;M.;Morin;Michel;53 rue des Écoles;05000;Gap;;1961;18/11/2026;50,00 €;En ligne;N
+07473;Mme;Girard;Nathalie;88 route de Paris;18100;Vierzon;;1970;13/11/2026;50,00 €;Collecte;O
+07474;M.;Bouvet;Benoît;86 bis chemin du Lavoir;45000;Orléans;;1962;01/11/2026;30,00 €;En ligne;N
+07475;Mme;Nicolas;Catherine;85 rue des Tilleuls;18000;Bourges;;1956;30/11/2026;50,00 €;Courrier;N
+07476;Mme;Costa;Zoé;35 rue Pasteur;45500;Gien;;1996;21/11/2026;20,00 €;Courrier;N
+07477;M.;Buisson;Jean;77 rue Jean-Jaurès;06400;Cannes;;1968;10/11/2026;30,00 €;En ligne;N
+07478;Mme;Besse;Agnès;12 rue des Lilas;37000;Tours;;1973;01/11/2026;100,00 €;En ligne;N
+07479;M.;Benoist;Paul;17 rue des Jardins;41200;Romorantin-Lanthenay;;1965;20/11/2026;20,00 €;Courrier;N
+07480;M.;Chatelain;Didier;21 rue du Stade;45000;Orléans;;1966;04/11/2026;20,00 €;En ligne;N
+07481;M.;Berthelot;Loïc;21 rue du Moulin;03100;Montluçon;;1959;07/11/2026;50,00 €;Collecte;N
+07482;M.;Bernard;René;70 rue des Jardins;06000;Nice;;1966;25/11/2026;10,00 €;En ligne;N
+07483;Mme;Muller;Monique;30 boulevard de la République;72000;Le Mans;;1974;30/11/2026;10,00 €;Courrier;N
+07484;Mme;Teixeira;Laurence;61 chemin du Lavoir;01300;Belley;;1966;13/11/2026;50,00 €;Collecte;O
+07485;Mme;Pichon;Marie-Claude;26 rue du Stade;03200;Vichy;;1949;22/11/2026;100,00 €;Courrier;N
+07486;M.;Fleury;Philippe;52 rue des Jardins;28100;Dreux;;1957;24/11/2026;50,00 €;Collecte;O
+07487;M.;Potier;Christian;96 rue du Moulin;03200;Vichy;;1955;19/11/2026;30,00 €;Courrier;N

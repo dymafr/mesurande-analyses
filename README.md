@@ -8,6 +8,7 @@ Les dossiers d’analyse de Mesurande, un cabinet d’études de données imagin
 | `exemple-reliandre` | atelier de reliure | Un dossier terminé, à lire à l’envers |
 | `aurevoise` | centres de radiologie | Combien nous coûtent les rendez-vous manqués ? |
 | `sauvelande` | jardinerie en ligne | Trois chiffres d’affaires : lequel est le bon ? |
+| `donavive` | association | Deux fichiers de donateurs à réunir : combien de personnes ? |
 
 Dans chaque dossier de client : `demande` (les messages du client, à lire dans l’ordre) et `donnees` (les fichiers reçus).
 

@@ -1,0 +1,161 @@
+cle_a,cle_b,fiche_a,fiche_b,ressemblance,reponse
+fisccher|laurent|02200,fischer|laurence|02200,FISCCHER Laurent 95 bis place du Marché 02200 Soissons,Fischer Laurence 95 bis place du Marché 02200 Soissons,0.88,non
+payet|lea|41100,payet|l|41100,Payet Léa 60 rue Victor-Hugo 41100 Vendôme,PAYET L. 60 rue Victor-Hugo 41100 Vendôme,0.88,oui
+marchand|rene|45200,marchand|r|45200,Marchand René 112 rue des Jardins 45200 Montargis,MARCHAND R. 112 rue des Jardins 45200 Montargis,0.87,oui
+couturier roux|emilie|45000,couturier|emilie|45000,COUTURIER ROUX Emilie 14 bis rue de la Fontaine 45000 Orléans,Couturier Émilie 14 bis rue de la Fontaine 45000 Orléans,0.86,oui
+carlier|remi|89000,carlier|r|89000,Carlier Rémi 74 rue Victor-Hugo 89000 Auxerre,CARLIER R. 74 rue Victor-Hugo 89000 Auxerre,0.86,oui
+fabre thomas|marie therese|45500,fabre|marie therese|45500,FABRE THOMAS Marie-Therese 9 rue Victor-Hugo 45500 Gien,Fabre Marie-Thérèse 9 rue Victor-Hugo 45500 Gien,0.84,oui
+pierre|paul|02200,pierre|p|02200,Pierre Paul 31 bis rue Saint-Martin 02200 Soissons,PIERRE P. 2200 Soissons,0.84,oui
+evrard|theo|06000,evrard|t|06000,Evrard Théo 36 bis boulevard de la République 06000 Nice,EVRARD T. 36 bis boulevard de la République 06000 Nice,0.84,oui
+bertin|hugo|06400,bertin|h|06400,Bertin Hugo 26 place du Marché 06400 Cannes,Bertin H. 26 place du Marché 06400 Cannes,0.84,je ne sais pas
+perret|paul|72000,perret|p|72000,Perret Paul 2 rue de la Fontaine 72000 Le Mans,PERRET P. 2 rue de la Fontaine 72000 Le Mans,0.84,oui
+schneider|alain|06130,schneider|julien|06130,Schneider Alain 27 rue Saint-Martin 06130 GRASSE,Schneider Julien 27 rue Saint-Martin 06130 Grasse,0.84,non
+chatelain|helene|89000,chatelain|henri|89000,Chatelain Hélène 4 allée des Peupliers 89000 Auxerre,Chatelain Henri 4 allée des Peupliers 89000 Auxerre,0.84,non
+charpentier|nicole|45500,charpentier|n|45500,Charpentier Nicole 22 bis impasse des Acacias 45500 Gien,CHARPENTIER N. 22 bis impasse des Acacias 45500 Gien,0.84,oui
+julien|aurelie|72000,julien|jacqueline|72000,JULIEN Aurélie 83 bis rue des Jardins 72000 Le Mans,JULIEN Jacqueline 83 bis rue des Jardins 72000 Le Mans,0.84,non
+leclerc petit|laurent|45000,leclerc|laurent|45000,LECLERC PETIT Laurent 30 rue des Écoles 45000 Orléans,Leclerc Laurent 30 rue des Écoles 45000 Orléans,0.83,oui
+grosjean|manon|18100,grosjean|m|18100,Grosjean Manon 108 chemin du Lavoir 18100 Vierzon,GROSJEAN M. 108 chemin du Lavoir 18100 Vierzon,0.83,oui
+benard david|jean luc|37400,benard|jean luc|37400,BENARD DAVID Jean-Luc 9 avenue de la Gare 37400 Amboise,Bénard Jean-Luc 9 avenue de la Gare 37400 Amboise,0.83,oui
+dubois morel|brigitte|06600,dubois|brigitte|06600,DUBOIS MOREL Brigitte 3 rue Victor-Hugo 6600 Antibes,Dubois Brigitte 3 rue Victor-Hugo 06600 Antibes,0.83,oui
+faure|christine|45400,faure|marie christine|45400,Faure Christine 45400 Fleury-les-Aubrais,Faure Marie-Christine 1 rue de l’Église 45400 Fleury-les-Aubrais,0.83,non
+martin|camille|28110,martin|mireille|28110,Martin Camille 70 chemin des Vignes 28110 Lucé,Martin Mireille 70 chemin des Vignes 28110 Lucé,0.83,non
+nguyen petit|patrick|41000,nguyen|patrick|41000,NGUYEN PETIT Patrick 65 rue de la Fontaine 41000 Blois,Nguyen Patrick 65 rue de la Fontaine 41000 BLOIS,0.82,oui
+jean|jean|89000,jean|lea|89000,Jean Jean 116 chemin du Lavoir 89000 Auxerre,Jean Léa 116 chemin du Lavoir 89000 Auxerre,0.82,non
+lucas dubois|anne marie|01000,lucas|anne marie|01000,LUCAS DUBOIS Anne-Marie 51 bis rue Saint-Martin 1000 Bourg-en-Bresse,Lucas Anne-Marie 51 bis rue Saint-Martin 01000 BOURG-EN-BRESSE,0.82,oui
+chauvin|annie|45160,chauvin|a|45160,Chauvin Annie 56 rue du Stade 45160 Olivet,CHAUVIN A. 56 rue du Stade 45160 Olivet,0.82,oui
+carre|annie|72700,carre|marie|72700,Carré Annie 10 chemin des Vignes 72700 Allonnes,Carré Marie 10 chemin des Vignes 72700 Allonnes,0.82,non
+guillot|lucas|28000,guillot|l|28000,Guillot Lucas 24 rue des Lilas 28000 Chartres,GUILLOT L. 24 rue des Lilas 28000 Chartres,0.82,oui
+carlier|denise|06130,carlier|renee|06130,Carlier Denise 16 rue Saint-Martin 06130 Grasse,Carlier Renée 16 rue Saint-Martin 06130 Grasse,0.81,non
+pasquier|ines|06000,pasquier|renee|06000,Pasquier Inès 2 boulevard de la République 06000 Nice,Pasquier Renée 2 boulevard de la République 06000 Nice,0.81,non
+toussaint|frederic|37000,toussaint|rene|37000,TOUSSAINT Frederic 72 route de Paris 37000 Tours,TOUSSAINT René 72 route de Paris 37000 Tours,0.81,non
+paris faure|olivier|45000,paris|olivier|45000,PARIS FAURE Olivier 93 rue des Écoles 45000 Orléans,Paris Olivier 93 rue des Écoles 45000 Orléans,0.81,oui
+millet robert|brigitte|45200,millet|brigitte|45200,MILLET ROBERT Brigitte 87 impasse des Acacias 45200 Montargis,Millet Brigitte 87 impasse des Acacias 45200 Montargis,0.81,oui
+berthelot thomas|roger|01500,berthelot|roger|01500,BERTHELOT THOMAS Roger 25 rue de l’Église 1500 Ambérieu-en-Bugey,Berthelot Roger 25 rue de l’Église 01500 Ambérieu-en-Bugey,0.81,oui
+fournier vincent|francois|37000,fournier|francois|37000,FOURNIER VINCENT Francois 57 bis rue Jean-Jaurès 37000 Tours,Fournier François 57 bis rue Jean-Jaurès 37000 Tours,0.81,oui
+perez bernard|jean michel|07000,perez|jean michel|07000,PEREZ BERNARD Jean-Michel 43 rue du Moulin 7000 Privas,Perez Jean-Michel 43 rue du Moulin 07000 Privas,0.81,oui
+garnier vincent|delphine|45000,garnier|delphine|45000,GARNIER VINCENT Delphine 58 allée des Peupliers 45000 Orléans,Garnier Delphine 58 allée des Peupliers 45000 Orléans,0.8,oui
+marion lefevre|veronique|41100,marion|veronique|41100,MARION LEFÈVRE Véronique 57 rue Victor-Hugo 41100 Vendôme,Marion Véronique 57 rue Victor-Hugo 41100 Vendôme,0.8,oui
+michel|helene|37000,michel|henri|37000,Michel Hélène 11 rue Pasteur 37000 TOURS,Michel Henri 11 rue Pasteur 37000 Tours,0.8,non
+perrier|ines|72200,perrier|julie|72200,PERRIER Inès 3 bis rue Pasteur 72200 La Flèche,PERRIER Julie 3 bis rue Pasteur 72200 La Flèche,0.8,non
+gay morel|mireille|18000,gay|mireille|18000,GAY MOREL Mireille 65 boulevard de la République 18000 Bourges,Gay Mireille 65 boulevard de la République 18000 Bourges,0.8,oui
+roger|frederic|01000,verdier|frederic|01000,Roger Frédéric 27 avenue de la Gare 01000 Bourg-en-Bresse,Verdier Frédéric 27 avenue de la Gare 01000 Bourg-en-Bresse,0.8,non
+riou david|martine|01500,riou|martine|01500,RIOU DAVID Martine 102 rue des Jardins 01500 Ambérieu-en-Bugey,Riou Martine 102 rue des Jardins 01500 Ambérieu-en-Bugey,0.8,oui
+moreau vincent|christine|72300,moreau|christine|72300,Moreau Vincent Christine 27 chemin des Vignes 72300 Sablé-sur-Sarthe,Moreau Christine 27 chemin des Vignes 72300 Sablé-sur-Sarthe,0.8,oui
+bertrandon|patrick|72300,bertrandon|p|72300,Bertrandon Patrick 60 rue Victor-Hugo 72300 Sablé-sur-Sarthe,BERTRANDON P. 60 rue Victor-Hugo 72300 Sablé-sur-Sarthe,0.8,oui
+guichard|gerard|41100,guichard|g|18100,Guichard Gérard 17 allée des Peupliers 41100 Vendôme,GUICHARD G. 8 rue Victor-Hugo 18100 Vierzon,0.8,oui
+morel blanc|denise|45000,morel|denise|45000|1956,MOREL BLANC Denise 115 impasse des Acacias 45000 Orléans,Morel Denise 115 impasse des Acacias 45000 Orléans,0.8,oui
+guichard|gerard|41100,guichard|g|41100,Guichard Gérard 17 allée des Peupliers 41100 Vendôme,GUICHARD G. 41100 Vendôme,0.8,oui
+arnaud|eric|45000,arnaud|valerie|45000,Arnaud Éric 46 chemin des Vignes 45000 Orléans,Arnaud Valérie 46 chemin des Vignes 45000 Orléans,0.8,non
+devaux|louis|37000,devaux|l|37000,Devaux Louis 97 rue du Moulin 37000 Tours,DEVAUX L. 97 rue du Moulin 37000 Tours,0.8,oui
+mahe rousseau|marie claude|37400,mahe|marie claude|37400,MAHÉ ROUSSEAU Marie-Claude 64 place du Marché 37400 Amboise,Mahé Marie-Claude 64 place du Marché 37400 Amboise,0.79,oui
+tanguy garcia|celine|89100,tanguy|celine|89100,TANGUY GARCIA Céline 13 route de Paris 89100 Sens,Tanguy Céline 13 route de Paris 89100 Sens,0.79,oui
+lemoine durand|renee|02000,lemoine|renee|02000,LEMOINE DURAND Renée 20 rue des Jardins 02000 Laon,Lemoine Renée 20 rue des Jardins 02000 Laon,0.79,oui
+bocquet dupont|manon|45400,bocquet|manon|45400,BOCQUET DUPONT Manon 64 rue Pasteur 45400 Fleury-les-Aubrais,Bocquet Manon 64 rue Pasteur 45400 FLEURY-LES-AUBRAIS,0.79,oui
+forestier|valerie|45400,forestier|v|45400,Forestier Valérie 64 rue Victor-Hugo 45400 FLEURY-LES-AUBRAIS,Forestier V. 64 rue Victor-Hugo 45400 Fleury-les-Aubrais,0.79,oui
+poirier faure|lea|45160,poirier|lea|45160,POIRIER FAURE Lea 22 rue de l’Église 45160 Olivet,Poirier Léa 22 rue de l’Église 45160 Olivet,0.79,oui
+laporte|thomas|06000,laporte|t|06000,Laporte Thomas 48 bis rue de la Fontaine 06000 Nice,LAPORTE T. 48 bis rue de la Fontaine 6000 Nice,0.78,oui
+roche|martine|28000,roche|rene|28000,ROCHE Martine 15 place du Marché 28000 Chartres,ROCHE Rene 15 place du Marché 28000 Chartres,0.78,non
+leroux|julie|03100,leroux|loic|03100,LEROUX Julie 100 rue des Jardins 3100 Montluçon,LEROUX Loïc 100 rue des Jardins 03100 Montluçon,0.78,je ne sais pas
+cordier|celine|45000,cordier|c|45000,Cordier Céline 71 avenue de la Gare 45000 Orléans,CORDIER C. 71 avenue de la Gare 45000 Orléans,0.78,oui
+boucher|gerard|02100,boucher|g|02100,Boucher Gérard 29 rue Jean-Jaurès 02100 SAINT-QUENTIN,BOUCHER G. 29 rue Jean-Jaurès 02100 Saint-Quentin,0.78,oui
+humbert|daniel|45800,humbert|d|45800,Humbert Daniel 30 rue du Stade 45800 Saint-Jean-de-Braye,Humbert D. 30 rue du Stade 45800 Saint-Jean-de-Braye,0.78,oui
+ferrand|helene|45200,ferrand|h|45200,Ferrand Hélène 76 rue des Jardins 45200 Montargis,FERRAND H. 76 rue des Jardins 45200 Montargis,0.78,oui
+roux|colette|72200,roux|nicole|72200,Roux Colette 5 impasse des Acacias 72200 La Flèche,Roux Nicole 5 impasse des Acacias 72200 La Flèche,0.78,non
+baron|andre|72000,baron|eliane|72000,BARON André 37 rue Victor-Hugo 72000 Le Mans,BARON Éliane 37 rue Victor-Hugo 72000 Le Mans,0.78,non
+camus|roger|45400,camus|r|45400,Camus Roger 12 bis rue de l’Église 45400 Fleury-les-Aubrais,CAMUS R. 12 bis rue de l’Église 45400 Fleury-les-Aubrais,0.78,oui
+dupuy|annie|06600,dupuy|a|06600,Dupuy Annie 70 rue Jean-Jaurès 06600 Antibes,DUPUY A. 70 rue Jean-Jaurès 6600 Antibes,0.78,oui
+laporte laurent|sylvie|45500,laporte|sylvie|45500,LAPORTE LAURENT Sylvie 2 rue Jean-Jaurès 45500 Gien,Laporte Sylvie 2 rue Jean-Jaurès 45500 GIEN,0.78,oui
+hubert lefevre|jacques|03000,hubert|jacques|03000,HUBERT LEFÈVRE Jacques 83 rue des Tilleuls 03000 Moulins,Hubert Jacques 83 rue des Tilleuls 03000 Moulins,0.78,oui
+besse|manon|49300,besse|m|49300,Besse Manon 97 chemin du Lavoir 49300 Cholet,BESSE M. 97 chemin du Lavoir 49300 Cholet,0.78,oui
+garnier lefevre|daniel|41100,garnier|daniel|41100,GARNIER LEFÈVRE Daniel 14 rue Pasteur 41100 Vendôme,Garnier Daniel 14 rue Pasteur 41100 Vendôme,0.78,oui
+rossi|chloe|28000,rossi|c|28000,Rossi Chloé 87 rue des Écoles 28000 Chartres,ROSSI C. 87 rue des Écoles 28000 Chartres,0.78,oui
+dupuis robert|andre|37400,dupuis|andre|37400,DUPUIS ROBERT André 101 rue des Écoles 37400 Amboise,Dupuis André 101 rue des Écoles 37400 AMBOISE,0.77,oui
+giraud dupont|manon|04100,giraud|manon|04100,Giraud Dupont Manon 62 chemin du Lavoir 04100 Manosque,Giraud Manon 62 chemin du Lavoir 04100 Manosque,0.77,oui
+herve bonnet|nicole|41200,herve|nicole|41200,HERVE BONNET Nicole 50 rue des Écoles 41200 Romorantin-Lanthenay,Hervé Nicole 50 rue des Écoles 41200 Romorantin-Lanthenay,0.77,oui
+bouvet|celine|04100,bouvet|jeanne|04100,BOUVET Céline 36 rue Jean-Jaurès 04100 Manosque,BOUVET Jeanne 36 rue Jean-Jaurès 04100 Manosque,0.77,non
+lacaze bertrand|laurence|45400,lacaze|laurence|45400,LACAZE BERTRAND Laurence 3 boulevard de la République 45400 Fleury-les-Aubrais,Lacaze Laurence 3 boulevard de la République 45400 Fleury-les-Aubrais,0.77,oui
+marchand|jean|45000,marchand|theo|45000,Marchand Jean 1 impasse des Acacias 45000 Orléans,Marchand Théo 1 impasse des Acacias 45000 Orléans,0.77,non
+morel|anne marie|45400,morel|anne|45400,Morel Anne-Marie 5 impasse des Acacias 45400 Fleury-les-Aubrais,MOREL Anne 5 impasse des Acacias 45400 Fleury-les-Aubrais,0.77,oui
+meunier|andre|06400,meunier|manon|06400,MEUNIER André 6 chemin du Lavoir 06400 Cannes,MEUNIER Manon 6 chemin du Lavoir 6400 Cannes,0.77,non
+leveque|alain|58000,leveque|louis|58000,LEVEQUE Alain 95 place du Marché 58000 Nevers,LÉVÊQUE Louis 95 place du Marché 58000 Nevers,0.77,je ne sais pas
+verdier|annie|07200,verdier|julie|07200,Verdier Annie 10 rue des Jardins 07200 Aubenas,Verdier Julie 10 rue des Jardins 07200 Aubenas,0.77,non
+ledoux bertrand|jean luc|04100,ledoux|jean luc|04100,LEDOUX BERTRAND Jean-Luc 17 bis rue des Tilleuls 04100 Manosque,Ledoux Jean-Luc 17 bis rue des Tilleuls 04100 Manosque,0.77,oui
+godard|agne|36000,godard|laurence|36000,GODARD Agnè 109 impasse des Acacias 36000 Châteauroux,Godard Laurence 109 impasse des Acacias 36000 Châteauroux,0.77,non
+gilbert francois|valerie|28000,gilbert|valerie|28000,GILBERT FRANÇOIS Valérie 7 rue du Moulin 28000 Chartres,Gilbert Valérie 7 rue du Moulin 28000 Chartres,0.77,oui
+joubert|benoit|01500,joubert|theo|01500,Joubert Benoît 7 rue Pasteur 01500 Ambérieu-en-Bugey,Joubert Théo 7 rue Pasteur 01500 Ambérieu-en-Bugey,0.77,non
+barbe simon|ines|45190,barbe|ines|45190,BARBE SIMON Inès 13 rue Jean-Jaurès 45190 Beaugency,Barbe Inès 13 rue Jean-Jaurès 45190 Beaugency,0.77,oui
+couturier|didier|03200,couturier|frederic|03200,COUTURIER Didier 43 bis rue du Moulin 03200 Vichy,COUTURIER Frederic 43 bis rue du Moulin 3200 Vichy,0.76,non
+lesage lambert|jeanne|41200,lesage|jeanne|41200,LESAGE LAMBERT Jeanne 17 allée des Peupliers 41200 Romorantin-Lanthenay,Lesage Jeanne 17 allée des Peupliers 41200 Romorantin-Lanthenay,0.76,oui
+hebert|gerard|45000,hebert|g|45000,Hébert Gérard 76 bis route de Paris 45000 Orléans,HÉBERT G. 76 bis route de Paris 45000 Orléans,0.76,oui
+martin|jeanne|28400,martin|j|28400,Martin Jeanne 67 chemin des Vignes 28400 Nogent-le-Rotrou,MARTIN J. 67 chemin des Vignes 28400 Nogent-le-Rotrou,0.76,oui
+roche|henri|02100,roche|jean|02100,Roche Henri 97 place du Marché 02100 Saint-Quentin,ROCHE Jean 97 place du Marché 02100 Saint-Quentin,0.76,non
+marie|helene|02400,marie|lea|02400,Marie Hélène 1 rue des Jardins 02400 Château-Thierry,Marie Léa 1 rue des Jardins 02400 Château-Thierry,0.76,non
+masson dubois|rene|45160,masson|rene|45160,MASSON DUBOIS Rene 4 route de Paris 45160 Olivet,Masson René 4 route de Paris 45160 Olivet,0.76,oui
+perrin|jean claude|02100,perrin|jean|02100,Perrin Jean-Claude 1 bis route de Paris 02100 SAINT-QUENTIN,PERRIN Jean 1 bis route de Paris 2100 Saint-Quentin,0.76,oui
+quentin|marcel|05000,quentin|valerie|05000,QUENTIN Marcel 81 rue des Écoles 05000 Gap,QUENTIN Valérie 81 rue des Écoles 05000 Gap,0.76,non
+fontaine|julien|37550,fontaine|marie|37550,Fontaine Julien 11 rue du Moulin 37550 Saint-Avertin,Fontaine Marie 11 rue du Moulin 37550 Saint-Avertin,0.76,non
+benoist|laurent|37300,benoist|robert|37300,BENOIST Laurent 2 impasse des Acacias 37300 Joué-lès-Tours,BENOIST Robert 2 impasse des Acacias 37300 Joué-lès-Tours,0.76,non
+clement francois|helene|41000,clement|helene|41000,CLÉMENT FRANÇOIS Hélène 117 bis rue Jean-Jaurès 41000 Blois,Clément Hélène 117 bis rue Jean-Jaurès 41000 Blois,0.76,oui
+marie lefevre|gerard|07000,marie|gerard|07000,MARIE LEFEVRE Gerard 91 rue Pasteur 7000 Privas,Marie Gérard 91 rue Pasteur 07000 Privas,0.75,oui
+boulanger|chloe|45400,boulanger|olivier|45400,Boulanger Chloé 26 impasse des Acacias 45400 FLEURY-LES-AUBRAIS,Boulanger Olivier 26 impasse des Acacias 45400 Fleury-les-Aubrais,0.75,non
+roche|helene|45500,roche|jeanne|45500,Roche Hélène 34 rue de la Fontaine 45500 Gien,Roche Jeanne 34 rue de la Fontaine 45500 Gien,0.75,non
+jean|jean luc|41000,jean|jeanne|41000,Jean Jean-Luc 77 bis impasse des Acacias 41000 Blois,Jean Jeanne 77 bis impasse des Acacias 41000 BLOIS,0.75,non
+pruvost|camille|28000,pruvost|c|28000,Pruvost Camille 20 bis rue du Moulin 28000 Chartres,PRUVOST C. 20 bis rue du Moulin 28000 Chartres,0.75,oui
+riviere|bernard|41000,riviere|b|41000,RIVIÈRE Bernard 2 boulevard de la République 41000 Blois,RIVIÈRE B. 2 boulevard de la République 41000 Blois,0.75,oui
+bonneau mercier|eric|45800,bonneau|eric|45800,BONNEAU MERCIER Éric 51 rue des Lilas 45800 Saint-Jean-de-Braye,Bonneau Éric 51 rue des Lilas 45800 Saint-Jean-de-Braye,0.75,oui
+thierry|anne marie|03200,thierry|emilie|03200,THIERRY Anne-Marie 54 chemin des Vignes 3200 Vichy,THIERRY Émilie 54 chemin des Vignes 3200 Vichy,0.75,non
+gosselin|denise|06000,gosselin|francois|06000,Gosselin Denise 55 rue des Écoles 06000 Nice,Gosselin François 55 rue des Écoles 06000 Nice,0.75,non
+turpin|denise|06600,turpin|yves|06600,Turpin Denise 57 rue des Jardins 06600 Antibes,Turpin Yves 57 rue des Jardins 06600 Antibes,0.75,je ne sais pas
+masson lambert|manon|28000,masson|manon|28000,MASSON LAMBERT Manon 12 rue Pasteur 28000 Chartres,Masson Manon 12 rue Pasteur 28000 Chartres,0.75,oui
+leger|andre|01000,leger|valerie|01000,Léger André 5 place du Marché 01000 Bourg-en-Bresse,Léger Valérie 5 place du Marché 01000 Bourg-en-Bresse,0.75,non
+camus|martine|28000,camus|nathalie|28000,Camus Martine 3 rue de la Fontaine 28000 Chartres,Camus Nathalie 3 rue de la Fontaine 28000 Chartres,0.74,non
+masson|denise|72200,masson|valerie|72200,MASSON Denise 52 rue de l’Église 72200 La Flèche,MASSON Valérie 52 rue de l’Église 72200 La Flèche,0.74,non
+godard|agnes|36000,godard|laurence|36000,Godard Agnès 109 impasse des Acacias 36000 Châteauroux,Godard Laurence 109 impasse des Acacias 36000 Châteauroux,0.74,non
+rousseau|marcel|49000,rousseau|zoe|49000,ROUSSEAU Marcel 92 rue du Moulin 49000 Angers,ROUSSEAU Zoé 92 rue du Moulin 49000 Angers,0.74,non
+gay garcia|thomas|45400,gay|thomas|45400,GAY GARCIA Thomas 42 rue Pasteur 45400 Fleury-les-Aubrais,Gay Thomas 42 rue Pasteur 45400 Fleury-les-Aubrais,0.74,oui
+buron|claude|37000,buron|c|37000,Buron Claude 58 rue Victor-Hugo 37000 Tours,BURON C. 58 rue Victor-Hugo 37000 Tours,0.74,oui
+letellier|emilie|49000,letellier|ines|49000,Letellier Émilie 53 rue Victor-Hugo 49000 Angers,Letellier Inès 53 rue Victor-Hugo 49000 Angers,0.73,non
+thierry|celine|28400,thierry|nathalie|28400,Thierry Céline 93 bis avenue de la Gare 28400 NOGENT-LE-ROTROU,Thierry Nathalie 28400 Nogent-le-Rotrou,0.73,non
+prigent|colette|28100,prigent|valerie|28100,Prigent Colette 42 place du Marché 28100 Dreux,Prigent Valérie 42 place du Marché 28100 Dreux,0.73,non
+maillard|jeanne|28100,maillard|lucien|28100,Maillard Jeanne 6 bis rue Jean-Jaurès 28100 Dreux,Maillard Lucien 6 bis rue Jean-Jaurès 28100 Dreux,0.73,non
+ferrand|didier|45200,ferrand|frederic|45200,FERRAND Didier 54 allée des Peupliers 45200 Montargis,FERRAND Frédéric 54 allée des Peupliers 45200 Montargis,0.73,non
+moulin rousseau|andre|41200,moulin|andre|41200,MOULIN ROUSSEAU Andre 39 rue Saint-Martin 41200 Romorantin-Lanthenay,Moulin André 39 rue Saint-Martin 41200 Romorantin-Lanthenay,0.73,oui
+dufour|thierry|45300,dufour|t|45300,Dufour Thierry 1 route de Paris 45300 Pithiviers,DUFOUR T. 1 route de Paris 45300 Pithiviers,0.73,oui
+vallet|patrick|89000,vallet|p|89000,Vallet Patrick 74 bis rue des Lilas 89000 Auxerre,VALLET P. 74 bis rue des Lilas 89000 Auxerre,0.73,oui
+schmitt|eliane|06000,schmitt|jean claude|06000,Schmitt Éliane 3 rue de la Fontaine 06000 Nice,Schmitt Jean-Claude 3 rue de la Fontaine 06000 Nice,0.73,non
+gillet bertrand|agnes|03000,gillet|agnes|03000,Gillet Bertrand Agnès 11 bis rue des Jardins 03000 Moulins,Gillet Agnès 11 bis rue des Jardins 03000 Moulins,0.73,oui
+poulain bertrand|gael|45500,poulain|gael|45500,POULAIN BERTRAND Gaël 87 rue des Écoles 45500 Gien,Poulain Gaël 87 rue des Écoles 45500 Gien,0.73,oui
+leger gauthier|simone|45200,leger|simone|45200,Léger Gauthier Simone 10 rue de la Fontaine 45200 Montargis,Léger Simone 10 rue de la Fontaine 45200 Montargis,0.73,oui
+crepin chevalier|helene|06600,crepin|helene|06600,Crépin Chevalier Hélène 120 chemin du Lavoir 06600 Antibes,Crépin Hélène 120 chemin du Lavoir 06600 Antibes,0.72,oui
+lecomte|marie christine|28200,lecomte|marie|28200,Lecomte Marie-Christine 34 rue des Lilas 28200 Châteaudun,LECOMTE Marie 34 rue des Lilas 28200 Châteaudun,0.72,oui
+bernard|marie christine|02000,bernard|marie|02000,Bernard Marie-Christine 1 rue du Stade 02000 Laon,BERNARD Marie 1 rue du Stade 02000 Laon,0.72,oui
+fouquet|lea|03100,fouquet|thomas|03100,FOUQUET Léa 86 rue des Jardins 03100 Montluçon,FOUQUET Thomas 86 rue des Jardins 3100 Montluçon,0.72,je ne sais pas
+renault|francois|07200,renault|f|07200,Renault François 20 impasse des Acacias 07200 AUBENAS,RENAULT F. 20 impasse des Acacias 07200 Aubenas,0.72,oui
+mathieu|annie|37500,mathieu|paul|37500,MATHIEU Annie 1 avenue de la Gare 37500 Chinon,MATHIEU Paul 1 avenue de la Gare 37500 Chinon,0.72,non
+durand|agnes|37000,durand|denise|37000,DURAND Agnès 61 bis route de Paris 37000 Tours,DURAND Denise 61 bis route de Paris 37000 Tours,0.72,non
+perret|ines|02400,perret|valerie|02400,Perret Inès 41 chemin du Lavoir 02400 CHATEAU-THIERRY,Perret Valérie 41 chemin du Lavoir 02400 CHATEAU-THIERRY,0.72,je ne sais pas
+laroche|laurence|02000,laroche|l|02000,Laroche Laurence 7 rue Pasteur 02000 Laon,Laroche L. 7 rue Pasteur 02000 Laon,0.72,oui
+chabert|francois|07100,chabert|f|07100,Chabert François 14 route de Paris 07100 Annonay,CHABERT F. 14 route de Paris 07100 Annonay,0.72,oui
+aubert|annie|05000,aubert|sylvie|05000,Aubert Annie 32 rue des Tilleuls 05000 Gap,Aubert Sylvie 32 rue des Tilleuls 05000 Gap,0.72,non
+bailly|eric|03100,bailly|olivier|03100,BAILLY Eric 16 rue de l’Église 03100 Montluçon,BAILLY Olivier 16 rue de l’Église 3100 Montluçon,0.72,non
+perrier|stephane|41000,perrier|s|41000,Perrier Stéphane 15 place du Marché 41000 Blois,Perrier S. 15 place du Marché 41000 Blois,0.72,oui
+carlier|francois|18100,carlier|f|18100,Carlier François 18100 Vierzon,CARLIER F. 18100 Vierzon,0.72,oui
+bernier|beatrice|58000,bernier|loic|58000,BERNIER Beatrice 23 rue du Stade 58000 Nevers,BERNIER Loïc 23 rue du Stade 58000 Nevers,0.71,non
+perrin|nicole|41100|1944,perrin|philippe|41100,Perrin Nicole 5 rue des Écoles 41100 Vendôme,Perrin Philippe 5 rue des Écoles 41100 Vendôme,0.71,non
+collin|brigitte|37550,collin|emilie|37550,COLLIN Brigitte 26 rue Saint-Martin 37550 Saint-Avertin,COLLIN Emilie 26 rue Saint-Martin 37550 Saint-Avertin,0.71,non
+dubois legrand|zoe|02000,dubois|zoe|02000,DUBOIS LEGRAND Zoe 85 chemin du Lavoir 2000 Laon,Dubois Zoé 02000 Laon,0.71,oui
+michel|francoise|41000|1956,michel|marie|41000,Michel Françoise 69 rue Pasteur 41000 Blois,Michel Marie 69 rue Pasteur 41000 BLOIS,0.71,non
+lemaitre|francoise|41000,lemaitre|f|41000,Lemaître Françoise 40 bis rue des Jardins 41000 Blois,LEMAITRE F. 40 bis rue des Jardins 41000 Blois,0.71,oui
+buisson|annie|28400,buisson|jacques|28400,Buisson Annie 100 place du Marché 28400 Nogent-le-Rotrou,Buisson Jacques 100 place du Marché 28400 Nogent-le-Rotrou,0.71,non
+aubry|catherine|45000,aubry|thierry|45000,Aubry Catherine 49 rue Jean-Jaurès 45000 Orléans,Aubry Thierry 49 rue Jean-Jaurès 45000 Orléans,0.71,non
+valentin|brigitte|37400,valentin|henri|37400,VALENTIN Brigitte 103 rue Jean-Jaurès 37400 Amboise,VALENTIN Henri 103 rue Jean-Jaurès 37400 Amboise,0.71,non
+laurent|robert|37600,laurent|veronique|37600,LAURENT Robert 34 rue Saint-Martin 37600 Loches,LAURENT Véronique 34 rue Saint-Martin 37600 Loches,0.71,non
+guerin|jacqueline|58000,guerin|josiane|58000,Guérin Jacqueline 81 rue Victor-Hugo 58000 Nevers,Guérin Josiane 81 rue Victor-Hugo 58000 Nevers,0.71,non
+schneider|denise|05000,schneider|manon|05000,Schneider Denise 1 rue du Moulin 05000 Gap,SCHNEIDER Manon 1 rue du Moulin 5000 Gap,0.71,je ne sais pas
+grondin|brigitte|72000,grondin|georges|72000,GRONDIN Brigitte 68 boulevard de la République 72000 Le Mans,GRONDIN Georges 68 boulevard de la République 72000 Le Mans,0.71,non
+guibert|anne marie|37300,guibert|renee|37300,Guibert Anne-Marie 89 rue des Écoles 37300 Joué-lès-Tours,Guibert Renée 89 rue des Écoles 37300 Joué-lès-Tours,0.71,non
+mallet|marie christine|06000,mallet|marie|06000,Mallet Marie-Christine 79 allée des Peupliers 06000 NICE,MALLET Marie 79 allée des Peupliers 06000 Nice,0.71,oui
+lesage chevalier|alain|45000,lesage|alain|45000,LESAGE CHEVALIER Alain 39 bis rue Saint-Martin 45000 Orléans,Lesage Alain 39 bis rue Saint-Martin 45000 Orléans,0.71,oui
+fabre|martine|36000,fabre|m|36000,Fabre Martine 27 rue du Moulin 36000 Châteauroux,FABRE M. 27 rue du Moulin 36000 Châteauroux,0.7,je ne sais pas
+robin|valerie|07100,robin|v|07100,Robin Valérie 17 bis route de Paris 07100 Annonay,ROBIN V. 17 bis route de Paris 07100 Annonay,0.7,oui
+vidal|gael|49000,vidal|theo|49000,Vidal Gaël 30 rue du Moulin 49000 ANGERS,Vidal Théo 30 rue du Moulin 49000 ANGERS,0.7,non

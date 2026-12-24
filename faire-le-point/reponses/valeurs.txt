@@ -1,0 +1,14 @@
+# Écrivez votre réponse après le signe égal. Exemples : 1250,90 ou 12,5 pour 12,5 %.
+# Montants : à l’euro près. Pourcentages : avec un chiffre après la virgule.
+
+E1_montant =
+E1_absents =
+E2_dijon_mars =
+E2_total =
+E3_evolution_rouen =
+E3_part_rouen =
+
+B1_suspensions =
+B2_taux_retour =
+B3_montant_mars =
+B3_taux_mars =

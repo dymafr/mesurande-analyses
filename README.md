@@ -1,0 +1,23 @@
+# mesurande-analyses
+
+Les dossiers d’analyse de Mesurande, un cabinet d’études de données imaginaire. Un dossier par client, et un dossier `trousse` pour les modèles qui servent à toutes les missions.
+
+| Dossier | Client | Question |
+| --- | --- | --- |
+| `faire-le-point` | exercices | Êtes-vous prêt à commencer ? |
+| `exemple-reliandre` | atelier de reliure | Un dossier terminé, à lire à l’envers |
+| `aurevoise` | centres de radiologie | Combien nous coûtent les rendez-vous manqués ? |
+| `sauvelande` | jardinerie en ligne | Trois chiffres d’affaires : lequel est le bon ? |
+
+Dans chaque dossier de client : `demande` (les messages du client, à lire dans l’ordre) et `donnees` (les fichiers reçus).
+
+Les corrigés de chaque mission sont sur une branche à part du dépôt, dans un dossier `corriges`. Ouvrez-les après avoir essayé.
+
+## Préparer votre poste
+
+1. Installez [uv](https://docs.astral.sh/uv/), puis lancez `uv sync` dans ce dossier.
+2. Copiez `.env.exemple` en `.env` et complétez-le avec les accès de votre serveur MySQL.
+3. Chargez la base de Sauvelande dans MySQL : `mysql -u root -p --commands -e "source sauvelande/donnees/sauvelande.sql"`.
+4. Lancez `uv run verifier.py` : chaque ligne doit afficher « OK ».
+
+Toutes les personnes et toutes les entreprises de ces dossiers sont imaginaires, et leurs données sont fabriquées pour l’exercice.

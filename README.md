@@ -14,6 +14,7 @@ Les dossiers d’analyse de Mesurande, un cabinet d’études de données imagin
 | `rochevalde` | villages vacances | La satisfaction baisse-t-elle, et chez qui ? |
 | `billevoise` | billetterie de spectacles | Le nouveau parcours d’achat est-il meilleur ? |
 | `ormelande` | communauté de communes | Les travaux ont-ils fait baisser le gaz ? |
+| `gustalie` | restauration scolaire | Combien de repas préparer demain ? |
 
 Dans chaque dossier de client : `demande` (les messages du client, à lire dans l’ordre) et `donnees` (les fichiers reçus).
 
@@ -26,4 +27,4 @@ Les corrigés de chaque mission sont sur une branche à part du dépôt, dans un
 3. Chargez la base de Sauvelande dans MySQL : `mysql -u root -p --commands -e "source sauvelande/donnees/sauvelande.sql"`. Faites de même pour celle de Tarnelis, avec `tarnelis/donnees/tarnelis.sql`.
 4. Lancez `uv run verifier.py` : chaque ligne doit afficher « OK ».
 
-Toutes les personnes et toutes les entreprises de ces dossiers sont imaginaires. Leurs données sont fabriquées pour l’exercice, sauf celles de Cyclovoise et la météo d’Ormelande, publiques et réelles : voir le fichier `SOURCE.md` de chaque dossier.
+Toutes les personnes et toutes les entreprises de ces dossiers sont imaginaires. Leurs données sont fabriquées pour l’exercice, sauf celles de Cyclovoise, la météo d’Ormelande et le calendrier scolaire de Gustalie, publics et réels : voir le fichier `SOURCE.md` de chaque dossier.

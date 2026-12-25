@@ -12,6 +12,7 @@ Les dossiers d’analyse de Mesurande, un cabinet d’études de données imagin
 | `cyclovoise` | association d’usagers du vélo | Rouler est-il plus dangereux ? |
 | `tarnelis` | école de musique par abonnement | Les abonnés partent-ils plus vite qu’avant ? |
 | `rochevalde` | villages vacances | La satisfaction baisse-t-elle, et chez qui ? |
+| `billevoise` | billetterie de spectacles | Le nouveau parcours d’achat est-il meilleur ? |
 
 Dans chaque dossier de client : `demande` (les messages du client, à lire dans l’ordre) et `donnees` (les fichiers reçus).
 

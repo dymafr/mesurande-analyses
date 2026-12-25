@@ -1,0 +1,810 @@
+achat_id,date_remboursement,motif
+6,2027-02-06,empêchement
+27,2027-02-11,empêchement
+70,2027-02-02,empêchement
+75,2027-02-14,empêchement
+111,2027-02-01,erreur de date
+120,2027-02-06,empêchement
+191,2027-02-09,empêchement
+205,2027-02-04,empêchement
+232,2027-02-02,empêchement
+247,2027-02-06,empêchement
+257,2027-02-01,double achat
+271,2027-02-02,empêchement
+272,2027-02-11,double achat
+315,2027-02-07,empêchement
+361,2027-02-03,erreur de date
+386,2027-02-04,double achat
+396,2027-02-14,double achat
+404,2027-02-09,spectacle modifié
+491,2027-02-04,erreur de date
+531,2027-02-04,erreur de date
+553,2027-02-07,empêchement
+564,2027-02-09,empêchement
+595,2027-02-06,erreur de date
+598,2027-02-12,empêchement
+601,2027-02-12,empêchement
+619,2027-02-11,empêchement
+669,2027-02-14,spectacle modifié
+707,2027-02-09,empêchement
+752,2027-02-05,erreur de date
+764,2027-02-05,erreur de date
+891,2027-02-16,empêchement
+896,2027-02-07,empêchement
+974,2027-02-17,spectacle modifié
+1013,2027-02-07,empêchement
+1072,2027-02-07,spectacle modifié
+1169,2027-02-09,erreur de date
+1183,2027-02-10,spectacle modifié
+1197,2027-02-08,empêchement
+1226,2027-02-13,empêchement
+1237,2027-02-10,empêchement
+1261,2027-02-05,empêchement
+1276,2027-02-12,empêchement
+1316,2027-02-07,empêchement
+1357,2027-02-15,spectacle modifié
+1424,2027-02-18,empêchement
+1457,2027-02-10,spectacle modifié
+1516,2027-02-11,empêchement
+1527,2027-02-16,empêchement
+1539,2027-02-06,erreur de date
+1554,2027-02-05,erreur de date
+1599,2027-02-17,empêchement
+1642,2027-02-13,spectacle modifié
+1647,2027-02-05,erreur de date
+1675,2027-02-08,spectacle modifié
+1697,2027-02-08,erreur de date
+1721,2027-02-08,empêchement
+1743,2027-02-17,empêchement
+1748,2027-02-11,empêchement
+1761,2027-02-06,empêchement
+1908,2027-02-18,empêchement
+1914,2027-02-16,double achat
+1958,2027-02-08,erreur de date
+1982,2027-02-16,spectacle modifié
+2008,2027-02-18,spectacle modifié
+2034,2027-02-10,double achat
+2061,2027-02-13,double achat
+2080,2027-02-16,spectacle modifié
+2226,2027-02-18,empêchement
+2239,2027-02-09,empêchement
+2258,2027-02-09,spectacle modifié
+2291,2027-02-17,empêchement
+2298,2027-02-11,empêchement
+2322,2027-02-07,empêchement
+2349,2027-02-16,spectacle modifié
+2377,2027-02-14,spectacle modifié
+2406,2027-02-18,empêchement
+2418,2027-02-17,spectacle modifié
+2428,2027-02-10,empêchement
+2429,2027-02-08,spectacle modifié
+2437,2027-02-11,empêchement
+2443,2027-02-09,erreur de date
+2510,2027-02-12,empêchement
+2544,2027-02-15,spectacle modifié
+2590,2027-02-21,spectacle modifié
+2610,2027-02-19,double achat
+2645,2027-02-21,double achat
+2646,2027-02-12,spectacle modifié
+2658,2027-02-20,empêchement
+2665,2027-02-09,empêchement
+2666,2027-02-15,empêchement
+2668,2027-02-12,spectacle modifié
+2681,2027-02-09,empêchement
+2729,2027-02-09,erreur de date
+2741,2027-02-16,spectacle modifié
+2758,2027-02-14,spectacle modifié
+2797,2027-02-20,double achat
+2808,2027-02-20,empêchement
+2841,2027-02-09,erreur de date
+2874,2027-02-14,empêchement
+2889,2027-02-16,empêchement
+2975,2027-02-10,erreur de date
+2998,2027-02-10,empêchement
+2999,2027-02-10,spectacle modifié
+3001,2027-02-09,erreur de date
+3016,2027-02-15,empêchement
+3052,2027-02-18,empêchement
+3071,2027-02-14,empêchement
+3088,2027-02-09,erreur de date
+3089,2027-02-18,spectacle modifié
+3115,2027-02-22,empêchement
+3116,2027-02-21,empêchement
+3138,2027-02-17,empêchement
+3222,2027-02-19,empêchement
+3251,2027-02-18,empêchement
+3261,2027-02-12,empêchement
+3272,2027-02-10,double achat
+3287,2027-02-12,erreur de date
+3297,2027-02-10,empêchement
+3362,2027-02-13,spectacle modifié
+3380,2027-02-21,empêchement
+3426,2027-02-20,spectacle modifié
+3428,2027-02-15,empêchement
+3438,2027-02-14,empêchement
+3471,2027-02-17,spectacle modifié
+3492,2027-02-22,empêchement
+3499,2027-02-13,empêchement
+3504,2027-02-16,spectacle modifié
+3515,2027-02-18,spectacle modifié
+3551,2027-02-12,spectacle modifié
+3591,2027-02-12,erreur de date
+3608,2027-02-22,spectacle modifié
+3611,2027-02-11,erreur de date
+3633,2027-02-14,erreur de date
+3635,2027-02-11,empêchement
+3645,2027-02-23,empêchement
+3649,2027-02-24,empêchement
+3679,2027-02-14,empêchement
+3723,2027-02-12,erreur de date
+3800,2027-02-19,double achat
+3811,2027-02-11,erreur de date
+3818,2027-02-18,spectacle modifié
+3827,2027-02-21,empêchement
+3875,2027-02-21,spectacle modifié
+3954,2027-02-14,erreur de date
+3963,2027-02-12,erreur de date
+3979,2027-02-15,spectacle modifié
+3980,2027-02-13,erreur de date
+4015,2027-02-16,spectacle modifié
+4029,2027-02-14,empêchement
+4050,2027-02-12,empêchement
+4075,2027-02-18,empêchement
+4123,2027-02-19,empêchement
+4129,2027-02-13,empêchement
+4156,2027-02-12,empêchement
+4212,2027-02-14,erreur de date
+4233,2027-02-17,empêchement
+4238,2027-02-21,empêchement
+4253,2027-02-20,spectacle modifié
+4303,2027-02-21,empêchement
+4314,2027-02-13,erreur de date
+4352,2027-02-14,spectacle modifié
+4362,2027-02-20,empêchement
+4363,2027-02-21,empêchement
+4366,2027-02-18,empêchement
+4415,2027-02-16,empêchement
+4466,2027-02-25,double achat
+4477,2027-02-19,empêchement
+4489,2027-02-21,spectacle modifié
+4551,2027-02-19,empêchement
+4562,2027-02-21,erreur de date
+4565,2027-02-23,empêchement
+4638,2027-02-16,erreur de date
+4672,2027-02-17,empêchement
+4685,2027-02-23,empêchement
+4742,2027-02-17,double achat
+4763,2027-02-16,erreur de date
+4775,2027-02-19,empêchement
+4826,2027-02-23,empêchement
+4839,2027-02-15,empêchement
+4844,2027-02-23,empêchement
+4849,2027-02-26,empêchement
+4854,2027-02-15,erreur de date
+4860,2027-02-24,spectacle modifié
+4923,2027-02-16,empêchement
+4955,2027-02-23,empêchement
+4961,2027-02-23,empêchement
+4972,2027-02-21,spectacle modifié
+4980,2027-02-16,spectacle modifié
+5056,2027-02-16,erreur de date
+5058,2027-02-25,double achat
+5084,2027-02-15,empêchement
+5129,2027-02-18,double achat
+5184,2027-02-25,empêchement
+5197,2027-02-17,empêchement
+5209,2027-02-20,erreur de date
+5220,2027-02-21,spectacle modifié
+5248,2027-02-26,empêchement
+5258,2027-02-16,erreur de date
+5273,2027-02-19,empêchement
+5277,2027-02-22,empêchement
+5290,2027-02-21,empêchement
+5317,2027-02-16,empêchement
+5323,2027-02-16,empêchement
+5349,2027-03-01,empêchement
+5375,2027-02-16,erreur de date
+5385,2027-02-17,spectacle modifié
+5413,2027-02-21,erreur de date
+5429,2027-02-26,spectacle modifié
+5442,2027-02-20,empêchement
+5443,2027-02-20,empêchement
+5482,2027-02-21,empêchement
+5516,2027-02-23,empêchement
+5526,2027-02-17,erreur de date
+5558,2027-02-19,double achat
+5568,2027-02-21,spectacle modifié
+5612,2027-02-16,erreur de date
+5680,2027-02-22,empêchement
+5697,2027-02-22,empêchement
+5726,2027-02-25,empêchement
+5779,2027-02-21,empêchement
+5781,2027-02-20,double achat
+5818,2027-02-28,empêchement
+5844,2027-02-21,spectacle modifié
+5891,2027-03-02,double achat
+5895,2027-02-24,empêchement
+5913,2027-02-17,double achat
+5932,2027-02-19,empêchement
+5970,2027-02-21,empêchement
+6008,2027-02-21,empêchement
+6061,2027-02-24,empêchement
+6103,2027-02-25,empêchement
+6106,2027-02-23,erreur de date
+6120,2027-02-24,double achat
+6146,2027-02-19,erreur de date
+6151,2027-02-18,erreur de date
+6162,2027-03-02,empêchement
+6181,2027-02-21,double achat
+6188,2027-02-22,empêchement
+6215,2027-03-02,spectacle modifié
+6233,2027-02-20,erreur de date
+6243,2027-02-23,spectacle modifié
+6257,2027-03-02,spectacle modifié
+6259,2027-02-19,empêchement
+6266,2027-02-18,erreur de date
+6283,2027-02-19,empêchement
+6288,2027-02-24,empêchement
+6293,2027-02-23,spectacle modifié
+6294,2027-02-23,empêchement
+6353,2027-02-28,empêchement
+6369,2027-02-21,empêchement
+6372,2027-02-28,empêchement
+6459,2027-02-20,erreur de date
+6471,2027-02-19,erreur de date
+6482,2027-02-21,empêchement
+6549,2027-02-25,empêchement
+6618,2027-02-21,erreur de date
+6624,2027-02-28,spectacle modifié
+6664,2027-02-24,spectacle modifié
+6726,2027-02-25,erreur de date
+6800,2027-02-28,empêchement
+6806,2027-02-22,erreur de date
+6809,2027-02-25,empêchement
+6819,2027-03-04,empêchement
+6843,2027-03-01,empêchement
+6865,2027-02-21,erreur de date
+6876,2027-02-20,erreur de date
+6890,2027-03-01,double achat
+6973,2027-02-26,empêchement
+7012,2027-03-02,empêchement
+7049,2027-02-28,spectacle modifié
+7064,2027-02-22,empêchement
+7083,2027-02-21,erreur de date
+7107,2027-02-24,empêchement
+7110,2027-02-26,empêchement
+7116,2027-03-03,empêchement
+7144,2027-03-06,double achat
+7146,2027-02-24,spectacle modifié
+7196,2027-02-22,erreur de date
+7198,2027-02-27,empêchement
+7203,2027-03-04,empêchement
+7204,2027-02-23,erreur de date
+7215,2027-02-21,erreur de date
+7218,2027-02-21,erreur de date
+7234,2027-02-25,empêchement
+7240,2027-02-22,double achat
+7266,2027-02-23,spectacle modifié
+7277,2027-03-04,empêchement
+7291,2027-02-24,erreur de date
+7302,2027-02-25,empêchement
+7309,2027-02-22,empêchement
+7310,2027-03-04,empêchement
+7326,2027-02-28,spectacle modifié
+7388,2027-02-28,empêchement
+7395,2027-02-25,spectacle modifié
+7399,2027-03-01,empêchement
+7417,2027-03-05,empêchement
+7422,2027-03-02,spectacle modifié
+7423,2027-02-22,empêchement
+7430,2027-03-01,empêchement
+7448,2027-03-02,spectacle modifié
+7501,2027-02-23,empêchement
+7510,2027-02-26,empêchement
+7542,2027-03-02,double achat
+7554,2027-02-25,double achat
+7594,2027-03-05,spectacle modifié
+7600,2027-03-02,empêchement
+7630,2027-02-23,empêchement
+7669,2027-02-24,empêchement
+7694,2027-02-28,empêchement
+7697,2027-03-05,empêchement
+7741,2027-03-03,erreur de date
+7745,2027-03-04,empêchement
+7790,2027-03-01,empêchement
+7800,2027-02-24,empêchement
+7841,2027-02-28,erreur de date
+7854,2027-02-28,erreur de date
+7899,2027-03-02,spectacle modifié
+7908,2027-02-28,spectacle modifié
+7959,2027-02-26,empêchement
+8032,2027-03-03,empêchement
+8144,2027-02-24,empêchement
+8170,2027-03-01,spectacle modifié
+8173,2027-03-07,empêchement
+8178,2027-02-25,spectacle modifié
+8181,2027-03-08,empêchement
+8196,2027-02-26,spectacle modifié
+8239,2027-03-05,empêchement
+8256,2027-02-25,empêchement
+8275,2027-02-27,spectacle modifié
+8279,2027-02-27,erreur de date
+8335,2027-02-28,empêchement
+8425,2027-02-25,double achat
+8480,2027-03-03,double achat
+8485,2027-02-27,empêchement
+8486,2027-02-28,empêchement
+8494,2027-03-05,empêchement
+8572,2027-03-10,empêchement
+8625,2027-03-01,empêchement
+8645,2027-02-26,spectacle modifié
+8700,2027-03-07,empêchement
+8716,2027-02-26,empêchement
+8760,2027-03-02,empêchement
+8762,2027-03-03,empêchement
+8775,2027-02-26,double achat
+8821,2027-02-27,erreur de date
+8894,2027-03-09,spectacle modifié
+8909,2027-02-27,empêchement
+8920,2027-03-07,double achat
+8935,2027-03-07,empêchement
+9031,2027-03-03,empêchement
+9065,2027-02-27,empêchement
+9078,2027-03-08,empêchement
+9127,2027-02-26,empêchement
+9151,2027-03-07,empêchement
+9157,2027-02-28,empêchement
+9251,2027-03-04,spectacle modifié
+9265,2027-03-01,erreur de date
+9303,2027-03-11,spectacle modifié
+9330,2027-03-05,spectacle modifié
+9346,2027-03-01,erreur de date
+9366,2027-03-04,empêchement
+9432,2027-03-10,double achat
+9469,2027-02-28,erreur de date
+9498,2027-03-05,empêchement
+9503,2027-03-07,erreur de date
+9510,2027-03-02,spectacle modifié
+9530,2027-03-03,double achat
+9532,2027-03-01,empêchement
+9548,2027-03-13,empêchement
+9554,2027-03-10,spectacle modifié
+9583,2027-03-10,spectacle modifié
+9586,2027-03-10,spectacle modifié
+9597,2027-03-12,double achat
+9608,2027-03-01,empêchement
+9632,2027-02-28,erreur de date
+9634,2027-02-28,erreur de date
+9636,2027-03-02,erreur de date
+9659,2027-03-05,empêchement
+9690,2027-03-10,empêchement
+9713,2027-03-07,empêchement
+9754,2027-02-28,erreur de date
+9780,2027-03-01,empêchement
+9822,2027-02-28,erreur de date
+9871,2027-03-02,empêchement
+9896,2027-03-06,empêchement
+9902,2027-03-01,erreur de date
+9927,2027-03-03,erreur de date
+9958,2027-03-01,spectacle modifié
+9961,2027-03-06,empêchement
+9969,2027-03-03,empêchement
+9981,2027-03-13,empêchement
+9984,2027-03-13,erreur de date
+9993,2027-03-13,erreur de date
+9994,2027-03-10,empêchement
+10004,2027-03-09,erreur de date
+10034,2027-03-08,erreur de date
+10035,2027-03-18,empêchement
+10041,2027-03-09,erreur de date
+10049,2027-03-08,empêchement
+10057,2027-03-14,double achat
+10063,2027-03-19,empêchement
+10067,2027-03-11,erreur de date
+10081,2027-03-19,empêchement
+10087,2027-03-08,erreur de date
+10095,2027-03-09,empêchement
+10104,2027-03-09,double achat
+10128,2027-03-10,erreur de date
+10132,2027-03-16,empêchement
+10134,2027-03-11,erreur de date
+10143,2027-03-10,spectacle modifié
+10144,2027-03-13,erreur de date
+10146,2027-03-09,erreur de date
+10198,2027-03-16,empêchement
+10212,2027-03-08,erreur de date
+10218,2027-03-09,erreur de date
+10222,2027-03-22,empêchement
+10225,2027-03-09,erreur de date
+10240,2027-03-14,erreur de date
+10276,2027-03-11,erreur de date
+10277,2027-03-12,erreur de date
+10282,2027-03-12,erreur de date
+10292,2027-03-12,erreur de date
+10293,2027-03-12,erreur de date
+10300,2027-03-10,erreur de date
+10311,2027-03-09,erreur de date
+10314,2027-03-12,erreur de date
+10336,2027-03-22,empêchement
+10337,2027-03-15,spectacle modifié
+10375,2027-03-09,erreur de date
+10376,2027-03-09,erreur de date
+10409,2027-03-12,erreur de date
+10414,2027-03-14,erreur de date
+10426,2027-03-09,erreur de date
+10438,2027-03-15,empêchement
+10441,2027-03-14,erreur de date
+10446,2027-03-11,erreur de date
+10469,2027-03-17,erreur de date
+10489,2027-03-11,erreur de date
+10507,2027-03-18,empêchement
+10528,2027-03-13,erreur de date
+10553,2027-03-13,erreur de date
+10563,2027-03-13,erreur de date
+10566,2027-03-11,erreur de date
+10571,2027-03-11,erreur de date
+10597,2027-03-17,empêchement
+10598,2027-03-14,empêchement
+10601,2027-03-10,erreur de date
+10603,2027-03-13,erreur de date
+10604,2027-03-13,spectacle modifié
+10626,2027-03-13,erreur de date
+10636,2027-03-12,erreur de date
+10640,2027-03-20,spectacle modifié
+10645,2027-03-15,erreur de date
+10655,2027-03-13,empêchement
+10688,2027-03-11,erreur de date
+10692,2027-03-10,erreur de date
+10693,2027-03-20,empêchement
+10708,2027-03-19,empêchement
+10715,2027-03-18,spectacle modifié
+10718,2027-03-12,empêchement
+10735,2027-03-18,erreur de date
+10745,2027-03-11,erreur de date
+10746,2027-03-12,empêchement
+10821,2027-03-19,empêchement
+10831,2027-03-14,empêchement
+10837,2027-03-11,erreur de date
+10838,2027-03-11,erreur de date
+10876,2027-03-19,spectacle modifié
+10903,2027-03-16,erreur de date
+10951,2027-03-16,empêchement
+11026,2027-03-13,erreur de date
+11039,2027-03-16,double achat
+11069,2027-03-22,empêchement
+11080,2027-03-13,erreur de date
+11084,2027-03-13,erreur de date
+11103,2027-03-13,erreur de date
+11126,2027-03-18,empêchement
+11131,2027-03-15,double achat
+11153,2027-03-16,empêchement
+11202,2027-03-15,empêchement
+11206,2027-03-16,empêchement
+11218,2027-03-13,erreur de date
+11254,2027-03-13,erreur de date
+11262,2027-03-15,empêchement
+11293,2027-03-16,spectacle modifié
+11296,2027-03-13,spectacle modifié
+11378,2027-03-15,erreur de date
+11407,2027-03-19,empêchement
+11413,2027-03-13,erreur de date
+11416,2027-03-21,spectacle modifié
+11461,2027-03-17,empêchement
+11464,2027-03-25,empêchement
+11476,2027-03-25,spectacle modifié
+11480,2027-03-14,erreur de date
+11500,2027-03-18,spectacle modifié
+11507,2027-03-16,erreur de date
+11512,2027-03-14,erreur de date
+11541,2027-03-13,erreur de date
+11559,2027-03-13,erreur de date
+11580,2027-03-15,erreur de date
+11595,2027-03-18,erreur de date
+11608,2027-03-14,erreur de date
+11620,2027-03-19,spectacle modifié
+11646,2027-03-13,erreur de date
+11657,2027-03-26,empêchement
+11668,2027-03-25,empêchement
+11671,2027-03-20,empêchement
+11696,2027-03-15,erreur de date
+11699,2027-03-15,spectacle modifié
+11703,2027-03-14,erreur de date
+11728,2027-03-22,empêchement
+11745,2027-03-16,empêchement
+11748,2027-03-27,empêchement
+11772,2027-03-16,erreur de date
+11781,2027-03-22,empêchement
+11797,2027-03-14,erreur de date
+11813,2027-03-24,double achat
+11824,2027-03-16,erreur de date
+11865,2027-03-16,erreur de date
+11894,2027-03-14,spectacle modifié
+11905,2027-03-19,erreur de date
+11907,2027-03-16,spectacle modifié
+11953,2027-03-14,erreur de date
+11957,2027-03-14,erreur de date
+11985,2027-03-20,erreur de date
+12005,2027-03-15,empêchement
+12029,2027-03-15,erreur de date
+12055,2027-03-28,empêchement
+12069,2027-03-17,spectacle modifié
+12071,2027-03-24,empêchement
+12080,2027-03-16,erreur de date
+12113,2027-03-16,erreur de date
+12115,2027-03-20,empêchement
+12118,2027-03-15,empêchement
+12124,2027-03-16,erreur de date
+12135,2027-03-21,empêchement
+12141,2027-03-17,erreur de date
+12151,2027-03-15,erreur de date
+12161,2027-03-19,empêchement
+12170,2027-03-15,erreur de date
+12177,2027-03-15,empêchement
+12206,2027-03-22,empêchement
+12233,2027-03-26,empêchement
+12250,2027-03-25,empêchement
+12279,2027-03-17,empêchement
+12285,2027-03-17,spectacle modifié
+12288,2027-03-15,erreur de date
+12303,2027-03-16,erreur de date
+12326,2027-03-18,erreur de date
+12329,2027-03-17,erreur de date
+12336,2027-03-18,erreur de date
+12380,2027-03-25,empêchement
+12390,2027-03-16,erreur de date
+12401,2027-03-16,erreur de date
+12422,2027-03-17,erreur de date
+12431,2027-03-17,erreur de date
+12442,2027-03-16,erreur de date
+12448,2027-03-29,empêchement
+12516,2027-03-18,empêchement
+12520,2027-03-21,erreur de date
+12538,2027-03-22,empêchement
+12548,2027-03-17,empêchement
+12597,2027-03-28,empêchement
+12601,2027-03-18,empêchement
+12609,2027-03-29,empêchement
+12625,2027-03-16,erreur de date
+12662,2027-03-17,erreur de date
+12682,2027-03-19,erreur de date
+12703,2027-03-28,spectacle modifié
+12716,2027-03-20,empêchement
+12717,2027-03-17,erreur de date
+12750,2027-03-22,erreur de date
+12777,2027-03-25,erreur de date
+12780,2027-03-17,erreur de date
+12794,2027-03-23,empêchement
+12826,2027-03-18,double achat
+12846,2027-03-19,double achat
+12850,2027-03-26,empêchement
+12860,2027-03-17,erreur de date
+12871,2027-03-30,spectacle modifié
+12897,2027-03-19,erreur de date
+12910,2027-03-25,erreur de date
+12923,2027-03-17,erreur de date
+12943,2027-03-18,empêchement
+12949,2027-03-18,erreur de date
+12975,2027-03-19,spectacle modifié
+13006,2027-03-17,erreur de date
+13008,2027-03-17,erreur de date
+13009,2027-03-24,empêchement
+13044,2027-03-20,erreur de date
+13066,2027-03-18,erreur de date
+13083,2027-03-18,erreur de date
+13090,2027-03-19,erreur de date
+13097,2027-03-20,empêchement
+13109,2027-03-18,erreur de date
+13117,2027-03-23,spectacle modifié
+13119,2027-03-18,erreur de date
+13144,2027-03-23,empêchement
+13177,2027-03-20,erreur de date
+13186,2027-03-21,erreur de date
+13192,2027-03-27,spectacle modifié
+13208,2027-03-20,empêchement
+13245,2027-03-22,empêchement
+13265,2027-03-20,erreur de date
+13293,2027-03-19,erreur de date
+13296,2027-03-18,erreur de date
+13305,2027-03-18,empêchement
+13321,2027-03-28,empêchement
+13326,2027-03-18,erreur de date
+13329,2027-03-25,empêchement
+13354,2027-03-25,empêchement
+13355,2027-03-23,erreur de date
+13365,2027-03-23,empêchement
+13375,2027-03-19,double achat
+13380,2027-03-20,erreur de date
+13397,2027-03-21,empêchement
+13404,2027-03-30,spectacle modifié
+13412,2027-03-19,erreur de date
+13433,2027-03-20,erreur de date
+13464,2027-03-24,erreur de date
+13481,2027-03-28,empêchement
+13482,2027-03-31,empêchement
+13515,2027-03-29,empêchement
+13534,2027-03-19,empêchement
+13537,2027-03-20,erreur de date
+13564,2027-03-19,empêchement
+13570,2027-03-19,erreur de date
+13589,2027-03-21,erreur de date
+13597,2027-03-20,erreur de date
+13602,2027-03-20,erreur de date
+13609,2027-03-29,empêchement
+13611,2027-03-20,erreur de date
+13626,2027-03-26,empêchement
+13635,2027-03-19,double achat
+13642,2027-03-21,erreur de date
+13653,2027-03-24,erreur de date
+13656,2027-03-19,erreur de date
+13660,2027-03-22,erreur de date
+13662,2027-03-20,erreur de date
+13695,2027-03-19,erreur de date
+13709,2027-03-20,erreur de date
+13722,2027-03-23,double achat
+13726,2027-03-23,empêchement
+13734,2027-03-19,spectacle modifié
+13739,2027-03-31,empêchement
+13749,2027-03-19,erreur de date
+13750,2027-03-20,double achat
+13752,2027-03-31,empêchement
+13779,2027-03-20,erreur de date
+13794,2027-03-19,erreur de date
+13795,2027-03-19,erreur de date
+13804,2027-03-19,erreur de date
+13807,2027-03-25,empêchement
+13824,2027-03-21,erreur de date
+13899,2027-03-28,empêchement
+13901,2027-03-22,erreur de date
+13905,2027-03-25,erreur de date
+13919,2027-03-20,erreur de date
+13940,2027-03-22,erreur de date
+13947,2027-03-20,spectacle modifié
+13954,2027-03-27,empêchement
+13959,2027-03-28,spectacle modifié
+13964,2027-03-20,erreur de date
+13984,2027-03-29,empêchement
+13991,2027-03-22,erreur de date
+14004,2027-03-26,empêchement
+14028,2027-03-27,empêchement
+14044,2027-03-29,empêchement
+14059,2027-03-22,spectacle modifié
+14070,2027-03-20,erreur de date
+14072,2027-03-31,empêchement
+14083,2027-03-21,erreur de date
+14108,2027-03-26,empêchement
+14137,2027-03-20,erreur de date
+14165,2027-03-21,erreur de date
+14176,2027-03-21,erreur de date
+14178,2027-03-20,empêchement
+14211,2027-03-31,empêchement
+14220,2027-03-22,empêchement
+14226,2027-03-25,empêchement
+14232,2027-03-22,erreur de date
+14236,2027-03-22,erreur de date
+14268,2027-03-25,double achat
+14285,2027-03-24,spectacle modifié
+14332,2027-03-24,empêchement
+14338,2027-03-22,double achat
+14352,2027-03-27,empêchement
+14354,2027-03-22,double achat
+14364,2027-04-03,spectacle modifié
+14367,2027-03-24,erreur de date
+14375,2027-03-21,erreur de date
+14455,2027-03-30,spectacle modifié
+14485,2027-03-22,erreur de date
+14497,2027-03-22,erreur de date
+14499,2027-03-28,double achat
+14537,2027-03-22,erreur de date
+14559,2027-03-22,erreur de date
+14571,2027-03-22,double achat
+14585,2027-03-23,empêchement
+14592,2027-03-29,erreur de date
+14614,2027-03-22,erreur de date
+14624,2027-03-27,erreur de date
+14669,2027-04-01,spectacle modifié
+14679,2027-03-23,spectacle modifié
+14682,2027-03-24,spectacle modifié
+14691,2027-03-30,erreur de date
+14697,2027-03-22,erreur de date
+14725,2027-03-28,spectacle modifié
+14746,2027-04-02,empêchement
+14748,2027-03-24,empêchement
+14750,2027-04-04,empêchement
+14758,2027-03-25,erreur de date
+14784,2027-04-01,spectacle modifié
+14796,2027-03-27,spectacle modifié
+14798,2027-03-24,erreur de date
+14811,2027-03-25,empêchement
+14845,2027-03-31,empêchement
+14849,2027-04-03,empêchement
+14868,2027-03-28,spectacle modifié
+14886,2027-03-24,empêchement
+14887,2027-03-22,erreur de date
+14897,2027-03-23,erreur de date
+14909,2027-03-22,erreur de date
+14935,2027-03-27,empêchement
+14940,2027-03-24,erreur de date
+14964,2027-03-23,erreur de date
+14972,2027-03-26,spectacle modifié
+14985,2027-03-24,erreur de date
+14993,2027-03-28,erreur de date
+15009,2027-04-03,spectacle modifié
+15011,2027-03-25,double achat
+15024,2027-04-03,empêchement
+15045,2027-03-31,erreur de date
+15050,2027-03-25,empêchement
+15068,2027-03-26,erreur de date
+15069,2027-03-24,spectacle modifié
+15124,2027-03-24,empêchement
+15153,2027-03-31,empêchement
+15163,2027-03-25,erreur de date
+15189,2027-03-26,spectacle modifié
+15193,2027-03-26,double achat
+15213,2027-03-23,erreur de date
+15214,2027-04-03,empêchement
+15217,2027-03-26,erreur de date
+15222,2027-03-24,erreur de date
+15225,2027-03-25,erreur de date
+15234,2027-04-05,empêchement
+15287,2027-03-23,erreur de date
+15292,2027-03-26,erreur de date
+15321,2027-03-25,erreur de date
+15340,2027-03-29,erreur de date
+15346,2027-03-24,erreur de date
+15347,2027-03-24,erreur de date
+15360,2027-04-02,double achat
+15379,2027-03-24,erreur de date
+15450,2027-03-29,erreur de date
+15479,2027-04-05,spectacle modifié
+15484,2027-03-24,erreur de date
+15495,2027-04-01,erreur de date
+15515,2027-03-29,erreur de date
+15518,2027-04-06,spectacle modifié
+15541,2027-03-29,spectacle modifié
+15549,2027-04-04,empêchement
+15611,2027-04-06,spectacle modifié
+15622,2027-03-26,erreur de date
+15645,2027-03-26,erreur de date
+15678,2027-03-29,double achat
+15687,2027-03-27,erreur de date
+15692,2027-03-26,erreur de date
+15698,2027-04-06,empêchement
+15706,2027-03-26,erreur de date
+15724,2027-03-28,empêchement
+15731,2027-04-06,empêchement
+15740,2027-03-25,erreur de date
+15750,2027-03-25,empêchement
+15752,2027-03-27,erreur de date
+15754,2027-03-25,spectacle modifié
+15767,2027-04-04,double achat
+15783,2027-03-27,spectacle modifié
+15788,2027-04-03,empêchement
+15791,2027-03-26,erreur de date
+15808,2027-03-25,empêchement
+15829,2027-03-25,erreur de date
+15836,2027-03-26,erreur de date
+15837,2027-04-03,empêchement
+15859,2027-04-05,empêchement
+15867,2027-03-25,erreur de date
+15882,2027-03-26,erreur de date
+15891,2027-04-05,double achat
+15905,2027-03-27,erreur de date
+15912,2027-04-04,empêchement
+15926,2027-03-25,erreur de date
+15945,2027-03-28,erreur de date
+15952,2027-03-31,empêchement
+15954,2027-04-03,spectacle modifié
+15964,2027-03-25,erreur de date
+15966,2027-03-26,empêchement
+16009,2027-04-04,empêchement
+16022,2027-03-25,erreur de date
+16044,2027-03-27,empêchement
+16045,2027-03-25,erreur de date
+16048,2027-03-29,double achat
+16053,2027-03-25,empêchement
+16060,2027-04-05,empêchement
+16062,2027-04-05,empêchement
+16077,2027-04-06,empêchement
+16082,2027-04-04,double achat
+16123,2027-03-27,erreur de date
+16147,2027-03-27,erreur de date

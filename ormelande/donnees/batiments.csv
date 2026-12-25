@@ -1,0 +1,61 @@
+batiment_id,nom,usage,surface_m2,annee_construction,heures_ouverture_semaine,extincteurs,renove_ete_2025
+1,Mairie Halle,mairie,960,1958,45,7,oui
+2,Gymnase Plaine,gymnase,1250,1973,74,10,non
+3,Mairie Douves,mairie,680,1982,40,6,non
+4,Salle Kiosque,salle des fêtes,400,1993,20,3,non
+5,École Tilleuls,école,1290,1954,36,10,oui
+6,Crèche Écureuils,crèche,605,1999,54,6,non
+7,Gymnase Rivière,gymnase,1335,1992,72,11,non
+8,Gymnase Stade,gymnase,1810,1963,79,12,non
+9,École Pervenches,école,1320,1983,39,9,non
+10,Gymnase Bouleaux,gymnase,2400,1993,73,16,non
+11,Crèche Libellules,crèche,700,1966,64,6,oui
+12,Gymnase Charmes,gymnase,1355,1973,71,8,oui
+13,École Lavoir,école,625,1978,41,6,oui
+14,Mairie Clocher,mairie,595,1987,37,7,non
+15,École Vergers,école,795,1982,28,6,non
+16,Crèche Coccinelles,crèche,525,1977,46,6,non
+17,Salle Pressoir,salle des fêtes,595,1978,23,5,non
+18,Mairie Écluse,mairie,1120,1973,44,8,non
+19,Gymnase Marronniers,gymnase,1465,1984,68,10,oui
+20,Mairie Lisière,mairie,710,1970,43,4,non
+21,École Bleuets,école,965,1968,39,7,oui
+22,Piscine Nénuphars,piscine,1900,2009,86,15,non
+23,École Grand-Pré,école,2350,1971,40,17,oui
+24,Salle Futaie,salle des fêtes,500,1988,19,4,non
+25,École Remparts,école,1415,1976,46,9,non
+26,Salle Aubépine,salle des fêtes,545,1972,23,4,non
+27,Salle Cerisaie,salle des fêtes,485,1981,20,6,non
+28,École Hirondelles,école,1430,1960,49,11,oui
+29,École Mésanges,école,2070,1936,46,17,non
+30,École Sureaux,école,1605,2001,37,12,non
+31,École Moulin-Neuf,école,1320,1969,40,10,oui
+32,Salle Bruyère,salle des fêtes,430,1994,20,4,non
+33,Crèche Coquelicots,crèche,870,1964,55,7,oui
+34,Mairie Centre,mairie,835,1952,41,6,oui
+35,École Ormeaux,école,1475,1991,40,13,non
+36,Médiathèque Verrière,médiathèque,1145,1976,40,9,non
+37,Mairie Gué,mairie,680,1974,43,4,non
+38,Salle Grange,salle des fêtes,555,1964,17,7,non
+39,Gymnase Érables,gymnase,1805,2012,79,14,non
+40,Gymnase Vallon,gymnase,1635,1976,68,11,oui
+41,Mairie Prieuré,mairie,520,1959,41,5,oui
+42,Salle Source,salle des fêtes,315,1994,16,3,non
+43,Mairie Terrasse,mairie,775,1973,42,5,non
+44,École Passerelle,école,1310,1973,51,9,non
+45,Mairie Bourg,mairie,470,1987,46,4,non
+46,Crèche Grillons,crèche,420,1970,58,4,non
+47,Gymnase Acacias,gymnase,1010,1958,75,7,oui
+48,École Peupliers,école,1560,1982,46,12,oui
+49,École Noisetiers,école,650,1975,47,6,non
+50,Médiathèque Belvédère,médiathèque,1660,1979,33,11,non
+51,Mairie Ruelle,mairie,420,1972,45,4,non
+52,École Roseaux,école,1550,1962,47,10,non
+53,Salle Tonnelle,salle des fêtes,325,1929,25,2,oui
+54,École Glycines,école,1590,1954,41,11,oui
+55,Crèche Papillons,crèche,700,1984,59,5,non
+56,École Coteaux,école,1235,1965,47,9,oui
+57,École Fontaine,école,1540,1984,41,11,non
+58,Médiathèque Canal,médiathèque,840,1966,36,6,non
+59,École Alouettes,école,1270,1993,32,9,non
+60,Salle Vieux-Four,salle des fêtes,1080,1944,21,9,oui

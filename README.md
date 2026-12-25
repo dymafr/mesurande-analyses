@@ -10,6 +10,7 @@ Les dossiers d’analyse de Mesurande, un cabinet d’études de données imagin
 | `sauvelande` | jardinerie en ligne | Trois chiffres d’affaires : lequel est le bon ? |
 | `donavive` | association | Deux fichiers de donateurs à réunir : combien de personnes ? |
 | `cyclovoise` | association d’usagers du vélo | Rouler est-il plus dangereux ? |
+| `tarnelis` | école de musique par abonnement | Les abonnés partent-ils plus vite qu’avant ? |
 
 Dans chaque dossier de client : `demande` (les messages du client, à lire dans l’ordre) et `donnees` (les fichiers reçus).
 
@@ -19,7 +20,7 @@ Les corrigés de chaque mission sont sur une branche à part du dépôt, dans un
 
 1. Installez [uv](https://docs.astral.sh/uv/), puis lancez `uv sync` dans ce dossier.
 2. Copiez `.env.exemple` en `.env` et complétez-le avec les accès de votre serveur MySQL.
-3. Chargez la base de Sauvelande dans MySQL : `mysql -u root -p --commands -e "source sauvelande/donnees/sauvelande.sql"`.
+3. Chargez la base de Sauvelande dans MySQL : `mysql -u root -p --commands -e "source sauvelande/donnees/sauvelande.sql"`. Faites de même pour celle de Tarnelis, avec `tarnelis/donnees/tarnelis.sql`.
 4. Lancez `uv run verifier.py` : chaque ligne doit afficher « OK ».
 
 Toutes les personnes et toutes les entreprises de ces dossiers sont imaginaires. Leurs données sont fabriquées pour l’exercice, sauf celles de Cyclovoise, publiques et réelles : voir `cyclovoise/SOURCE.md`.

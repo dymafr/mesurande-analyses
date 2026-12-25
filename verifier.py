@@ -19,7 +19,10 @@ FICHIERS = [
     "sauvelande/donnees/rapport-marketing-septembre-2026.xlsx",
     "sauvelande/donnees/sauvelande.sql",
 ]
-BASES = {"sauvelande": {"commandes": 20980, "lignes_commande": 46813}}
+BASES = {
+    "sauvelande": {"commandes": 20980, "lignes_commande": 46813},
+    "tarnelis": {"abonnes": 7927, "abonnements": 8771, "echeances": 64622},
+}
 
 erreurs = 0
 

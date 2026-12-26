@@ -1,0 +1,901 @@
+client;activite;secteur;remise_pct;client_depuis
+C0001;Mairie;Secteur nord;10;2019-07-05
+C0002;Association;Secteur nord;5;2017-12-21
+C0003;Mairie;Secteur nord;12;2022-05-18
+C0004;Association;Secteur sud;5;2018-12-01
+C0005;Agence événementielle;Secteur nord;0;2017-12-30
+C0006;Entreprise du bâtiment;Secteur nord;8;2025-04-28
+C0007;Traiteur;Secteur nord;0;2019-08-31
+C0008;Mairie;Secteur est;0;2023-02-28
+C0009;Entreprise du bâtiment;Secteur nord;5;2022-06-24
+C0010;Entreprise du bâtiment;Secteur ouest;15;2020-11-28
+C0011;Association;Secteur nord;15;2016-05-25
+C0012;Traiteur;Secteur nord;0;2017-05-13
+C0013;Entreprise du bâtiment;Secteur ouest;0;2016-06-14
+C0014;Agence événementielle;Secteur est;5;2020-01-04
+C0015;Mairie;Secteur sud;5;2024-12-02
+C0016;Traiteur;Secteur nord;0;2019-05-22
+C0017;Entreprise du bâtiment;Secteur sud;0;2023-10-18
+C0018;Entreprise du bâtiment;Secteur nord;0;2025-01-14
+C0019;Agence événementielle;Secteur sud;0;2017-03-08
+C0020;Traiteur;Secteur est;0;2017-11-08
+C0021;Agence événementielle;Secteur sud;5;2025-07-29
+C0022;Mairie;Secteur nord;0;2024-03-08
+C0023;Entreprise du bâtiment;Secteur est;15;2021-09-24
+C0024;Entreprise du bâtiment;Secteur ouest;0;2019-07-24
+C0025;Entreprise du bâtiment;Secteur ouest;0;2016-07-22
+C0026;Agence événementielle;Secteur sud;0;2024-01-09
+C0027;Association;Secteur sud;22;2019-10-09
+C0028;Traiteur;Secteur ouest;5;2023-07-04
+C0029;Mairie;Secteur ouest;0;2023-04-10
+C0030;Entreprise du bâtiment;Secteur nord;0;2019-08-08
+C0031;Mairie;Secteur sud;0;2019-09-14
+C0032;Entreprise du bâtiment;Secteur sud;0;2022-07-25
+C0033;Mairie;Secteur ouest;0;2020-12-09
+C0034;Traiteur;Secteur ouest;0;2024-01-24
+C0035;Traiteur;Secteur nord;0;2016-06-13
+C0036;Agence événementielle;Secteur nord;10;2016-09-18
+C0037;Association;Secteur est;10;2022-01-05
+C0038;Traiteur;Secteur est;0;2016-12-27
+C0039;Mairie;Secteur ouest;8;2016-07-23
+C0040;Traiteur;Secteur est;5;2017-04-10
+C0041;Traiteur;Secteur ouest;8;2016-10-30
+C0042;Mairie;Secteur ouest;25;2020-02-27
+C0043;Traiteur;Secteur sud;8;2023-10-04
+C0044;Traiteur;Secteur nord;0;2021-01-20
+C0045;Agence événementielle;Secteur est;0;2016-11-16
+C0046;Agence événementielle;Secteur ouest;5;2018-08-05
+C0047;Entreprise du bâtiment;Secteur sud;18;2024-07-02
+C0048;Mairie;Secteur sud;0;2025-02-27
+C0049;Entreprise du bâtiment;Secteur est;10;2018-08-10
+C0050;Mairie;Secteur nord;0;2023-05-31
+C0051;Mairie;Secteur est;12;2025-01-31
+C0052;Agence événementielle;Secteur est;10;2018-07-15
+C0053;Agence événementielle;Secteur est;5;2023-03-13
+C0054;Traiteur;Secteur sud;5;2019-07-09
+C0055;Association;Secteur sud;0;2018-09-14
+C0056;Agence événementielle;Secteur ouest;10;2018-03-07
+C0057;Mairie;Secteur nord;5;2018-12-02
+C0058;Agence événementielle;Secteur est;0;2025-01-19
+C0059;Association;Secteur est;0;2022-12-03
+C0060;Traiteur;Secteur ouest;5;2016-02-17
+C0061;Traiteur;Secteur nord;0;2019-05-14
+C0062;Entreprise du bâtiment;Secteur ouest;0;2018-04-25
+C0063;Association;Secteur sud;0;2017-02-15
+C0064;Mairie;Secteur sud;0;2020-11-26
+C0065;Traiteur;Secteur est;0;2019-10-07
+C0066;Traiteur;Secteur nord;0;2025-05-02
+C0067;Agence événementielle;Secteur nord;5;2016-11-20
+C0068;Entreprise du bâtiment;Secteur ouest;0;2021-10-05
+C0069;Entreprise du bâtiment;Secteur ouest;0;2022-01-04
+C0070;Entreprise du bâtiment;Secteur ouest;22;2016-12-20
+C0071;Agence événementielle;Secteur nord;0;2016-09-30
+C0072;Entreprise du bâtiment;Secteur est;0;2018-07-08
+C0073;Entreprise du bâtiment;Secteur sud;15;2021-01-09
+C0074;Entreprise du bâtiment;Secteur nord;0;2018-05-11
+C0075;Mairie;Secteur sud;0;2021-07-29
+C0076;Traiteur;Secteur nord;0;2016-12-04
+C0077;Traiteur;Secteur est;18;2019-12-23
+C0078;Traiteur;Secteur sud;0;2019-02-23
+C0079;Entreprise du bâtiment;Secteur ouest;18;2023-02-28
+C0080;Traiteur;Secteur sud;0;2024-05-16
+C0081;Association;Secteur est;0;2024-08-21
+C0082;Mairie;Secteur nord;0;2016-03-07
+C0083;Association;Secteur est;0;2024-12-31
+C0084;Traiteur;Secteur nord;5;2025-01-24
+C0085;Association;Secteur nord;0;2023-12-07
+C0086;Traiteur;Secteur nord;15;2018-08-13
+C0087;Mairie;Secteur ouest;5;2023-08-07
+C0088;Association;Secteur sud;0;2021-10-27
+C0089;Entreprise du bâtiment;Secteur sud;5;2019-04-24
+C0090;Traiteur;Secteur ouest;0;2020-03-30
+C0091;Entreprise du bâtiment;Secteur sud;0;2024-07-02
+C0092;Traiteur;Secteur est;0;2021-02-11
+C0093;Agence événementielle;Secteur ouest;0;2022-10-16
+C0094;Entreprise du bâtiment;Secteur est;0;2017-01-13
+C0095;Agence événementielle;Secteur ouest;15;2017-05-14
+C0096;Entreprise du bâtiment;Secteur sud;0;2017-12-14
+C0097;Agence événementielle;Secteur sud;0;2016-07-28
+C0098;Entreprise du bâtiment;Secteur ouest;0;2020-11-05
+C0099;Traiteur;Secteur sud;0;2017-12-29
+C0100;Mairie;Secteur ouest;0;2021-04-22
+C0101;Entreprise du bâtiment;Secteur sud;5;2021-06-19
+C0102;Agence événementielle;Secteur est;0;2019-04-26
+C0103;Association;Secteur sud;0;2018-06-23
+C0104;Entreprise du bâtiment;Secteur sud;5;2023-05-27
+C0105;Mairie;Secteur est;12;2020-02-04
+C0106;Traiteur;Secteur est;0;2016-11-15
+C0107;Entreprise du bâtiment;Secteur est;12;2016-02-19
+C0108;Association;Secteur ouest;10;2017-02-27
+C0109;Agence événementielle;Secteur nord;12;2017-12-25
+C0110;Traiteur;Secteur sud;0;2016-05-08
+C0111;Agence événementielle;Secteur ouest;0;2019-06-20
+C0112;Association;Secteur nord;0;2022-12-08
+C0113;Entreprise du bâtiment;Secteur sud;5;2016-04-06
+C0114;Entreprise du bâtiment;Secteur est;0;2016-12-08
+C0115;Traiteur;Secteur sud;8;2024-09-05
+C0116;Entreprise du bâtiment;Secteur nord;0;2018-03-18
+C0117;Agence événementielle;Secteur ouest;0;2016-05-01
+C0118;Traiteur;Secteur est;0;2018-11-22
+C0119;Traiteur;Secteur nord;5;2018-11-14
+C0120;Agence événementielle;Secteur est;8;2022-12-08
+C0121;Association;Secteur est;0;2024-05-08
+C0122;Entreprise du bâtiment;Secteur est;0;2018-07-14
+C0123;Entreprise du bâtiment;Secteur nord;8;2017-04-16
+C0124;Traiteur;Secteur est;0;2017-03-25
+C0125;Traiteur;Secteur est;0;2021-05-12
+C0126;Agence événementielle;Secteur sud;0;2023-10-03
+C0127;Association;Secteur nord;15;2022-04-03
+C0128;Traiteur;Secteur nord;18;2019-11-24
+C0129;Entreprise du bâtiment;Secteur est;0;2023-07-05
+C0130;Traiteur;Secteur est;0;2023-06-13
+C0131;Traiteur;Secteur sud;0;2020-07-26
+C0132;Mairie;Secteur nord;5;2021-12-18
+C0133;Traiteur;Secteur est;0;2024-08-23
+C0134;Entreprise du bâtiment;Secteur ouest;8;2021-03-18
+C0135;Mairie;Secteur ouest;15;2023-01-29
+C0136;Traiteur;Secteur ouest;0;2021-03-18
+C0137;Traiteur;Secteur nord;0;2023-11-10
+C0138;Mairie;Secteur nord;0;2016-01-01
+C0139;Mairie;Secteur est;12;2023-03-27
+C0140;Agence événementielle;Secteur nord;5;2017-01-17
+C0141;Association;Secteur est;8;2024-09-20
+C0142;Entreprise du bâtiment;Secteur ouest;5;2023-05-06
+C0143;Traiteur;Secteur sud;0;2020-02-15
+C0144;Traiteur;Secteur sud;15;2017-03-12
+C0145;Association;Secteur est;12;2024-05-16
+C0146;Entreprise du bâtiment;Secteur nord;0;2017-06-01
+C0147;Traiteur;Secteur sud;0;2025-03-31
+C0148;Mairie;Secteur est;12;2018-04-18
+C0149;Traiteur;Secteur est;0;2017-09-03
+C0150;Mairie;Secteur sud;0;2023-07-02
+C0151;Association;Secteur est;0;2023-09-24
+C0152;Agence événementielle;Secteur est;5;2021-01-25
+C0153;Agence événementielle;Secteur ouest;8;2023-05-01
+C0154;Agence événementielle;Secteur sud;0;2023-07-20
+C0155;Traiteur;Secteur nord;5;2024-11-27
+C0156;Entreprise du bâtiment;Secteur est;0;2019-04-23
+C0157;Traiteur;Secteur sud;0;2024-02-02
+C0158;Agence événementielle;Secteur ouest;5;2025-03-23
+C0159;Entreprise du bâtiment;Secteur nord;0;2020-11-24
+C0160;Traiteur;Secteur nord;0;2017-10-13
+C0161;Traiteur;Secteur sud;0;2020-06-23
+C0162;Traiteur;Secteur sud;0;2019-01-25
+C0163;Agence événementielle;Secteur nord;0;2022-08-11
+C0164;Association;Secteur est;5;2020-10-30
+C0165;Mairie;Secteur nord;0;2019-01-19
+C0166;Entreprise du bâtiment;Secteur ouest;0;2019-09-28
+C0167;Agence événementielle;Secteur ouest;5;2023-08-03
+C0168;Traiteur;Secteur sud;0;2018-04-30
+C0169;Mairie;Secteur est;0;2018-05-20
+C0170;Entreprise du bâtiment;Secteur ouest;0;2025-01-05
+C0171;Mairie;Secteur sud;0;2024-04-03
+C0172;Entreprise du bâtiment;Secteur sud;0;2025-04-14
+C0173;Traiteur;Secteur ouest;5;2018-10-27
+C0174;Mairie;Secteur ouest;0;2022-02-16
+C0175;Entreprise du bâtiment;Secteur ouest;0;2021-08-09
+C0176;Association;Secteur ouest;18;2022-12-20
+C0177;Agence événementielle;Secteur nord;18;2020-05-09
+C0178;Agence événementielle;Secteur ouest;0;2022-04-13
+C0179;Association;Secteur nord;10;2024-06-15
+C0180;Traiteur;Secteur nord;5;2023-01-22
+C0181;Traiteur;Secteur ouest;0;2021-07-01
+C0182;Agence événementielle;Secteur ouest;5;2020-08-07
+C0183;Association;Secteur est;0;2017-04-29
+C0184;Traiteur;Secteur ouest;0;2024-12-11
+C0185;Association;Secteur ouest;0;2019-07-16
+C0186;Traiteur;Secteur ouest;0;2022-05-01
+C0187;Agence événementielle;Secteur ouest;15;2020-07-04
+C0188;Traiteur;Secteur ouest;5;2025-01-10
+C0189;Agence événementielle;Secteur ouest;0;2020-08-23
+C0190;Mairie;Secteur nord;0;2017-04-18
+C0191;Mairie;Secteur ouest;0;2024-05-18
+C0192;Traiteur;Secteur nord;5;2024-08-31
+C0193;Mairie;Secteur est;0;2016-03-29
+C0194;Entreprise du bâtiment;Secteur sud;0;2021-02-14
+C0195;Traiteur;Secteur est;0;2021-03-19
+C0196;Association;Secteur est;5;2019-08-20
+C0197;Entreprise du bâtiment;Secteur ouest;10;2023-07-03
+C0198;Agence événementielle;Secteur sud;25;2024-02-19
+C0199;Agence événementielle;Secteur est;8;2023-06-29
+C0200;Entreprise du bâtiment;Secteur sud;0;2017-10-27
+C0201;Association;Secteur sud;0;2023-02-23
+C0202;Entreprise du bâtiment;Secteur ouest;15;2024-01-28
+C0203;Association;Secteur nord;0;2019-07-30
+C0204;Traiteur;Secteur ouest;0;2023-02-18
+C0205;Traiteur;Secteur sud;0;2022-07-31
+C0206;Traiteur;Secteur est;10;2020-09-19
+C0207;Agence événementielle;Secteur ouest;0;2021-02-18
+C0208;Mairie;Secteur nord;0;2025-07-19
+C0209;Traiteur;Secteur ouest;0;2018-01-23
+C0210;Entreprise du bâtiment;Secteur nord;5;2018-10-28
+C0211;Traiteur;Secteur ouest;0;2017-11-19
+C0212;Traiteur;Secteur ouest;0;2024-01-29
+C0213;Agence événementielle;Secteur nord;0;2019-09-27
+C0214;Traiteur;Secteur ouest;0;2020-10-05
+C0215;Traiteur;Secteur sud;0;2018-08-12
+C0216;Association;Secteur est;10;2024-05-13
+C0217;Entreprise du bâtiment;Secteur ouest;18;2021-09-27
+C0218;Traiteur;Secteur ouest;0;2018-11-24
+C0219;Mairie;Secteur ouest;5;2017-03-17
+C0220;Mairie;Secteur nord;0;2020-03-07
+C0221;Association;Secteur sud;10;2018-02-25
+C0222;Agence événementielle;Secteur ouest;12;2016-11-20
+C0223;Traiteur;Secteur sud;0;2021-02-24
+C0224;Traiteur;Secteur nord;5;2024-01-22
+C0225;Entreprise du bâtiment;Secteur ouest;8;2018-06-09
+C0226;Traiteur;Secteur nord;0;2017-10-31
+C0227;Mairie;Secteur est;5;2020-12-11
+C0228;Mairie;Secteur nord;0;2021-03-26
+C0229;Agence événementielle;Secteur nord;10;2017-12-09
+C0230;Agence événementielle;Secteur nord;5;2018-12-14
+C0231;Traiteur;Secteur nord;8;2020-02-09
+C0232;Traiteur;Secteur sud;0;2021-12-03
+C0233;Association;Secteur est;0;2024-04-16
+C0234;Traiteur;Secteur sud;0;2019-06-02
+C0235;Entreprise du bâtiment;Secteur ouest;5;2023-07-18
+C0236;Traiteur;Secteur ouest;8;2021-03-07
+C0237;Agence événementielle;Secteur sud;0;2023-12-10
+C0238;Entreprise du bâtiment;Secteur est;8;2018-04-16
+C0239;Traiteur;Secteur sud;8;2017-06-28
+C0240;Entreprise du bâtiment;Secteur est;5;2023-02-22
+C0241;Traiteur;Secteur ouest;10;2021-02-24
+C0242;Traiteur;Secteur nord;5;2020-09-10
+C0243;Mairie;Secteur sud;5;2017-12-01
+C0244;Entreprise du bâtiment;Secteur nord;0;2018-12-27
+C0245;Traiteur;Secteur sud;0;2018-09-01
+C0246;Agence événementielle;Secteur ouest;10;2025-03-09
+C0247;Traiteur;Secteur est;0;2024-04-07
+C0248;Mairie;Secteur est;0;2024-01-20
+C0249;Agence événementielle;Secteur nord;10;2020-04-27
+C0250;Mairie;Secteur sud;5;2023-06-13
+C0251;Traiteur;Secteur nord;0;2020-07-16
+C0252;Association;Secteur nord;0;2021-06-17
+C0253;Entreprise du bâtiment;Secteur est;0;2017-11-22
+C0254;Traiteur;Secteur est;0;2020-10-09
+C0255;Entreprise du bâtiment;Secteur sud;0;2022-10-10
+C0256;Mairie;Secteur nord;0;2022-08-16
+C0257;Association;Secteur nord;5;2019-06-11
+C0258;Agence événementielle;Secteur est;15;2024-05-08
+C0259;Traiteur;Secteur sud;5;2019-04-23
+C0260;Association;Secteur nord;0;2018-09-15
+C0261;Agence événementielle;Secteur ouest;5;2016-06-16
+C0262;Mairie;Secteur ouest;0;2017-11-04
+C0263;Traiteur;Secteur sud;0;2017-06-05
+C0264;Agence événementielle;Secteur ouest;0;2024-12-27
+C0265;Traiteur;Secteur nord;0;2025-02-16
+C0266;Association;Secteur est;5;2018-06-29
+C0267;Entreprise du bâtiment;Secteur est;5;2019-04-03
+C0268;Traiteur;Secteur nord;10;2017-05-30
+C0269;Agence événementielle;Secteur sud;0;2023-06-21
+C0270;Traiteur;Secteur sud;0;2017-03-24
+C0271;Traiteur;Secteur nord;0;2021-10-08
+C0272;Traiteur;Secteur ouest;5;2018-10-30
+C0273;Traiteur;Secteur est;0;2023-04-06
+C0274;Mairie;Secteur est;5;2017-03-27
+C0275;Association;Secteur est;0;2019-02-02
+C0276;Agence événementielle;Secteur nord;5;2019-10-09
+C0277;Traiteur;Secteur nord;0;2025-07-28
+C0278;Entreprise du bâtiment;Secteur nord;0;2016-04-03
+C0279;Entreprise du bâtiment;Secteur nord;5;2025-01-01
+C0280;Association;Secteur ouest;0;2022-03-02
+C0281;Agence événementielle;Secteur sud;0;2016-04-16
+C0282;Association;Secteur sud;8;2023-08-17
+C0283;Agence événementielle;Secteur nord;0;2019-09-24
+C0284;Traiteur;Secteur sud;0;2024-02-25
+C0285;Association;Secteur sud;0;2024-06-07
+C0286;Association;Secteur nord;0;2021-03-19
+C0287;Agence événementielle;Secteur sud;0;2018-11-06
+C0288;Traiteur;Secteur est;0;2023-08-16
+C0289;Association;Secteur ouest;0;2016-04-13
+C0290;Traiteur;Secteur sud;10;2020-01-28
+C0291;Traiteur;Secteur nord;0;2016-04-10
+C0292;Entreprise du bâtiment;Secteur nord;5;2020-02-21
+C0293;Agence événementielle;Secteur sud;0;2025-07-27
+C0294;Entreprise du bâtiment;Secteur est;8;2023-06-05
+C0295;Mairie;Secteur ouest;5;2016-07-18
+C0296;Traiteur;Secteur est;0;2017-10-12
+C0297;Association;Secteur ouest;0;2022-09-26
+C0298;Entreprise du bâtiment;Secteur ouest;15;2017-09-06
+C0299;Traiteur;Secteur est;0;2016-05-05
+C0300;Traiteur;Secteur ouest;10;2021-11-09
+C0301;Mairie;Secteur est;5;2023-07-29
+C0302;Entreprise du bâtiment;Secteur ouest;5;2022-02-23
+C0303;Entreprise du bâtiment;Secteur sud;0;2019-11-24
+C0304;Association;Secteur sud;15;2024-08-07
+C0305;Association;Secteur nord;8;2018-02-14
+C0306;Mairie;Secteur nord;0;2019-10-30
+C0307;Traiteur;Secteur sud;5;2016-11-10
+C0308;Association;Secteur sud;5;2025-02-12
+C0309;Traiteur;Secteur ouest;0;2021-05-11
+C0310;Traiteur;Secteur nord;0;2022-01-09
+C0311;Association;Secteur nord;0;2025-03-07
+C0312;Agence événementielle;Secteur ouest;0;2016-09-29
+C0313;Association;Secteur nord;0;2022-06-21
+C0314;Traiteur;Secteur nord;0;2016-10-18
+C0315;Entreprise du bâtiment;Secteur nord;5;2022-04-17
+C0316;Traiteur;Secteur sud;5;2019-02-24
+C0317;Entreprise du bâtiment;Secteur sud;5;2025-07-31
+C0318;Agence événementielle;Secteur est;0;2023-01-28
+C0319;Agence événementielle;Secteur sud;0;2023-04-04
+C0320;Agence événementielle;Secteur sud;0;2020-01-30
+C0321;Association;Secteur nord;0;2020-09-15
+C0322;Entreprise du bâtiment;Secteur est;0;2019-03-16
+C0323;Traiteur;Secteur est;0;2023-12-19
+C0324;Traiteur;Secteur nord;10;2023-12-20
+C0325;Agence événementielle;Secteur nord;0;2023-07-25
+C0326;Entreprise du bâtiment;Secteur sud;0;2022-10-21
+C0327;Entreprise du bâtiment;Secteur nord;0;2024-11-09
+C0328;Association;Secteur nord;0;2016-03-10
+C0329;Mairie;Secteur nord;5;2018-05-21
+C0330;Mairie;Secteur ouest;5;2022-07-06
+C0331;Agence événementielle;Secteur ouest;5;2018-10-19
+C0332;Agence événementielle;Secteur sud;15;2022-10-02
+C0333;Traiteur;Secteur ouest;0;2021-04-01
+C0334;Mairie;Secteur ouest;10;2023-06-01
+C0335;Mairie;Secteur nord;5;2024-06-10
+C0336;Entreprise du bâtiment;Secteur est;8;2022-12-18
+C0337;Traiteur;Secteur sud;0;2019-05-25
+C0338;Entreprise du bâtiment;Secteur sud;0;2024-08-31
+C0339;Association;Secteur nord;0;2020-09-10
+C0340;Association;Secteur ouest;0;2021-01-08
+C0341;Entreprise du bâtiment;Secteur nord;5;2019-08-26
+C0342;Entreprise du bâtiment;Secteur est;18;2017-01-08
+C0343;Mairie;Secteur ouest;0;2022-05-18
+C0344;Entreprise du bâtiment;Secteur ouest;0;2022-06-07
+C0345;Agence événementielle;Secteur est;8;2018-06-26
+C0346;Association;Secteur nord;0;2020-04-06
+C0347;Association;Secteur sud;0;2016-01-02
+C0348;Mairie;Secteur sud;0;2018-10-10
+C0349;Traiteur;Secteur ouest;5;2024-04-08
+C0350;Association;Secteur est;5;2023-10-28
+C0351;Association;Secteur nord;0;2018-09-01
+C0352;Entreprise du bâtiment;Secteur sud;0;2025-01-15
+C0353;Association;Secteur ouest;5;2021-10-21
+C0354;Traiteur;Secteur ouest;5;2021-04-12
+C0355;Association;Secteur ouest;8;2019-12-03
+C0356;Traiteur;Secteur est;0;2019-03-17
+C0357;Agence événementielle;Secteur ouest;0;2022-12-29
+C0358;Traiteur;Secteur nord;10;2018-09-02
+C0359;Association;Secteur ouest;0;2016-05-01
+C0360;Traiteur;Secteur ouest;5;2024-09-01
+C0361;Entreprise du bâtiment;Secteur est;5;2021-02-05
+C0362;Traiteur;Secteur sud;0;2018-02-09
+C0363;Association;Secteur sud;0;2016-04-11
+C0364;Traiteur;Secteur nord;0;2019-07-04
+C0365;Traiteur;Secteur ouest;5;2022-08-23
+C0366;Mairie;Secteur nord;0;2017-04-30
+C0367;Mairie;Secteur est;28;2024-10-19
+C0368;Traiteur;Secteur nord;0;2022-01-30
+C0369;Association;Secteur est;8;2016-10-29
+C0370;Entreprise du bâtiment;Secteur sud;0;2017-05-29
+C0371;Agence événementielle;Secteur ouest;0;2020-06-27
+C0372;Entreprise du bâtiment;Secteur nord;0;2018-08-13
+C0373;Mairie;Secteur nord;5;2023-11-18
+C0374;Agence événementielle;Secteur est;15;2023-07-24
+C0375;Entreprise du bâtiment;Secteur ouest;8;2018-08-17
+C0376;Mairie;Secteur sud;18;2016-12-20
+C0377;Agence événementielle;Secteur ouest;0;2023-09-25
+C0378;Association;Secteur ouest;0;2016-01-10
+C0379;Entreprise du bâtiment;Secteur nord;0;2021-04-19
+C0380;Mairie;Secteur est;5;2023-11-03
+C0381;Mairie;Secteur sud;0;2025-05-14
+C0382;Agence événementielle;Secteur nord;0;2016-09-27
+C0383;Traiteur;Secteur nord;8;2017-04-04
+C0384;Agence événementielle;Secteur nord;8;2021-10-16
+C0385;Entreprise du bâtiment;Secteur est;0;2021-02-15
+C0386;Association;Secteur nord;10;2020-11-29
+C0387;Agence événementielle;Secteur ouest;0;2019-01-17
+C0388;Association;Secteur nord;8;2023-09-06
+C0389;Mairie;Secteur sud;0;2024-03-06
+C0390;Agence événementielle;Secteur ouest;5;2022-06-20
+C0391;Association;Secteur est;0;2022-07-22
+C0392;Traiteur;Secteur nord;0;2017-03-08
+C0393;Association;Secteur ouest;15;2023-07-03
+C0394;Traiteur;Secteur nord;18;2017-09-19
+C0395;Mairie;Secteur ouest;5;2017-03-06
+C0396;Association;Secteur est;18;2018-04-01
+C0397;Association;Secteur nord;0;2018-08-08
+C0398;Traiteur;Secteur sud;5;2022-05-18
+C0399;Entreprise du bâtiment;Secteur sud;0;2016-08-04
+C0400;Association;Secteur nord;0;2021-04-17
+C0401;Entreprise du bâtiment;Secteur sud;0;2023-12-27
+C0402;Mairie;Secteur ouest;12;2021-09-20
+C0403;Entreprise du bâtiment;Secteur sud;5;2023-05-17
+C0404;Entreprise du bâtiment;Secteur nord;0;2024-08-13
+C0405;Association;Secteur est;0;2018-09-16
+C0406;Association;Secteur sud;12;2019-08-01
+C0407;Mairie;Secteur nord;0;2018-07-24
+C0408;Association;Secteur est;0;2019-04-09
+C0409;Traiteur;Secteur nord;0;2019-03-31
+C0410;Entreprise du bâtiment;Secteur est;0;2020-11-23
+C0411;Mairie;Secteur est;0;2023-07-13
+C0412;Association;Secteur sud;0;2019-06-12
+C0413;Agence événementielle;Secteur nord;0;2017-11-16
+C0414;Mairie;Secteur est;5;2017-12-15
+C0415;Traiteur;Secteur est;0;2017-01-01
+C0416;Association;Secteur est;0;2023-02-02
+C0417;Agence événementielle;Secteur ouest;0;2023-04-15
+C0418;Agence événementielle;Secteur sud;0;2019-02-19
+C0419;Entreprise du bâtiment;Secteur sud;5;2020-05-01
+C0420;Traiteur;Secteur est;5;2016-06-29
+C0421;Traiteur;Secteur est;0;2024-11-29
+C0422;Association;Secteur nord;5;2017-08-08
+C0423;Traiteur;Secteur sud;0;2019-09-08
+C0424;Entreprise du bâtiment;Secteur est;10;2016-12-27
+C0425;Agence événementielle;Secteur est;8;2024-10-23
+C0426;Mairie;Secteur sud;10;2017-11-20
+C0427;Mairie;Secteur ouest;0;2020-03-12
+C0428;Traiteur;Secteur sud;0;2019-01-07
+C0429;Association;Secteur ouest;10;2022-05-12
+C0430;Entreprise du bâtiment;Secteur ouest;5;2025-02-23
+C0431;Agence événementielle;Secteur ouest;0;2016-05-31
+C0432;Association;Secteur est;0;2017-10-27
+C0433;Mairie;Secteur ouest;0;2017-01-17
+C0434;Entreprise du bâtiment;Secteur nord;0;2024-06-01
+C0435;Agence événementielle;Secteur ouest;10;2016-10-01
+C0436;Traiteur;Secteur est;8;2019-12-14
+C0437;Entreprise du bâtiment;Secteur nord;10;2019-07-14
+C0438;Entreprise du bâtiment;Secteur est;5;2024-04-22
+C0439;Traiteur;Secteur est;5;2020-01-31
+C0440;Mairie;Secteur ouest;5;2017-11-07
+C0441;Mairie;Secteur sud;5;2018-08-03
+C0442;Traiteur;Secteur sud;10;2018-02-11
+C0443;Association;Secteur sud;10;2022-08-30
+C0444;Association;Secteur est;0;2018-10-17
+C0445;Mairie;Secteur ouest;0;2019-08-30
+C0446;Agence événementielle;Secteur sud;5;2022-10-28
+C0447;Agence événementielle;Secteur ouest;8;2016-06-07
+C0448;Mairie;Secteur ouest;18;2020-10-02
+C0449;Agence événementielle;Secteur est;5;2023-04-04
+C0450;Agence événementielle;Secteur ouest;0;2023-01-05
+C0451;Traiteur;Secteur est;0;2019-07-27
+C0452;Association;Secteur est;0;2021-04-17
+C0453;Agence événementielle;Secteur nord;18;2017-11-28
+C0454;Association;Secteur nord;8;2020-07-19
+C0455;Entreprise du bâtiment;Secteur ouest;5;2023-07-29
+C0456;Agence événementielle;Secteur sud;10;2024-02-13
+C0457;Traiteur;Secteur est;0;2024-07-15
+C0458;Mairie;Secteur ouest;5;2023-10-29
+C0459;Mairie;Secteur nord;0;2021-04-25
+C0460;Entreprise du bâtiment;Secteur ouest;5;2025-01-01
+C0461;Entreprise du bâtiment;Secteur ouest;10;2022-04-08
+C0462;Traiteur;Secteur sud;15;2024-03-30
+C0463;Agence événementielle;Secteur ouest;0;2025-05-10
+C0464;Traiteur;Secteur nord;5;2021-03-21
+C0465;Agence événementielle;Secteur est;8;2024-12-06
+C0466;Agence événementielle;Secteur sud;0;2023-12-26
+C0467;Traiteur;Secteur est;0;2023-10-15
+C0468;Mairie;Secteur ouest;5;2019-03-22
+C0469;Agence événementielle;Secteur sud;5;2022-03-22
+C0470;Association;Secteur est;18;2019-12-02
+C0471;Mairie;Secteur ouest;10;2017-08-30
+C0472;Mairie;Secteur sud;10;2019-07-03
+C0473;Entreprise du bâtiment;Secteur sud;0;2019-11-18
+C0474;Traiteur;Secteur nord;5;2023-05-23
+C0475;Mairie;Secteur sud;5;2016-06-24
+C0476;Agence événementielle;Secteur sud;8;2024-06-13
+C0477;Association;Secteur ouest;5;2016-03-12
+C0478;Traiteur;Secteur sud;5;2022-03-11
+C0479;Entreprise du bâtiment;Secteur ouest;0;2024-03-18
+C0480;Traiteur;Secteur ouest;0;2024-08-22
+C0481;Mairie;Secteur est;15;2023-07-26
+C0482;Association;Secteur ouest;0;2025-02-03
+C0483;Mairie;Secteur est;18;2019-09-21
+C0484;Association;Secteur est;5;2020-07-29
+C0485;Entreprise du bâtiment;Secteur sud;8;2020-11-05
+C0486;Traiteur;Secteur est;0;2021-03-14
+C0487;Agence événementielle;Secteur sud;10;2023-11-20
+C0488;Entreprise du bâtiment;Secteur sud;10;2024-11-04
+C0489;Agence événementielle;Secteur ouest;8;2021-09-08
+C0490;Mairie;Secteur ouest;0;2022-06-09
+C0491;Association;Secteur sud;15;2018-03-11
+C0492;Agence événementielle;Secteur nord;0;2021-03-19
+C0493;Entreprise du bâtiment;Secteur est;5;2021-05-25
+C0494;Mairie;Secteur sud;12;2023-02-15
+C0495;Traiteur;Secteur est;5;2022-10-21
+C0496;Entreprise du bâtiment;Secteur nord;0;2020-08-26
+C0497;Traiteur;Secteur nord;12;2023-01-12
+C0498;Entreprise du bâtiment;Secteur est;0;2020-02-28
+C0499;Agence événementielle;Secteur est;28;2017-12-01
+C0500;Agence événementielle;Secteur sud;0;2019-11-16
+C0501;Association;Secteur est;0;2017-02-23
+C0502;Mairie;Secteur est;8;2020-12-09
+C0503;Agence événementielle;Secteur est;0;2021-12-31
+C0504;Entreprise du bâtiment;Secteur nord;5;2019-03-03
+C0505;Agence événementielle;Secteur sud;5;2022-03-12
+C0506;Traiteur;Secteur nord;5;2024-09-22
+C0507;Mairie;Secteur nord;5;2022-06-20
+C0508;Mairie;Secteur ouest;0;2016-05-11
+C0509;Entreprise du bâtiment;Secteur nord;18;2024-08-23
+C0510;Association;Secteur nord;5;2020-12-20
+C0511;Entreprise du bâtiment;Secteur nord;0;2023-08-03
+C0512;Entreprise du bâtiment;Secteur est;0;2023-05-09
+C0513;Traiteur;Secteur ouest;0;2016-12-07
+C0514;Mairie;Secteur ouest;5;2020-02-04
+C0515;Entreprise du bâtiment;Secteur nord;5;2016-01-08
+C0516;Entreprise du bâtiment;Secteur nord;0;2020-05-13
+C0517;Agence événementielle;Secteur ouest;0;2017-03-15
+C0518;Traiteur;Secteur sud;0;2017-06-09
+C0519;Agence événementielle;Secteur ouest;0;2018-02-06
+C0520;Mairie;Secteur est;5;2019-10-01
+C0521;Association;Secteur ouest;0;2024-08-02
+C0522;Mairie;Secteur sud;0;2025-04-03
+C0523;Entreprise du bâtiment;Secteur nord;5;2025-05-25
+C0524;Association;Secteur ouest;5;2023-01-24
+C0525;Association;Secteur nord;0;2025-02-25
+C0526;Traiteur;Secteur sud;0;2016-02-16
+C0527;Traiteur;Secteur nord;0;2016-02-12
+C0528;Traiteur;Secteur ouest;8;2022-06-09
+C0529;Traiteur;Secteur est;5;2023-09-27
+C0530;Agence événementielle;Secteur nord;0;2017-05-19
+C0531;Entreprise du bâtiment;Secteur ouest;0;2022-03-15
+C0532;Entreprise du bâtiment;Secteur nord;5;2019-10-11
+C0533;Traiteur;Secteur ouest;5;2024-03-15
+C0534;Entreprise du bâtiment;Secteur ouest;0;2023-10-02
+C0535;Traiteur;Secteur sud;0;2022-01-30
+C0536;Association;Secteur est;10;2023-06-16
+C0537;Traiteur;Secteur sud;0;2016-02-27
+C0538;Traiteur;Secteur est;0;2025-06-15
+C0539;Entreprise du bâtiment;Secteur ouest;0;2020-05-31
+C0540;Mairie;Secteur nord;0;2020-05-27
+C0541;Agence événementielle;Secteur nord;8;2017-10-09
+C0542;Traiteur;Secteur ouest;0;2016-07-28
+C0543;Entreprise du bâtiment;Secteur nord;5;2021-01-20
+C0544;Mairie;Secteur est;0;2016-04-08
+C0545;Association;Secteur nord;0;2023-07-12
+C0546;Traiteur;Secteur sud;15;2023-08-19
+C0547;Traiteur;Secteur nord;0;2020-05-18
+C0548;Mairie;Secteur ouest;5;2022-03-03
+C0549;Traiteur;Secteur ouest;5;2024-01-01
+C0550;Mairie;Secteur nord;5;2017-09-27
+C0551;Agence événementielle;Secteur sud;0;2020-11-15
+C0552;Mairie;Secteur sud;0;2023-03-12
+C0553;Agence événementielle;Secteur nord;5;2019-04-29
+C0554;Agence événementielle;Secteur est;0;2020-06-19
+C0555;Entreprise du bâtiment;Secteur ouest;0;2021-10-09
+C0556;Agence événementielle;Secteur est;5;2021-01-09
+C0557;Association;Secteur sud;0;2019-01-23
+C0558;Agence événementielle;Secteur sud;8;2018-08-09
+C0559;Entreprise du bâtiment;Secteur est;10;2017-06-03
+C0560;Mairie;Secteur ouest;0;2025-01-19
+C0561;Agence événementielle;Secteur sud;8;2019-12-18
+C0562;Association;Secteur nord;5;2017-05-12
+C0563;Mairie;Secteur ouest;5;2016-07-10
+C0564;Traiteur;Secteur nord;0;2017-10-27
+C0565;Entreprise du bâtiment;Secteur sud;0;2018-10-19
+C0566;Entreprise du bâtiment;Secteur sud;5;2024-03-22
+C0567;Entreprise du bâtiment;Secteur sud;5;2022-09-12
+C0568;Agence événementielle;Secteur sud;8;2017-11-07
+C0569;Mairie;Secteur nord;12;2025-05-12
+C0570;Association;Secteur nord;0;2019-07-26
+C0571;Entreprise du bâtiment;Secteur nord;12;2016-04-12
+C0572;Traiteur;Secteur ouest;5;2020-04-13
+C0573;Agence événementielle;Secteur nord;10;2024-05-16
+C0574;Entreprise du bâtiment;Secteur sud;0;2022-11-05
+C0575;Mairie;Secteur nord;8;2024-01-12
+C0576;Entreprise du bâtiment;Secteur nord;0;2022-04-10
+C0577;Agence événementielle;Secteur ouest;5;2021-12-05
+C0578;Entreprise du bâtiment;Secteur ouest;5;2024-05-20
+C0579;Mairie;Secteur ouest;5;2018-06-13
+C0580;Mairie;Secteur est;0;2022-07-23
+C0581;Mairie;Secteur sud;12;2017-08-15
+C0582;Entreprise du bâtiment;Secteur est;0;2021-05-31
+C0583;Entreprise du bâtiment;Secteur sud;8;2016-01-16
+C0584;Traiteur;Secteur ouest;0;2016-09-08
+C0585;Agence événementielle;Secteur nord;5;2017-03-12
+C0586;Entreprise du bâtiment;Secteur ouest;15;2025-04-11
+C0587;Traiteur;Secteur nord;5;2018-04-23
+C0588;Association;Secteur sud;5;2019-11-02
+C0589;Association;Secteur nord;18;2021-08-02
+C0590;Entreprise du bâtiment;Secteur sud;0;2021-04-16
+C0591;Agence événementielle;Secteur est;0;2019-11-18
+C0592;Entreprise du bâtiment;Secteur ouest;0;2023-11-03
+C0593;Agence événementielle;Secteur nord;0;2018-07-21
+C0594;Entreprise du bâtiment;Secteur ouest;8;2023-11-26
+C0595;Agence événementielle;Secteur est;0;2016-12-16
+C0596;Agence événementielle;Secteur est;0;2016-05-12
+C0597;Agence événementielle;Secteur nord;15;2023-05-08
+C0598;Traiteur;Secteur sud;0;2020-04-04
+C0599;Association;Secteur ouest;0;2024-11-15
+C0600;Traiteur;Secteur sud;0;2024-04-15
+C0601;Association;Secteur ouest;0;2023-02-18
+C0602;Traiteur;Secteur sud;0;2021-12-21
+C0603;Entreprise du bâtiment;Secteur sud;5;2022-03-15
+C0604;Entreprise du bâtiment;Secteur nord;0;2025-02-12
+C0605;Association;Secteur sud;0;2022-08-09
+C0606;Mairie;Secteur nord;0;2021-06-25
+C0607;Mairie;Secteur nord;8;2019-03-21
+C0608;Traiteur;Secteur sud;0;2020-03-15
+C0609;Entreprise du bâtiment;Secteur ouest;0;2018-07-24
+C0610;Traiteur;Secteur sud;0;2018-10-30
+C0611;Traiteur;Secteur ouest;0;2017-01-17
+C0612;Association;Secteur sud;5;2024-09-17
+C0613;Association;Secteur est;0;2017-11-29
+C0614;Mairie;Secteur ouest;5;2022-06-23
+C0615;Association;Secteur est;8;2020-01-11
+C0616;Entreprise du bâtiment;Secteur est;5;2018-08-27
+C0617;Traiteur;Secteur ouest;0;2023-08-04
+C0618;Traiteur;Secteur nord;10;2016-06-13
+C0619;Traiteur;Secteur est;8;2021-04-13
+C0620;Association;Secteur ouest;5;2018-10-17
+C0621;Entreprise du bâtiment;Secteur est;0;2018-12-07
+C0622;Agence événementielle;Secteur est;5;2020-09-12
+C0623;Association;Secteur est;12;2019-01-01
+C0624;Entreprise du bâtiment;Secteur nord;0;2024-04-27
+C0625;Traiteur;Secteur est;0;2021-08-10
+C0626;Association;Secteur ouest;0;2021-05-13
+C0627;Traiteur;Secteur est;5;2016-08-14
+C0628;Association;Secteur est;0;2017-01-04
+C0629;Agence événementielle;Secteur sud;0;2018-06-16
+C0630;Traiteur;Secteur est;8;2017-12-24
+C0631;Traiteur;Secteur nord;0;2024-08-20
+C0632;Traiteur;Secteur est;10;2021-07-23
+C0633;Association;Secteur est;10;2019-04-14
+C0634;Traiteur;Secteur ouest;15;2021-06-04
+C0635;Agence événementielle;Secteur sud;0;2021-01-03
+C0636;Traiteur;Secteur sud;0;2023-10-17
+C0637;Mairie;Secteur nord;28;2020-10-18
+C0638;Agence événementielle;Secteur ouest;0;2018-03-31
+C0639;Traiteur;Secteur est;5;2021-01-17
+C0640;Agence événementielle;Secteur est;5;2024-03-30
+C0641;Mairie;Secteur est;10;2019-09-12
+C0642;Entreprise du bâtiment;Secteur nord;18;2023-05-27
+C0643;Entreprise du bâtiment;Secteur nord;0;2022-04-30
+C0644;Traiteur;Secteur sud;8;2023-09-18
+C0645;Association;Secteur nord;0;2019-09-25
+C0646;Mairie;Secteur nord;18;2023-11-13
+C0647;Association;Secteur est;0;2023-07-26
+C0648;Mairie;Secteur sud;15;2024-05-22
+C0649;Entreprise du bâtiment;Secteur sud;0;2022-08-18
+C0650;Entreprise du bâtiment;Secteur ouest;12;2020-08-14
+C0651;Entreprise du bâtiment;Secteur sud;0;2017-01-28
+C0652;Mairie;Secteur est;18;2017-05-13
+C0653;Association;Secteur est;0;2020-05-23
+C0654;Entreprise du bâtiment;Secteur est;10;2024-04-18
+C0655;Mairie;Secteur nord;5;2024-10-23
+C0656;Agence événementielle;Secteur nord;15;2017-02-06
+C0657;Entreprise du bâtiment;Secteur ouest;0;2020-12-16
+C0658;Mairie;Secteur sud;5;2017-01-29
+C0659;Agence événementielle;Secteur est;0;2023-07-10
+C0660;Entreprise du bâtiment;Secteur ouest;10;2022-02-12
+C0661;Entreprise du bâtiment;Secteur est;0;2025-01-09
+C0662;Entreprise du bâtiment;Secteur sud;10;2019-04-18
+C0663;Mairie;Secteur est;5;2024-04-29
+C0664;Traiteur;Secteur sud;5;2019-07-11
+C0665;Mairie;Secteur nord;12;2017-06-20
+C0666;Agence événementielle;Secteur nord;5;2025-01-01
+C0667;Entreprise du bâtiment;Secteur sud;5;2025-04-22
+C0668;Entreprise du bâtiment;Secteur sud;0;2017-06-01
+C0669;Agence événementielle;Secteur ouest;12;2025-07-15
+C0670;Traiteur;Secteur est;0;2021-03-08
+C0671;Entreprise du bâtiment;Secteur ouest;5;2024-05-12
+C0672;Traiteur;Secteur ouest;8;2022-06-27
+C0673;Entreprise du bâtiment;Secteur est;5;2024-07-26
+C0674;Agence événementielle;Secteur sud;12;2020-06-20
+C0675;Association;Secteur nord;0;2020-05-14
+C0676;Agence événementielle;Secteur nord;0;2019-12-16
+C0677;Agence événementielle;Secteur ouest;0;2024-08-24
+C0678;Agence événementielle;Secteur nord;5;2022-03-13
+C0679;Entreprise du bâtiment;Secteur nord;5;2016-10-08
+C0680;Mairie;Secteur est;10;2022-07-09
+C0681;Agence événementielle;Secteur ouest;0;2023-07-22
+C0682;Agence événementielle;Secteur sud;15;2016-11-26
+C0683;Association;Secteur sud;5;2016-07-13
+C0684;Traiteur;Secteur nord;0;2020-10-25
+C0685;Mairie;Secteur nord;0;2025-03-31
+C0686;Mairie;Secteur ouest;5;2016-07-29
+C0687;Association;Secteur sud;0;2020-09-23
+C0688;Association;Secteur nord;0;2024-12-07
+C0689;Mairie;Secteur sud;15;2017-06-18
+C0690;Association;Secteur est;10;2017-06-01
+C0691;Association;Secteur ouest;0;2023-11-19
+C0692;Association;Secteur est;0;2021-12-28
+C0693;Association;Secteur nord;18;2024-01-24
+C0694;Agence événementielle;Secteur ouest;8;2021-02-04
+C0695;Agence événementielle;Secteur sud;0;2023-03-25
+C0696;Traiteur;Secteur nord;0;2016-03-28
+C0697;Entreprise du bâtiment;Secteur ouest;0;2024-05-17
+C0698;Mairie;Secteur est;0;2019-03-24
+C0699;Agence événementielle;Secteur sud;0;2019-11-02
+C0700;Traiteur;Secteur est;0;2016-04-14
+C0701;Entreprise du bâtiment;Secteur est;0;2017-07-24
+C0702;Association;Secteur ouest;0;2021-02-06
+C0703;Association;Secteur nord;10;2022-12-22
+C0704;Traiteur;Secteur ouest;0;2023-06-11
+C0705;Traiteur;Secteur est;5;2021-02-01
+C0706;Entreprise du bâtiment;Secteur ouest;5;2021-02-16
+C0707;Entreprise du bâtiment;Secteur est;0;2020-02-25
+C0708;Mairie;Secteur ouest;5;2023-01-07
+C0709;Traiteur;Secteur nord;18;2023-12-02
+C0710;Association;Secteur sud;10;2018-05-10
+C0711;Mairie;Secteur nord;5;2023-05-07
+C0712;Traiteur;Secteur sud;5;2019-12-04
+C0713;Traiteur;Secteur ouest;15;2020-06-22
+C0714;Entreprise du bâtiment;Secteur nord;10;2024-10-23
+C0715;Agence événementielle;Secteur est;0;2019-04-16
+C0716;Association;Secteur est;15;2022-09-11
+C0717;Agence événementielle;Secteur est;0;2019-09-30
+C0718;Entreprise du bâtiment;Secteur sud;0;2018-03-31
+C0719;Entreprise du bâtiment;Secteur sud;5;2017-03-17
+C0720;Agence événementielle;Secteur nord;0;2021-08-03
+C0721;Mairie;Secteur sud;5;2025-01-06
+C0722;Agence événementielle;Secteur ouest;5;2023-08-06
+C0723;Traiteur;Secteur ouest;0;2021-01-14
+C0724;Entreprise du bâtiment;Secteur ouest;0;2023-12-24
+C0725;Traiteur;Secteur est;0;2016-06-21
+C0726;Traiteur;Secteur nord;0;2019-05-21
+C0727;Agence événementielle;Secteur nord;5;2021-08-02
+C0728;Mairie;Secteur nord;5;2017-05-09
+C0729;Traiteur;Secteur nord;5;2019-05-15
+C0730;Entreprise du bâtiment;Secteur sud;5;2016-11-20
+C0731;Traiteur;Secteur ouest;0;2019-04-07
+C0732;Mairie;Secteur sud;18;2017-05-02
+C0733;Agence événementielle;Secteur est;5;2021-01-02
+C0734;Traiteur;Secteur ouest;0;2022-12-20
+C0735;Traiteur;Secteur sud;10;2023-05-03
+C0736;Association;Secteur ouest;15;2019-05-31
+C0737;Traiteur;Secteur nord;5;2023-09-09
+C0738;Association;Secteur sud;5;2016-08-17
+C0739;Entreprise du bâtiment;Secteur nord;8;2024-04-29
+C0740;Association;Secteur ouest;0;2017-01-27
+C0741;Agence événementielle;Secteur nord;8;2018-01-03
+C0742;Entreprise du bâtiment;Secteur sud;0;2021-07-17
+C0743;Association;Secteur ouest;0;2024-10-06
+C0744;Traiteur;Secteur sud;5;2024-11-28
+C0745;Mairie;Secteur est;5;2017-06-30
+C0746;Agence événementielle;Secteur est;0;2024-04-22
+C0747;Entreprise du bâtiment;Secteur sud;0;2024-06-14
+C0748;Agence événementielle;Secteur ouest;5;2019-03-25
+C0749;Agence événementielle;Secteur nord;8;2021-12-29
+C0750;Entreprise du bâtiment;Secteur est;0;2024-05-06
+C0751;Mairie;Secteur est;0;2022-08-16
+C0752;Agence événementielle;Secteur nord;0;2020-10-15
+C0753;Entreprise du bâtiment;Secteur est;0;2022-09-13
+C0754;Association;Secteur nord;0;2024-09-07
+C0755;Traiteur;Secteur nord;5;2025-03-25
+C0756;Traiteur;Secteur nord;8;2021-09-06
+C0757;Association;Secteur nord;0;2019-12-23
+C0758;Agence événementielle;Secteur est;0;2025-03-19
+C0759;Agence événementielle;Secteur sud;0;2018-10-09
+C0760;Traiteur;Secteur est;8;2016-05-05
+C0761;Agence événementielle;Secteur nord;5;2024-03-30
+C0762;Mairie;Secteur ouest;10;2020-04-21
+C0763;Mairie;Secteur sud;10;2023-12-20
+C0764;Traiteur;Secteur est;0;2018-04-24
+C0765;Traiteur;Secteur sud;0;2018-08-23
+C0766;Mairie;Secteur sud;0;2021-01-08
+C0767;Traiteur;Secteur est;5;2025-04-25
+C0768;Association;Secteur ouest;0;2017-05-08
+C0769;Association;Secteur est;10;2021-01-25
+C0770;Entreprise du bâtiment;Secteur sud;0;2021-04-30
+C0771;Mairie;Secteur est;0;2021-01-13
+C0772;Entreprise du bâtiment;Secteur est;0;2025-02-15
+C0773;Association;Secteur est;0;2023-09-14
+C0774;Agence événementielle;Secteur sud;15;2019-05-07
+C0775;Agence événementielle;Secteur ouest;0;2020-03-25
+C0776;Entreprise du bâtiment;Secteur ouest;0;2022-01-15
+C0777;Association;Secteur sud;8;2020-03-01
+C0778;Mairie;Secteur ouest;0;2024-11-14
+C0779;Traiteur;Secteur est;10;2021-04-12
+C0780;Entreprise du bâtiment;Secteur ouest;5;2016-03-04
+C0781;Association;Secteur ouest;0;2018-07-26
+C0782;Traiteur;Secteur ouest;12;2025-05-02
+C0783;Agence événementielle;Secteur sud;0;2021-09-06
+C0784;Agence événementielle;Secteur ouest;0;2016-10-22
+C0785;Entreprise du bâtiment;Secteur nord;0;2024-11-15
+C0786;Association;Secteur sud;0;2020-12-03
+C0787;Entreprise du bâtiment;Secteur sud;8;2020-03-11
+C0788;Traiteur;Secteur ouest;0;2024-12-23
+C0789;Mairie;Secteur sud;8;2019-02-27
+C0790;Agence événementielle;Secteur nord;0;2017-06-20
+C0791;Association;Secteur est;0;2019-08-23
+C0792;Association;Secteur ouest;5;2021-10-21
+C0793;Mairie;Secteur nord;0;2020-03-03
+C0794;Entreprise du bâtiment;Secteur ouest;0;2017-09-01
+C0795;Mairie;Secteur sud;5;2017-04-06
+C0796;Entreprise du bâtiment;Secteur est;10;2017-09-08
+C0797;Agence événementielle;Secteur est;5;2016-03-19
+C0798;Association;Secteur ouest;5;2019-12-10
+C0799;Entreprise du bâtiment;Secteur ouest;0;2021-04-30
+C0800;Traiteur;Secteur sud;0;2018-01-26
+C0801;Agence événementielle;Secteur sud;0;2018-10-20
+C0802;Entreprise du bâtiment;Secteur est;8;2022-07-15
+C0803;Mairie;Secteur nord;0;2024-02-06
+C0804;Entreprise du bâtiment;Secteur est;8;2023-11-04
+C0805;Entreprise du bâtiment;Secteur sud;0;2018-01-06
+C0806;Agence événementielle;Secteur nord;5;2022-09-25
+C0807;Entreprise du bâtiment;Secteur sud;5;2019-06-11
+C0808;Entreprise du bâtiment;Secteur sud;0;2021-06-26
+C0809;Mairie;Secteur est;5;2022-06-24
+C0810;Traiteur;Secteur ouest;5;2019-06-03
+C0811;Mairie;Secteur nord;8;2019-08-24
+C0812;Traiteur;Secteur nord;5;2016-02-13
+C0813;Traiteur;Secteur est;18;2023-07-12
+C0814;Traiteur;Secteur ouest;5;2016-04-15
+C0815;Mairie;Secteur sud;0;2016-08-16
+C0816;Association;Secteur est;0;2022-06-11
+C0817;Entreprise du bâtiment;Secteur nord;5;2021-08-21
+C0818;Mairie;Secteur nord;8;2016-05-30
+C0819;Mairie;Secteur sud;5;2021-03-29
+C0820;Entreprise du bâtiment;Secteur ouest;15;2016-11-13
+C0821;Traiteur;Secteur ouest;0;2025-02-24
+C0822;Traiteur;Secteur est;0;2020-08-06
+C0823;Mairie;Secteur sud;0;2023-05-24
+C0824;Agence événementielle;Secteur sud;0;2023-11-08
+C0825;Traiteur;Secteur sud;0;2018-05-20
+C0826;Traiteur;Secteur ouest;0;2019-05-26
+C0827;Association;Secteur ouest;0;2025-02-15
+C0828;Traiteur;Secteur ouest;10;2022-09-19
+C0829;Association;Secteur ouest;10;2022-10-10
+C0830;Agence événementielle;Secteur sud;0;2023-12-19
+C0831;Association;Secteur est;5;2018-12-28
+C0832;Traiteur;Secteur sud;0;2022-04-06
+C0833;Association;Secteur nord;18;2018-08-16
+C0834;Association;Secteur est;8;2018-10-04
+C0835;Association;Secteur sud;0;2024-04-28
+C0836;Association;Secteur nord;0;2024-05-13
+C0837;Association;Secteur est;0;2019-02-14
+C0838;Entreprise du bâtiment;Secteur ouest;5;2025-01-05
+C0839;Traiteur;Secteur ouest;0;2023-09-29
+C0840;Mairie;Secteur sud;0;2019-02-27
+C0841;Traiteur;Secteur ouest;0;2022-05-31
+C0842;Agence événementielle;Secteur ouest;0;2020-08-18
+C0843;Association;Secteur sud;0;2018-09-21
+C0844;Entreprise du bâtiment;Secteur sud;0;2016-11-11
+C0845;Agence événementielle;Secteur sud;0;2016-08-03
+C0846;Traiteur;Secteur sud;5;2020-11-29
+C0847;Association;Secteur sud;5;2017-09-21
+C0848;Mairie;Secteur nord;0;2020-11-19
+C0849;Entreprise du bâtiment;Secteur ouest;0;2016-06-03
+C0850;Entreprise du bâtiment;Secteur est;10;2020-04-12
+C0851;Traiteur;Secteur est;5;2017-04-01
+C0852;Traiteur;Secteur ouest;0;2020-01-21
+C0853;Traiteur;Secteur est;0;2016-02-04
+C0854;Mairie;Secteur est;5;2021-04-09
+C0855;Traiteur;Secteur nord;5;2023-08-29
+C0856;Mairie;Secteur est;5;2019-12-16
+C0857;Mairie;Secteur sud;10;2022-04-27
+C0858;Mairie;Secteur sud;0;2023-07-24
+C0859;Entreprise du bâtiment;Secteur nord;5;2021-04-12
+C0860;Agence événementielle;Secteur sud;10;2021-05-19
+C0861;Entreprise du bâtiment;Secteur nord;0;2021-01-02
+C0862;Traiteur;Secteur sud;12;2017-11-04
+C0863;Association;Secteur ouest;10;2016-09-12
+C0864;Entreprise du bâtiment;Secteur sud;5;2025-01-16
+C0865;Entreprise du bâtiment;Secteur est;0;2016-04-11
+C0866;Entreprise du bâtiment;Secteur est;0;2023-03-24
+C0867;Traiteur;Secteur ouest;5;2022-05-23
+C0868;Entreprise du bâtiment;Secteur nord;0;2018-03-22
+C0869;Traiteur;Secteur ouest;0;2020-06-22
+C0870;Mairie;Secteur est;5;2022-02-19
+C0871;Entreprise du bâtiment;Secteur ouest;5;2020-06-06
+C0872;Traiteur;Secteur sud;10;2019-11-09
+C0873;Agence événementielle;Secteur ouest;28;2017-03-20
+C0874;Agence événementielle;Secteur sud;0;2018-12-26
+C0875;Traiteur;Secteur sud;0;2019-02-23
+C0876;Agence événementielle;Secteur est;0;2016-11-25
+C0877;Entreprise du bâtiment;Secteur nord;15;2016-03-02
+C0878;Mairie;Secteur ouest;0;2017-03-29
+C0879;Traiteur;Secteur est;5;2023-08-22
+C0880;Traiteur;Secteur nord;0;2016-01-05
+C0881;Agence événementielle;Secteur ouest;10;2023-12-08
+C0882;Entreprise du bâtiment;Secteur sud;0;2016-04-28
+C0883;Agence événementielle;Secteur ouest;0;2022-04-22
+C0884;Traiteur;Secteur est;5;2025-05-08
+C0885;Mairie;Secteur ouest;0;2017-01-05
+C0886;Traiteur;Secteur nord;5;2024-07-12
+C0887;Agence événementielle;Secteur sud;15;2019-07-27
+C0888;Traiteur;Secteur sud;0;2021-07-13
+C0889;Mairie;Secteur ouest;0;2017-05-20
+C0890;Traiteur;Secteur sud;5;2017-10-23
+C0891;Traiteur;Secteur ouest;15;2016-04-04
+C0892;Agence événementielle;Secteur est;0;2020-08-03
+C0893;Mairie;Secteur sud;8;2022-08-29
+C0894;Entreprise du bâtiment;Secteur sud;10;2021-04-03
+C0895;Agence événementielle;Secteur nord;15;2017-03-24
+C0896;Mairie;Secteur ouest;0;2018-09-21
+C0897;Association;Secteur nord;5;2023-02-05
+C0898;Entreprise du bâtiment;Secteur ouest;0;2025-03-27
+C0899;Mairie;Secteur est;5;2023-07-20
+C0900;Entreprise du bâtiment;Secteur ouest;10;2024-01-02

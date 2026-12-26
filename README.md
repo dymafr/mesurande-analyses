@@ -15,6 +15,7 @@ Les dossiers d’analyse de Mesurande, un cabinet d’études de données imagin
 | `billevoise` | billetterie de spectacles | Le nouveau parcours d’achat est-il meilleur ? |
 | `ormelande` | communauté de communes | Les travaux ont-ils fait baisser le gaz ? |
 | `gustalie` | restauration scolaire | Combien de repas préparer demain ? |
+| `cormevane` | location de matériel | Quels clients nous coûtent plus qu’ils ne rapportent ? |
 | `escalvoise` | association de consommateurs | Peut-on boire l’eau du robinet chez nous ? |
 | `metier` | votre candidature | Quels projets montrer, et comment réussir un test technique ? |
 

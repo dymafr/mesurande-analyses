@@ -1,0 +1,56 @@
+salarie,metier,jours_teletravail,entree,sortie,motif,sexe
+S0054,Plateau d’appels,3,2025-05-28,2026-03-04,démission,femme
+S0076,Plateau d’appels,1,2025-10-24,2026-02-18,démission,homme
+S0146,Gestion des dossiers,1,2023-08-19,2026-03-12,démission,femme
+S0239,Plateau d’appels,2,2021-10-26,2026-03-20,démission,femme
+S0277,Plateau d’appels,0,2020-08-01,2026-03-17,démission,femme
+S0291,Plateau d’appels,,2025-06-27,2026-01-27,démission,homme
+S0299,Gestion des dossiers,,2007-05-06,2026-02-04,démission,femme
+S0312,Fonctions support,3,2024-01-21,2026-02-26,démission,femme
+S0330,Plateau d’appels,1,2021-06-18,2026-02-15,démission,femme
+S0345,Fonctions support,,2015-03-13,2026-01-11,démission,homme
+S0397,Agences,,2018-09-17,2026-01-18,démission,homme
+S0440,Plateau d’appels,2,2024-08-20,2026-01-23,démission,femme
+S0463,Plateau d’appels,1,2025-06-03,2026-02-13,démission,femme
+S0510,Agences,,2021-03-13,2026-01-22,démission,homme
+S0576,Plateau d’appels,3,2025-06-10,2026-01-09,démission,homme
+S0621,Plateau d’appels,3,2023-12-08,2026-02-20,démission,homme
+S0641,Plateau d’appels,1,2023-12-09,2026-02-26,démission,homme
+S0662,Plateau d’appels,2,2024-08-05,2026-03-11,démission,femme
+S0672,Agences,,2020-08-27,2026-03-27,démission,femme
+S0685,Informatique,2,2022-07-19,2026-02-27,démission,homme
+S0726,Plateau d’appels,1,2025-12-05,2026-02-08,démission,homme
+S0820,Plateau d’appels,,2022-10-31,2026-01-13,démission,femme
+S0836,Gestion des dossiers,,2024-06-04,2026-01-11,démission,femme
+S0858,Plateau d’appels,2,2021-12-07,2026-01-12,démission,femme
+S0901,Gestion des dossiers,,2009-04-18,2026-01-22,démission,femme
+S0930,Agences,,2024-05-20,2026-03-20,démission,homme
+S0950,Fonctions support,2,1988-01-01,2026-03-13,démission,femme
+S0982,Fonctions support,,2022-03-16,2026-03-11,démission,femme
+S0991,Plateau d’appels,2,2022-08-16,2026-03-06,démission,femme
+S1024,Plateau d’appels,2,2008-12-14,2026-02-08,démission,femme
+S1075,Plateau d’appels,2,2025-05-28,2026-02-17,démission,femme
+S1100,Plateau d’appels,2,2025-02-25,2026-02-13,démission,femme
+S1111,Plateau d’appels,2,2024-04-24,2026-02-01,démission,femme
+S1125,Plateau d’appels,,2023-05-19,2026-03-05,démission,femme
+S1226,Plateau d’appels,3,2024-01-18,2026-01-19,démission,femme
+S1258,Plateau d’appels,3,2022-06-28,2026-03-11,démission,femme
+S1261,Plateau d’appels,1,2020-09-21,2026-01-22,démission,femme
+S1292,Plateau d’appels,1,2024-06-02,2026-01-26,démission,femme
+S1295,Gestion des dossiers,2,2018-06-09,2026-03-04,démission,femme
+S1303,Agences,3,2025-08-10,2026-01-31,démission,homme
+S1304,Plateau d’appels,2,2023-11-05,2026-01-19,démission,homme
+S1310,Plateau d’appels,1,2025-12-30,2026-03-02,démission,homme
+S1345,Plateau d’appels,,2025-03-19,2026-02-02,démission,femme
+S1364,Plateau d’appels,3,2019-01-26,2026-02-12,démission,homme
+S1401,Informatique,1,2025-07-17,2026-01-18,démission,homme
+S1424,Plateau d’appels,3,2018-08-28,2026-01-19,démission,femme
+S1429,Agences,,2002-06-09,2026-01-13,démission,femme
+S1446,Plateau d’appels,1,2024-03-23,2026-03-18,démission,homme
+S1474,Plateau d’appels,,2025-05-29,2026-03-20,démission,femme
+S1491,Plateau d’appels,2,2024-03-04,2026-03-22,démission,homme
+S1501,Plateau d’appels,,2024-10-06,2026-02-11,démission,femme
+S1538,Plateau d’appels,3,2024-05-21,2026-01-02,démission,femme
+S1540,Agences,,2020-10-20,2026-01-19,démission,femme
+S1574,Agences,,2024-07-31,2026-03-05,démission,femme
+S1600,Plateau d’appels,,2025-04-04,2026-01-25,démission,homme

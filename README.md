@@ -7,6 +7,7 @@ Les dossiers d’analyse de Mesurande, un cabinet d’études de données imagin
 | `faire-le-point` | exercices | Êtes-vous prêt à commencer ? |
 | `exemple-reliandre` | atelier de reliure | Un dossier terminé, à lire à l’envers |
 | `aurevoise` | centres de radiologie | Combien nous coûtent les rendez-vous manqués ? |
+| `aurevoise-mensuel` | les mêmes centres, chaque mois | Un tableau de bord et une analyse qui se refait chaque mois |
 | `sauvelande` | jardinerie en ligne | Trois chiffres d’affaires : lequel est le bon ? |
 | `donavive` | association | Deux fichiers de donateurs à réunir : combien de personnes ? |
 | `cyclovoise` | association d’usagers du vélo | Rouler est-il plus dangereux ? |

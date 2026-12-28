@@ -1,0 +1,11 @@
+Matricule;Métier;Télétravail (jours);Arrivée;Départ;Motif du départ;Sexe
+E01;Standard;2;04/03/2024;15/05/2026;Démission;femme
+E02;Standard;1;11/09/2023;;;homme
+E03;Comptabilité;3;14/01/2019;;;femme
+E04;Comptabilité;2;07/06/2021;15/01/2027;Démission;homme
+E05;Standard;;21/02/2022;27/02/2026;Démission;homme
+E06;Comptabilité;0;05/10/2020;30/09/2026;Démission;femme
+E07;Comptabilité;;02/04/2001;30/06/2026;Retraite;homme
+E08;Standard;;19/11/2018;;;femme
+E09;Standard;2;13/04/2026;;;femme
+E10;Comptabilité;1;06/01/2020;28/11/2025;Démission;homme

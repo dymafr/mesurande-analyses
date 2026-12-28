@@ -1,0 +1,22 @@
+# Réglages de Mistral Vibe pour ce chapitre : le modèle tourne sur votre machine, avec Ollama.
+# À copier dans le dossier .vibe de votre dossier personnel, sous le nom config.toml.
+active_model = "local"
+default_approval_policy = "ask"
+outside_workdir = "deny"
+enable_telemetry = false
+enable_update_checks = false
+# Un modèle local peut se taire plusieurs minutes : on l’attend une demi-heure au plus.
+api_timeout = 1800
+api_stream_idle_timeout = 1800
+enabled_tools = ["read_file", "edit", "write_file", "bash"]
+
+[[providers]]
+name = "ollama"
+api_base = "http://localhost:11434/v1"
+
+[[models]]
+name = "ministral-3:8b"
+provider = "ollama"
+alias = "local"
+temperature = 0.1
+max_context_length = 32768

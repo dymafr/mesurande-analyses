@@ -17,6 +17,7 @@ Les dossiers d’analyse de Mesurande, un cabinet d’études de données imagin
 | `gustalie` | restauration scolaire | Combien de repas préparer demain ? |
 | `trajelune` | livraison de colis | Où envoyer le chauffeur de renfort ce matin ? |
 | `cormevane` | location de matériel | Quels clients nous coûtent plus qu’ils ne rapportent ? |
+| `belvarenne` | magasins d’alimentation | Quels risques reviennent, et dans quels rayons ? |
 | `mutalune` | ressources humaines | Le télétravail fait-il démissionner ? |
 | `escalvoise` | association de consommateurs | Peut-on boire l’eau du robinet chez nous ? |
 | `metier` | votre candidature | Quels projets montrer, et comment réussir un test technique ? |
@@ -32,6 +33,6 @@ Les corrigés de chaque mission sont sur une branche à part du dépôt, dans un
 3. Chargez la base de Sauvelande dans MySQL : `mysql -u root -p --commands -e "source sauvelande/donnees/sauvelande.sql"`. Faites de même pour celle de Tarnelis, avec `tarnelis/donnees/tarnelis.sql`.
 4. Lancez `uv run verifier.py` : chaque ligne doit afficher « OK ».
 
-Vous pouvez publier votre travail sur ces missions, avec les données fabriquées qu’il utilise, si la page porte la mention « Client fictif, projet de formation ». Les données réelles (Cyclovoise, Escalvoise, météo d’Ormelande, calendrier de Gustalie) gardent leur propre licence : voir le fichier `SOURCE.md` de chaque dossier.
+Vous pouvez publier votre travail sur ces missions, avec les données fabriquées qu’il utilise, si la page porte la mention « Client fictif, projet de formation ». Les données réelles (Cyclovoise, Belvarenne, Escalvoise, météo d’Ormelande, calendrier de Gustalie) gardent leur propre licence : voir le fichier `SOURCE.md` de chaque dossier.
 
-Toutes les personnes et toutes les entreprises de ces dossiers sont imaginaires. Leurs données sont fabriquées pour l’exercice, sauf celles de Cyclovoise et d’Escalvoise, la météo d’Ormelande et le calendrier scolaire de Gustalie, publics et réels.
+Toutes les personnes et toutes les entreprises de ces dossiers sont imaginaires. Leurs données sont fabriquées pour l’exercice, sauf celles de Cyclovoise, de Belvarenne et d’Escalvoise, la météo d’Ormelande et le calendrier scolaire de Gustalie, publics et réels.

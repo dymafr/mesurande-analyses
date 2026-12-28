@@ -1,0 +1,11 @@
+﻿ordre;regle;case;mots;raison
+1;toxine;2;histamine|toxine|patuline|alcaloide;La substance que l'on dose passe avant le mot « microbiologique », qui nomme l'analyse
+2;microbe;1;listeri|salmonel|coli|bacillus|clostridium|virus|bacteri|microb|moisi|stabilite biologique;Avant « dépassement » : un seuil dépassé ne dit pas de quoi
+3;allergène;4;allerg|gluten|lait|arachide|sulfite|soja|moutarde|ble|oeuf|celeri;Avant « étiquette » : la grille met en 4 l'allergène oublié sur l'étiquette
+4;corps étranger;3;corps etranger|verre|metal|plastique|bois|caillou|insecte|mite|bruche;Un objet ou un insecte, que l'on peut voir
+5;résidu;2;metaux lourds|pesticide|ethylene|residu|contaminant|interdit|antibiotique|medicament|cadmium|produit dangereux;Une substance nommée
+6;dépassement;2;lmr|depassement|superieur|taux|teneur;Après les microbes et les allergènes : ces mots ne nomment aucune substance
+7;date;5;dlc|ddm|date limite;La date nommée passe avant le mot « étiquette »
+8;emballage;6;emballage|etanche|gonfle|sterilis|fuite|scellage;Avant « étiquette » : un seul motif nomme les deux, et l'emballage en premier
+9;étiquette;5;etiquet;Après les allergènes et l'emballage
+10;froid;6;temperature|froid|conservation;En dernier : « conditions de conservation » se lit aussi sur une étiquette

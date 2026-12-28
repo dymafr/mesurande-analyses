@@ -10,6 +10,7 @@ dependencies = [
     "jupyterlab-language-pack-fr-fr",
     "matplotlib",
     "numpy",
+    "ollama",
     "openpyxl",
     "pandas",
     "pyarrow",

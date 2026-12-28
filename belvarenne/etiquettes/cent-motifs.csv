@@ -1,0 +1,101 @@
+fiche,motif,lecteur_a,lecteur_b
+R00085,risque de présence éventuelle de corps étrangers,3,3
+R00168,retrait pour raison sanitaire,7,7
+R00343,l’étiquetage ne mentionne pas les traces éventuelles de soja.¤,4,4
+R00545,concentration d'oxyde éthylène supérieure à la réglementation en vigueur.,2,2
+R00583,teneur en oxyde d'éthylène dans du piment de cayenne supérieure à la réglementation,2,2
+R00823,présence d'oxyde d'éthylène dans la matière première utilisée dans la fabrication des glaces,2,2
+R01339,¤teneur en oxyde d'éthyène supérieure supérieure à la limite réglementaire,2,2
+R01507,taux oxyde d'ethylene superieur,2,2
+R01512,présence de norovirus,1,7
+R01575,présence de listeria monocytogenes.,1,1
+R01595,analyse non conforme,7,7
+R01619,présence d'oxyde d'éthylène dans une matière première (extrait de poivre) supérieure à la limite réglementaire risques encourus par le consommateur : dépassement des limites autorisées en pesticides.,2,2
+R01633,possible présence de listéria,1,1
+R01748,"présence d’oxyde d’éthylène dans l’ingrédient curcuma bio, substance dépassant les limites autorisées par la réglementation",2,2
+R01749,un ingrédient (extrait de bambou) contaminé à l'eto (oxyde d'éthylène),2,2
+R01771,en raison de la présence de pesticides à un taux¤supérieur à la norme.,2,2
+R01935,non conforme et impropre à la consommation,7,7
+R02017,teneur non conforme en oxyde d'éthylène de la vitamine b12 mise en oeuvre,2,2
+R02079,erreur d'étiquetage - absence de la mention des conditions de conservation,5,5
+R02153,résidus de pesticides (excédant la lmr pour chlorpyrifos methyl et malathion),2,2
+R02298,présence de pesticides,2,2
+R02309,risque de corps étranger : bris de verre.,3,3
+R02374,absence de déclaration de l’allergène sulfites,4,4
+R03179,concentration d'un contaminant 3-mcpd supérieure à la réglementation dans l'un des ingrédients,2,2
+R03197,aflatoxines et pesticides,2,2
+R03202,oxyde d'éthylène et peut être dioxyde de titane,2,2
+R03349,présence potentielle d'un corps étranger (verre),3,3
+R03425,discordance entre l'étiquette et la contre-étiquette de la bouteille,5,5
+R03456,présence de l’allergène arachides non mentionnée en traces éventuelles sur l'étiquetage,4,4
+R03504,présence de l’allergène arachides non mentionné en traces éventuelles sur¤l’étiquetage,4,4
+R03557,présence possible d'un corps étranger,3,3
+R03568,"présence d'histamine, risque d'allergie aiguë",2,2
+R03574,erreur de composition / pas de danger à la consommation.,7,7
+R03916,détection de présence de salmonelle,1,1
+R03929,presence de bacteries - salmonelles et bacillus cereus,1,1
+R04070,présence bacillus cereus dans la matière première gingembre,1,1
+R04113,détection de sulfites,4,4
+R04392,taux de cadmium supérieur au taux réglementaire,2,2
+R04397,dépassement de la lmr en vigueur sur des pesticides.,2,2
+R04479,présence de pesticide à un taux supérieur aux limites maximales autorisées,2,2
+R04577,risque de présence de salmonelles.,1,1
+R04690,taux d'acide cyanhydrique supérieur à la réglementation,2,2
+R04835,présence confirmée de listeria monocytogenes < 10 ufc/g,1,1
+R04842,une teneur en pesticides supérieure à la limite autorisée par la réglementation européenne.,2,2
+R04938,suspicion remontée en température en froid négatif,6,6
+R04998,présence de listéria monocytogènes dans le produit.,1,1
+R05076,suite à la détection de salmonella spp.,1,1
+R05101,possible présence de salmonella,1,1
+R05343,présence de listéria monocytogenese,1,1
+R05377,présence potentielle de parasites,7,7
+R05401,absence de l'allergène sulfites sur l'étiquette du produit alors qu'il a été détecté la présence de sulfites à un taux nécessitant son étiquetage,4,4
+R05579,risques de développement de clostridium botulinum.,1,1
+R05730,corps étranger : présence potentielle de morceaux de verre,3,3
+R05810,présence de colorants interdits,2,2
+R05857,taux d'alcaloïdes d'ergot supérieur à la limite maximale autorisée,2,2
+R05934,présence de corps étrangers métalliques,3,3
+R06016,présence d’aflatoxine dans le produit à un seuil supérieur à la réglementation,2,2
+R06079,défaut d'étiquetage : dlc erronée,5,5
+R06111,détection d'e. coli stec,1,1
+R06122,un contrôle microbiologique a mis en évidence dans un lot de ce produit la présence d'histamine,2,2
+R06195,listériose monocytogenes,1,1
+R06241,présence possible d'un morceau de métal,3,3
+R06257,dlc erronée : indiqué au 18/05/2025 au lieu de 18/05/2024,5,5
+R06266,dlc sur le produit erroné (08/07/2024 au lieu de 01/07/2024),5,5
+R06277,présence de escherichia coli stec,1,1
+R06452,suspicion de corps étrangers (morceaux de métal),3,3
+R06582,détection de salmonelle sur le lot [nom retiré] 02 du 02/09/2024,1,1
+R06612,risque de contamination microbienne.¤intoxication alimentaire,1,1
+R06897,présence de listéria monocytogenes < à 10,1,1
+R07038,"absence de mention des allergènes (gluten, sulfites, oeuf, céleri)",4,4
+R07418,présence de pesticides dépassant les seuils maximums réglementaires,2,2
+R07515,corps étrangers en plastique dur détectés dans une matière première,3,3
+R07519,"suite à l'arrêté du 15 avril portant suspension d'importation, d'introduction et de mise sur marché à titre gratuit ou onéreux en france de compléments alimentaires contenant la plante garcinia cambogia desr.",7,7
+R07657,présence d'allergène (blé) non déclarée.,4,4
+R07697,présence de listeria monocytogenes détectée lors d’une analyse microbiologique.,1,1
+R07920,présence potentielle de corps étranger en verre,3,3
+R07946,moisissures engendrées par un défaut d'étanchéité d'emballage provoquant des micro fuites,1,1
+R08091,suspicion de contamination par e.coli stec o145,1,1
+R08189,en raison du dépassement du critère d’alerte sur le germe listeria monocytogenes.,1,1
+R08243,taux hmf en dehors des spécifications,2,2
+R08403,recommandation de consommation journalière conduisant à un dépassement de la dose de référence aiguë en delta-9 thc,2,2
+R08650,présence de substances allergisantes non déclarées.¤,4,4
+R08684,presence histamine superieur a la norme,2,2
+R08771,"barquettes gonflées, aspect organoleptique non conforme.",6,6
+R08823,la teneur en alcaloïdes pyrrolizidiniques est supérieure à la teneur maximale réglementaire,2,2
+R08858,la présence potentielle de corps étrangers pouvant rendre le produit impropre à la consommation est suspecté.¤,3,3
+R08919,détection de salmonelle lors du plan de contrôle mensuel,1,1
+R08947,défaut d'emballage et d'étiquetage,6,6
+R09110,produits potentiellement contaminés par le virus de la gastro entérite.,1,7
+R09117,présence de delta-9-tétrahydrocannabiol susceptible de présenter un risque pour le consommateur (dépassement de la dose de référence aiguë),2,2
+R09192,rappel de précaution,7,7
+R09217,dépassement seuil e.coli,1,1
+R10077,détection de salmonella thyphimurium,1,1
+R10120,non conformité chimique : présence identifiée d'd'ochratoxine a,2,2
+R10125,myosite eosinophilique (atteinte inflammatoire musculaire),7,7
+R10197,antibiotique détecté dans dans de la viande de poulet utilisée pour la fabrication du produit,2,2
+R10277,"analyses microbiologiques au dessus des normes en vigueur, sur le lot précédent. retrait des produits de ce lot par précaution.",1,1
+R10346,retrait par mesure de précaution dans un contexte suspicion salmonelle,1,1
+R10365,dépassement de la limite autorisée en pesticide (prochloraz),2,2
+R10407,présence de moutarde non signalée sur l'emballage,4,4

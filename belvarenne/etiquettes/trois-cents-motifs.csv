@@ -1,0 +1,301 @@
+fiche,motif,lecteur_a,lecteur_b
+R00006,risque de présence de corps étrangers (particules métalliques),3,3
+R00050,détection de salmonelle.,1,1
+R00057,"présence de l'allergène lait, non écrit sur l'étiquetage du produit.",4,4
+R00074,présence de salmonelle lors d'un prélèvement bactériologique sur un steak haché a la demande,1,1
+R00117,analyse microbiologique non conforme : présence de contamination par listeria monocytogenes,1,1
+R00122,suspicion listeria monocytogees,1,1
+R00146,présence eto supérieur aux valeurs réglementaires,2,2
+R00182,présence de morceaux de plastique souple.,3,3
+R00229,risque de présence d'oxyde d'éthylène à une teneur supérieure à la limite maximale règlementaire,2,2
+R00249,présence d'un résidu de pesticide au-delà de la limite réglementaire dans le piment de cayenne.,2,2
+R00253,le produit présente des écarts microbiens et substantiel qui ne sont pas typique du produit.,1,1
+R00418,teneur non-conforme en oxyde d'éthylène du bacopa mis en oeuvre dans le produit¤,2,2
+R00423,taux d’eto supérieur à la limite réglementaire,2,2
+R00482,contamination oxyde ethylène,2,2
+R00578,teneur en oxyde d’éthylène supérieure à la limite autorisée par la réglementation européenne dans un ingrédient rentrant dans la composition des produits.,2,2
+R00587,teneur en oxyde d'éthylène supérieure à la limite réglementaire dans un ingrédient.,2,2
+R00597,absence d'indication des allergènes contient des sulfites,4,4
+R00615,dépassement de la limite de résidus de substance phytosanitaire,2,2
+R00693,taux d'oxyde d'éthylène supérieur à la réglementation.,2,2
+R00768,présence d'oxyde d'éthylène dans une matière première à teneur supérieure à la limite réglementaire,2,2
+R00771,présence d'oxyde d'éthylène dans une matière première (caroube),2,2
+R01187,présence d’oxyde d’éthylène supérieure à la limite maximale de résidus,2,2
+R01242,présence d'oxyde d'éthylène dans la matière utilisée dans la fabrication des glaces.,2,2
+R01320,dépassement du seuil réglementaire listeria,1,1
+R01333,teneur en oxyde d'éthyène supérieure supérieure à la limite réglementaire,2,2
+R01334,teneur en oxyde d’éthylène dans un composant d’une matière première supérieur à la lmr¤européenne.,2,2
+R01344,teneur en oxyde d'éthylène dans un composant d'une matière première supérieure à la lmr européenne,2,2
+R01376,retrait de la vente des produits suivants suite à une teneur en oxyde d’éthylène supérieure à la limite maximale de résidus européenne,2,2
+R01418,non-conformité détectée sur un ingrédient (additif) entrant dans la composition du produit fini,7,7
+R01421,présence de listeria monocytogénès,1,1
+R01482,potentielle présence de patuline à un seuil dépassant le seuil maximal réglementaire autorisé.,2,2
+R01531,"par mesure de précaution, du fait de la présence d'oxyde d'éthylène (taux supérieur à la limite autorisé) dans une des matières premières.",2,2
+R01551,présence de listeria < 10 germes / gramme,1,1
+R01553,détection de listeria monocytogenes sur le produit à consommer en l'état,1,1
+R01614,suspicion de présence listeria,1,1
+R01617,risque de contamination microbiologique et d'altération des caractéristiques sensorielles (texture/odeur),1,1
+R01637,contamination d'un des ingrédients à l'oxyde d'éthylène,2,2
+R01667,concentration en oxyde d'éthylène (résidu de pesticide non autorisé) à une teneur supérieure à la réglementation en vigueur.,2,2
+R01706,quantité superieure à la quantité autorisée d'oxyde d'ethylène,2,2
+R01742,suspicion de présence de filaments de plastique souple blanc,3,3
+R01752,un ingrédient (extrait de bambou) contaminé à l'eto (oxyde d'ethylène),2,2
+R01789,présence de salmonella spp/25g ¤présence de listeria monocytogenes /25g,1,1
+R01842,présence d'oxyde d'éthylène dans les produits,2,2
+R01862,presences de contaminants chimiques,2,2
+R01887,présence listéria monocytogènes,1,1
+R01902,présence d'oxyde d'éthylène à une valeur supérieure au seuil règlementaire dans un constituant d'un ingrédient de ces produits,2,2
+R01952,risque potentiel de bris de verre,3,3
+R01967,possible présence de listeria monocytogenes (principe de précaution),1,1
+R01981,trace de listéria dans les produits.,1,1
+R01982,présence d'huile d'arachide dans les produits,4,4
+R02050,erreur d'emballage - contient allergène non étiqueté sur l'emballage,4,4
+R02060,présence d'oxyde d'éthylène dans l'une des matières premières,2,2
+R02061,présence de pesticides dans le produit,2,2
+R02070,rupture de chaîne du froid,6,6
+R02102,présence possible de morceau de verre,3,3
+R02168,"erreur de conditionnement, présence dans le produit d'un allergène noisette non étiqueté sur l’emballage",4,4
+R02170,"présence de traces d'oxyde d'éthylène dans une matière première entrant dans la composition du produit, à une teneur supérieure à la limite règlementaire",2,2
+R02210,contamination à l’oxyde d’éthylène dans la gomme xanthane,2,2
+R02259,présence d'oxyde d'éthylène à une teneur supérieure à la limite règlementaire dans un lot d'additif contenant de la caroube ¤,2,2
+R02276,un ingrédient contaminé à l’eto,2,2
+R02294,suite à une analyse non-conforme : détection de souches stec o26:h11,1,1
+R02310,depassement de la dose d'oxyde d'ethylene dans un des ingredients,2,2
+R02375,présence de nitrites,2,2
+R02404,dépassement des limites autorisées d'oxyde éthylène / 2-choloréthanol,2,2
+R02480,suspicion de contamination bactériologique par salmonelle,1,1
+R02634,présence d'oxyde d'éthylène à un taux supérieur à celui autorisé par la réglementation.,2,2
+R02676,analyse non conforme trace de salmonelles,1,1
+R02812,présence de l'allergène soja alors que celui-ci n'est pas indiqué sur l'emballage.,4,4
+R02840,suspicion listeria monocytogenes,1,1
+R02845,présence de colorant non autorisé par le règlement,2,2
+R03071,présence de corps étranger (métallique),3,3
+R03140,présence d'allergènes (lait et blé) non étiquetés,4,4
+R03150,"allergènes crustaces, soja, ble, lait et mollusques non étiquetés sur l'emballage",4,4
+R03174,listeria monocytogenes (<10 ufc/g),1,1
+R03220,¤détection de trace d'oxyde d'éthylène en quantité supérieure à la limite.,2,2
+R03223,suspicion présence de corps étranger,3,3
+R03401,"/erreur d'étiquetage, dlc indiquée au 07/02 au lieu du 07/06",5,5
+R03421,"présence d'oxyde d'éthylène,pesticide interdit, à faible dose",2,2
+R03500,suspicion de la présence de l’allergène arachides non mentionnées sur l’étiquetage,4,4
+R03550,presence d'un colorant interdit,2,2
+R03555,non-conformité pesticide : la teneur en oxyde d’éthylène présente dans le produit est supérieure à la norme.,2,2
+R03561,suspicion de la présence de listeria monocytogenes,1,1
+R03594,présences de listéria monocytogenes,1,1
+R03631,existence d'un traitement ionisant non signalé sur l'étiquetage,5,5
+R03651,présence de corps étrangers (morceau de plastique souple bleu),3,3
+R03659,suspicion de listéria monocytogenes,1,1
+R03667,suspicion de listeria dans le produit,1,1
+R03691,"présence de benzo(a)pyrène et d'hydrocarbures polycycliques, supérieure à la norme",2,2
+R03779,mesure de précaution en raison d'un risque de corps étranger métallique.,3,3
+R03860,défaut de conservation : goût et odeur désagréables,7,6
+R03889,"la valeur analytique de la matrine s'est avérée supérieure à la limite européenne de 0,01 mg/kg.",2,2
+R03963,présence d'un colorant interdit (e171 - dioxyde de titane),2,2
+R03973,présence d'un colorant interdit e171 (dioxyde de titane),2,2
+R03974,listéria monocytogènes,1,1
+R03997,erreur de dlc : 25/11/2023 au lieu de 25/11/2022,5,5
+R04004,taux ochratoxine a supérieur à la limite autorisée règlementaire,2,2
+R04014,détection en autocontrôle d'escherichia coli o157:h7,1,1
+R04045,dépassement réglementaire du taux de nitrates,2,2
+R04052,présence de bacillus cereus dans une des matières premières du mélange,1,1
+R04229,suspicion de contamination à la listeria,1,1
+R04324,suspicion de présence de morceaux de verre,3,3
+R04361,suspicion de présence de listeria monocytogenes.,1,1
+R04366,détection de la présence de salmonelles,1,1
+R04383,analyse non conforme listeria sur le produit,1,1
+R04400,"détection d'anthraquinone à un taux supérieur à la lmr 0,02mg/kg",2,2
+R04440,ingrédient contaminé par un pesticide,2,2
+R04446,présence de listeria monocytogenens,1,1
+R04455,présence d'allergènes non mentionnés,4,4
+R04503,allergène non déclaré fruits à coque,4,4
+R04504,des autocontrôles ont détecté une présence de listéria monocytogenes.,1,1
+R04550,teneur en chlorpyrifos supérieure à la réglementation européenne dans la noix de kola poudre (matière première composant le complément alimentaire),2,2
+R04597,analyses non conformes,7,7
+R04627,présence de dehp (phthalates).,2,2
+R04634,auto-contrôle ne satisfaisant pas aux essais de stabilité microbiologique,1,1
+R04637,détection de salmonella lors d'un autocontrôle,1,1
+R04665,erreur d’étiquetage engendrant la présence d’un allergène¤non mentionné (soja),4,4
+R04668,présence de corps étranger plastique dur bleu,3,3
+R04685,alerte sur prelevement du 26/05/2023 par le laboratoire [nom retiré]: détection de listéria,1,1
+R04691,analyse indicateur de sécurité sanitaire non satisfaisant,7,7
+R04787,dépassement d'une teneur en métaux lourds (cadmium),2,2
+R04872,incorporation d'acide nicotinique à la place de nicotimanide ayant entrainé un dépassement de la dose maximale autorisée en vitamine b3,2,2
+R05000,présence éventuelle de mycotoxines,2,2
+R05017,dépassement du seuil réglementaire de hap,2,2
+R05033,listeria monocytogenes inférieur à 10,1,1
+R05063,présence de listeria monocytogenes dans le produit.,1,1
+R05073,presence d'histamine suite à analyse de contrôle,2,2
+R05074,e. coli stec o26 et o103,1,1
+R05157,contamination listéria monocytogène,1,1
+R05159,défauts d'étiquetage et un excès de dioxyde de souffre,5,5
+R05167,dépassement de lmr sur la molécule linuron,2,2
+R05172,présence potentielle de morceaux de coques d'amandes,3,3
+R05174,présence de morceaux de plastique mou et blanc dans le produit,3,3
+R05184,détection de listeria monocytogenèse <10,1,1
+R05207,risque de contamination par salmonelles en cas de mauvaise cuisson du produit,1,1
+R05214,rupture potentielle de la chaine du froid,6,6
+R05279,instabilité de conservation présentant un risque de développement microbien,1,6
+R05298,détection du germe listeria monocytogenes,1,1
+R05402,rapport d'analyse avec présence de listeria,1,1
+R05405,présence de gluten dans le produit non étiqueté,4,4
+R05482,détection de la présence de salmonelle,1,1
+R05544,lot non conforme : listéria monocytogènes détecté,1,1
+R05559,taux non conforme de 3-mcpd et de glycidyl esters,2,2
+R05593,détection de salmonelle sur une matière première,1,1
+R05648,dépassement du seuil limite sur l'acide sorbique,2,2
+R05674,taux non conforme d’alcaloïdes pyrrolizidiniques,2,2
+R05678,dépassement du critère d'alerte sur le germe listéria monocytogenes,1,1
+R05707,présence potentielle de mites alimentaires,7,3
+R05736,potentielle présence de corps étranger métallique,3,3
+R05738,présence possible de plastique,3,3
+R05761,risque de contamination par la bactérie listéria,1,1
+R05774,analyse faite sur un produit montrant une teneur en pfoa trop élevée,2,2
+R05835,présence listéria monocytogène,1,1
+R05836,présence de pesticides au delà du seuil réglementaire,2,2
+R05862,présence escherichia coli o103:h2,1,1
+R05865,anomalie d'etiquetage - dlc erronee,5,5
+R05887,escherichia coli non conforme,1,1
+R05905,dépassement de la teneur maximale en contaminant chimique : cadmium,2,2
+R05918,présence de listeria monocitogenese,1,1
+R05929,defaut de fabrication,7,7
+R05977,des autocontrôles ont révélé un problème de dosage du vinaigre dans le produit et une présence de listeria monocytogènes.,7,7
+R05993,présence graines de moutarde et sésame,4,4
+R05999,présence de sésame dans un produit.,4,4
+R06089,présence probable de bruche de la lentille sans danger sanitaire pour le consommateur,7,3
+R06109,présence d'histamine.,2,2
+R06113,produit non conforme,7,7
+R06137,un contrôle a mis en évidence une inversion d'étiquette/contre-étiquette. certains produits contenant des sulfites présentent la mention « sans sulfites ».,4,4
+R06149,risque de présence de l'allergène lait dans le produit,4,4
+R06151,présence de e.coli stec souche o103:h2,1,1
+R06175,analyse non conforme en résidu de traitement vétérinaire,2,2
+R06254,erreur d'étiquetage dlc ¤indiquée 22/08/2024 et 23/08/2024 au lieu du 22/06/2024 et 23/06/2024,5,5
+R06310,suspicion présence de morceau de verre,3,3
+R06315,détection d’escherichia coli o26:h11,1,1
+R06373,une analyse a révélé un résultat positif pour e.coli stec.,1,1
+R06434,présence d'un allergène lait non étiqueté,4,4
+R06451,détection de présence de listeria monocytogènes,1,1
+R06526,detection de listeria,1,1
+R06549,"un contrôle microbiologique a mis en évidence, dans ce produit, la présence de listeria monocytogenes",1,1
+R06564,analyses physico-chimiques non-conformes¤présence de résidus de pesticides,2,2
+R06587,défaut d'operculage pouvant provoquer une altération du produit,6,6
+R06588,défaut d'operculage pouvant engendrer un risque d'altération du produit,6,6
+R06609,un contrôle a mis en évidence la présence de vibrio vulnificus.,1,1
+R06610,présence d'hydrocarbures aromatiques d'huile minérale (moah).,2,2
+R06614,histamine supérieur à 200mg,2,2
+R06617,présence d'une teneur en alcaloïde tropanique trop élevée dans la polenta.,2,2
+R06648,erreur de dlc : produit étiqueté avec une dlc au 19/11/2025 au lieu du 19/11/2024,5,5
+R06777,présence d'alcaloïdes,2,2
+R06788,teneur trop élevée en résidus d'un produit phytopharmaceutique (chlorpyrifos),2,2
+R06841,suspicion de présence de corps étrangers métalliques dans les produits.,3,3
+R06878,presence de salmonella sp.,1,1
+R06892,lysteria monocytogenes,1,1
+R06920,presence de eschérichia coli en cquatité supérieur au seuil réglementaire,1,1
+R07007,suspicion bris de verrre,3,3
+R07060,risque de présence de corps étrangers (plastique),3,3
+R07091,présence de salmonelles détectées sur un lot de matière première,1,1
+R07094,suspicion de présence de listeria monocytogéne,1,1
+R07119,presence elevees pour le chlorpyriphos,2,2
+R07124,"détection de résidu de pesticide non-conforme, présence en excès d'anthraquinone par rapport à la limite autorisé.",2,2
+R07205,teneur en chlorate non conforme aux standards de qualité,2,2
+R07207,présence potentielle d'ochratoxine,2,2
+R07213,erreur d'étiquetage dlc. 01/01/2026 au lieu de 01/02/2025,5,5
+R07218,analyse positive inférieur à 40 a la listéria,1,1
+R07236,teneur en aflatoxine dans la farine supérieur aux limites réglementaires,2,2
+R07316,suspicion de la présence d’escherichia coli,1,1
+R07407,présence de corps étrangers morceaux de bois¤¤,3,3
+R07434,présence de salmonella spp. dépassement des critères de sécurité,1,1
+R07508,"publication de l'arrêté du 15 avril 2025 portant suspension d'importation, d'introduction et de mise sur le marché à titre gratuit ou onéreux en france de compléments alimentaires contenant la plante garcinia cambogia",7,7
+R07554,contamination microbiologique listeria,1,1
+R07569,présence d’escherichia coli stec o103,1,1
+R07602,"anomalie organoleptique (acidité, texture anormale)",7,7
+R07607,présence d’aloe-émodine provenant de l'un des ingrédients.,2,2
+R07664,présence potentiel de cartilage,3,3
+R07679,potentielle présence de cartilage et os,3,3
+R07695,corps étranger : morceaux d'os,3,3
+R07710,erreur d'étiquetage : allergène lait non déclaré,4,4
+R07718,présence potentielle de salmonella. dans un ingrédient utilisé (chocolat lait caramel) – pas de cas de contamination confirmé à ce jour.,1,1
+R07745,présence de escherichia coli en quantité supérieur au seuil de la réglementation,1,1
+R07757,détection de listeria monocytogenes (>100 ufc/g),1,1
+R07770,analyse non conforme taux de cadmium trop eleve,2,2
+R07784,présence de listeria.m < 10 ufc/g,1,1
+R07793,dépassement des limites autorisées de résidus de pesticides,2,2
+R07814,détection listeria monocytogènes,1,1
+R07836,présence de pesticides à un seuil dépassant les limites maximales autorisées.,2,2
+R07850,risque d'un éventuel défaut de stérilisation.,6,6
+R07876,défaut de qualité microbiologique,1,1
+R07910,l'allergène gluten n'est pas mentionné,4,4
+R07985,l’anhydride sulfureux n’est pas indiqué sur l’étiquetage dans la liste des ingrédients du produit.,4,4
+R07994,"présence salmonella, escherichia coli",1,1
+R08006,détection de mycotoxine au-delà du seuil réglementaire,2,2
+R08040,suspicion de contamination à listeria monocytogenes¤,1,1
+R08126,"présence d’ochratoxine a, dépassement de la teneur maximale autorisée le produit est non-conforme.",2,2
+R08129,"présence d’ochratoxine a, dépassement de la teneur maximale autorisée le produit est non-conforme",2,2
+R08229,presence de trace de mollusques non etiquetees,4,4
+R08264,présence de trace de mollusque non étiquetées,4,4
+R08326,présence de listéria inférieure à 10 ufc/g,1,1
+R08392,présence de corps étrangers en plastique,3,3
+R08410,contamination par listéria monocytogènes,1,1
+R08444,suspicion d'e.coli o157:h7,1,1
+R08455,dépassement des niveaux indicatifs en toxines d'alternaria.,2,2
+R08592,présence potentielle morceaux de plastiques durs bleus dans le produit,3,3
+R08610,manque d'indication sur l'allergène 'céleri',4,4
+R08661,présence e.coli stec,1,1
+R08673,détection de salmonella dans 10g d'une barquette du lot,1,1
+R08712,erreur de contre étiquette - allergène sulfite non déclaré,4,4
+R08720,teneurs en ?9-thc (delta 9 tétrahydrocannabinol) dépassant de manière significative de l’arfd,2,2
+R08757,défaut d'étiquetage (dlc erronée incomplète) : 12/2025,5,5
+R08777,présence potentielle de morceaux de plastique durs.,3,3
+R08809,dépassement du seuil réglementaire de pesticide (et absence de données arfd).,2,2
+R08865,défaut de stabilité biologique à 37 °c.,1,6
+R08889,détection de germe listeria monocytogènes,1,1
+R08946,salmonelle détecté suite a un contrôle microbiologique,1,1
+R09118,presence d'escherichia coli,1,1
+R09123,détection listeria monocytogenese,1,1
+R09200,présence potentielle d'e. coli (retrait préventif du fabricant),1,1
+R09344,présence de résidus de produits phytosanitaires à une teneur supérieure aux limites autorisées.,2,2
+R09359,présence de listeria dans le produit,1,1
+R09362,dépassement des limites autorisées d'huiles minérales mosh/moah.,2,2
+R09367,taux d'alcaloïdes d'ergot supérieur à la valeur règlementaire,2,2
+R09372,présence potentielle de corps étrangers plastique,3,3
+R09381,dépassement de la limite maximale de résidus sur les perchlorates,2,2
+R09415,présence e. coli dans l'environnement supérieure aux seuils réglementaires.,1,1
+R09435,un contrôle microbiologique a mis en évidence dans un lot de ce produit la présence de salmonelle,1,1
+R09524,presence de listéria monocytogènes,1,1
+R09584,suspicion de salmonelle suite à auto contrôle,1,1
+R09666,présence d'ochratoxine à un seuil supérieur à la réglementation,2,2
+R09687,présence potentielle d’un pesticide à une teneur supérieure à la règlementation.,2,2
+R09688,une analyse a mis en évidence la présence de listeria monocytogenes dans le produit. ¤,1,1
+R09695,non-conformité chimique,2,2
+R09711,presence de chlorpyrifos,2,2
+R09878,détection de listeria innocua & listeria monocytogenes,1,1
+R09912,detection de salmonella lors de controle interne,1,1
+R09964,"présence de cuivre, de molybdène et de sulfate.",2,2
+R09984,"problème de pasteurisation, mauvais goût du lait",6,6
+R10004,présence listeria sur un produit fini analysé lors d'un autocontrôle,1,1
+R10034,risque microbiologique - présence d'escherichia coli,1,1
+R10035,présence de moutarde non déclarée,4,4
+R10048,non conformité du produit dù à un taux de thc trop élevé,2,2
+R10068,analyses benzo(a)pyrène et hydrocarbures aromatiques polycycliques supérieures aux limites maximales résiduelles.,2,2
+R10079,oeufs contaminé par un résidu de médicament vétérinaire,2,2
+R10080,suspicion d'un problème de sertissage,6,6
+R10099,"suite à un plan de contrôle interne, mise en évidence de traces de produit dangereux pour la santé les equidés.",2,7
+R10145,ce produit présente des traces de moisissures alors que sa date de péremption n’est pas encore atteinte. il est impropre à la consommation.,1,1
+R10154,dépassement de lmr acétamipride,2,2
+R10165,dépassement de la limite autorisée en pesticide (abamectin),2,2
+R10169,développement de moisissure avant ddm,1,1
+R10182,présence de substances médicamenteuses non autorisées.,2,2
+R10195,suite à la présence de la salmonella spp (agent responsable de la salmonellose),1,1
+R10240,contamination du produit à l'histamine,2,2
+R10302,risque potentiel de présence de fragments de bris de verre.,3,3
+R10332,analyse microbiologique non conforme,1,1
+R10368,detection salmonella,1,1
+R10378,risque de morceaux de plastiques dans les produits,3,3
+R10413,défaut maitrise de pasteurisation,6,6
+R10424,suite à la présence de la salmonella spp (agent responsable de la salmonellose)¤,1,1
+R10425,listeria monocytogenes détectée - < 10 ufc / g,1,1
+R10434,absence de garantie du process d'appertisation,6,6
+R10450,non conformité des produits dù à un taux de thc trop élevé conduisant à un dépassement de la dose de référence aiguë en delta 9 thc.,2,2
+R10474,absence validation de barème de stérilisation,6,6
+R10477,suite à présence de salmonella spp,1,1
+R10478,"présence de thc (delta-9-tétrahydrocannabinol) : denrée alimentaire contenant des cannabinoïdes, non autorisée à la vente.",2,2
+R10506,un contrôle à mis en évidence la présence de glycoalcaloïdes dans le produit.,2,2

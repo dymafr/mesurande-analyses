@@ -1,0 +1,11 @@
+salarie,metier,jours_teletravail,entree,sortie,motif,sexe
+E01,Standard,2,2024-03-04,2026-05-15,démission,femme
+E02,Standard,1,2023-09-11,,,homme
+E03,Comptabilité,3,2019-01-14,,,femme
+E04,Comptabilité,2,2021-06-07,2027-01-15,démission,homme
+E05,Standard,,2022-02-21,2026-02-27,démission,homme
+E06,Comptabilité,0,2020-10-05,2026-09-30,démission,femme
+E07,Comptabilité,,2001-04-02,2026-06-30,retraite,homme
+E08,Standard,,2018-11-19,,,femme
+E09,Standard,2,2026-04-13,,,femme
+E10,Comptabilité,1,2020-01-06,2025-11-28,démission,homme

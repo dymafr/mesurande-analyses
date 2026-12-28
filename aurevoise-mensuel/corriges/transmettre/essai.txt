@@ -1,0 +1,1 @@
+* * * * * sh /home/rachid/mesurande-analyses/aurevoise-mensuel/lancer.sh 2027-04

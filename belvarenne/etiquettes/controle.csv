@@ -1,0 +1,101 @@
+fiche,motif,lecteur_a,lecteur_b,retenue,raison,risque_officiel
+R00020,présence d’oxyde d’éthylène à une teneur supérieure à la limite maximale autorisée,2,2,2,,autres contaminants chimiques
+R00212,teneur non-conforme en oxyde d'éthylène,2,2,2,,produits phytosanitaires non autorisés
+R00453,présence de escherichia coli o26:h11,1,1,1,,escherichia coli shiga toxinogène (stec)
+R00585,traces de salmonelles,1,1,1,,salmonella spp (agent responsable de la salmonellose)
+R01121,traces possibles d'oxyde d'éthylène inférieures à la réglementation européenne,2,2,2,,autres contaminants chimiques
+R01426,présence et potentielle présence de listeria monocytogenes,1,1,1,,listeria monocytogenes (agent responsable de la listériose)
+R01431,présence de listeria monocytogénès dans les reblochons,1,1,1,,listeria monocytogenes (agent responsable de la listériose)
+R01556,taux oxyde d'ethylene superieur a la reglementation,2,2,2,,produits phytosanitaires non autorisés
+R01582,contamination résidus d'oxyde d'éthylène,2,2,2,,produits phytosanitaires non autorisés
+R01612,présence de salmonella dans le produit,1,1,1,,salmonella spp (agent responsable de la salmonellose)
+R01851,détection d'oxyde d'éthylène dans des lots de e410 (farine de caroube).,2,2,2,,produits phytosanitaires non autorisés
+R01876,risque de développement d'insecte,7,3,3,"Insecte : un intrus que l'on peut voir, comme un objet",autre risque
+R01928,détection d'un taux d'oxyde éthylène supérieur à la limite autorisée dans l'un des ingrédients composant nos produits.,2,2,2,,dépassement des limites autorisées de pesticides
+R01958,présence d’histamine.¤,2,2,2,,substances allergisantes non déclarées
+R01986,résultats d'analyses non conformes,7,7,7,,salmonella spp (agent responsable de la salmonellose)
+R02011,suite à une alerte européenne concernant la présence d’oxyde d’éthylène à une teneur supérieure à la limite autorisée dans des lots de stabilisants entrant dans la composition du produit.,2,2,2,,autres contaminants chimiques
+R02802,risque de présence de morceaux de plastique dans le produit,3,3,3,,"inertes (verre, métal, plastique, papier, textile…)"
+R03070,presence de pseudomonas fluorescens,1,1,1,,pseudomonas
+R03444,lait impropre à la consommation : caillage du lait à la chauffe et/ou lait acide au goût et à l’odeur à froid,7,7,7,,modifications organoleptiques
+R03573,colorant e110 interdit,2,2,2,,additifs et arômes non autorisés
+R03576,détection de présence de listéria,1,1,1,,listeria monocytogenes (agent responsable de la listériose)
+R03846,non-conformité de l’étanchéité du couvercle provoquant un non-respect de la date de péremption indiquée.,6,6,6,,"défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement"
+R03866,risque de présence de corps étranger plastique et ou métallique,3,3,3,,"inertes (verre, métal, plastique, papier, textile…)"
+R03867,risque de présence de corps étrangers plastiques et/ou métalliques,3,3,3,,"inertes (verre, métal, plastique, papier, textile…)"
+R03881,dépassement lrm (flonicamide),2,2,2,,dépassement des limites autorisées de pesticides
+R03991,résultat d'autocontrôle bactériologique non satisfaisant,1,1,1,,salmonella spp (agent responsable de la salmonellose)
+R04242,mesure de précaution en raison d’un risque d'altération du produit pouvant le rendre impropre à la consommation,7,7,7,,autres contaminants biologiques|modifications organoleptiques
+R04316,concentration en aloe emodin supérieure aux concentrations autorisées,2,2,2,,présence de substance interdite
+R04323,risque de corps étrangers verre (principe de précaution),3,3,3,,"inertes (verre, métal, plastique, papier, textile…)"
+R04442,détection de molécules pesticides,2,2,2,,présence de substance interdite
+R04545,détection salmonella,1,1,1,,salmonella spp (agent responsable de la salmonellose)
+R04572,mise en évidence de listeria monocytogenes (inférieur à 100ufc/g),1,1,1,,listeria monocytogenes (agent responsable de la listériose)
+R04591,risque de corps étrangers (os de poulet),3,3,3,,"inertes (verre, métal, plastique, papier, textile…)"
+R04676,risque de contamination bactérienne pathogène,1,1,1,,salmonella spp (agent responsable de la salmonellose)
+R04878,mise en évidence de la présence d’histamine,2,2,2,,toxines endogènes : histamine
+R05031,mise en évidence de cadmium à un seuil dépassant la limite maximale résiduelle,2,2,2,,"eléments traces métalliques (métaux lourds : plomb, mercure, cadmium...)"
+R05208,"défaut d’étiquetage ne mentionnant pas la présence des allergènes céleri, moutarde et soja",4,4,4,,substances allergisantes non déclarées
+R05289,détection de listéria monocytogenes (<40 ufc/g),1,1,1,,listeria monocytogenes (agent responsable de la listériose)
+R05407,présence de listeria monocytogenes <10,1,1,1,,listeria monocytogenes (agent responsable de la listériose)
+R05756,détection listeria monocytogenes en autocontrôle,1,1,1,,listeria monocytogenes (agent responsable de la listériose)
+R05775,risque de présence de salmonelle dans le produit.,1,1,1,,salmonella spp (agent responsable de la salmonellose)
+R05796,présence de la salmonelle,1,1,1,,salmonella spp (agent responsable de la salmonellose)
+R05800,contaminant chimique,2,2,2,,autres contaminants chimiques
+R05861,présence d'un additif non autorisé,2,2,2,,additifs et arômes non autorisés
+R05897,absence de liste d'ingrédient sur l'étiquette,5,5,5,,substances allergisantes non déclarées
+R05951,détection de listéria monocytogenes.,1,1,1,,listeria monocytogenes (agent responsable de la listériose)
+R05984,présence possible de corps étranger,3,3,3,,"inertes (verre, métal, plastique, papier, textile…)"
+R06116,erreur de dlc. l'année indiquée est 2025 au lieu de 2024,5,5,5,,anomalie d'étiquetage
+R06289,mise en évidence de ecoli o26,1,1,1,,escherichia coli shiga toxinogène (stec)
+R06508,presence de salmonelle sur un lot,1,1,1,,salmonella spp (agent responsable de la salmonellose)
+R06862,dépassement du taux maximum règlementaire pour l'aflatoxine b1,2,2,2,,autres contaminants chimiques
+R06894,absence de date de limite de consommation (dlc) sur l'emballage,5,5,5,,anomalie d'étiquetage
+R06929,niveau eleve histamine,2,2,2,,toxines endogènes : histamine
+R07022,mise en évidence de dépassement de la limite règlementaire de pesticide (oxamyl),2,2,2,,dépassement des limites autorisées de pesticides
+R07044,risque présence listéria,1,1,1,,listeria monocytogenes (agent responsable de la listériose)
+R07047,défaut organoleptique (goût incorrect),7,7,7,,modifications organoleptiques
+R07069,mise en évidence d'une éventuelle présence de listéria monocytogènes.,1,1,1,,listeria monocytogenes (agent responsable de la listériose)
+R07083,presence de listéria monocytogenes,1,1,1,,listeria monocytogenes (agent responsable de la listériose)
+R07298,dosage d'histamine trop élevé,2,2,2,,autres contaminants biologiques
+R07301,suspicion présence salmonelles,1,1,1,,salmonella spp (agent responsable de la salmonellose)
+R07520,suspicion d'histamine,2,2,2,,toxines endogènes : histamine
+R07522,arrêté du ministère de l'agriculture et de la souveraineté alimentaire du 15 avril 2025 suspendant pour un an la mise sur le marché de garcinia cambogia dans les compléments alimentaires.,7,7,7,,autre risque
+R07686,"arrêté du 17 avril, à compter du 18 avril 2025 et pour une durée d’un an, l'importation, l'introduction et la mise sur le marché des compléments alimentaires contenant la plante et les préparations de garcinia cambogia.",7,7,7,,présence de substance interdite
+R07731,dlc erronée imprimée au 28/07/25 au lieu du 28/06/25,5,5,5,,anomalie d'étiquetage
+R07845,non conformité chimique : dépassement limite présence hydrocarbures aromatiques d'huile minérale (législation européenne),2,2,2,,hydrocarbures aromatiques polycycliques
+R08016,risque de présence de corps étrangers inertes.,3,3,3,,"inertes (verre, métal, plastique, papier, textile…)"
+R08032,suspicion de contamination par listeria monocytogenes chez le fournisseur,1,1,1,,listeria monocytogenes (agent responsable de la listériose)
+R08084,présence de salmonella.,1,1,1,,salmonella spp (agent responsable de la salmonellose)
+R08096,risque de contamination salmonelle par consommation du lot 1 fr vef 01,1,1,1,,salmonella spp (agent responsable de la salmonellose)
+R08118,présence de traces de mollusque non étiquetées,4,4,4,,substances allergisantes non déclarées
+R08134,mise en évidence d’un défaut d’étanchéité (micro-fuites),6,6,6,,"défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement"
+R08136,"présence d’ochratoxine a, dépassement de la teneur maximale autorisée. le produit est non-conforme.",2,2,2,,autres contaminants chimiques
+R08315,taux de listéria supérieur à la norme,1,1,1,,listeria monocytogenes (agent responsable de la listériose)
+R08422,présence d'e.coli stec o103:h2,1,1,1,,escherichia coli shiga toxinogène (stec)
+R08433,absence de la liste d'ingrédients. présence d'allergènes non mentionnés,4,4,4,,substances allergisantes non déclarées
+R08632,détection de métaux lourds à une valeur supérieur à la réglementation,2,2,2,,"eléments traces métalliques (métaux lourds : plomb, mercure, cadmium...)"
+R08680,taux de dioxines/pcb non-conforme vis à vis de la réglementation,2,2,2,,dioxines polychlorobiphényles
+R08706,dépassement des limites maximales de résidus de pesticides,2,2,2,,dépassement des limites autorisées de pesticides
+R08795,taux d'acide hydrocyanique supérieur à la limite conseillée.,2,2,2,,autres contaminants chimiques
+R09041,présence de salmonella et de pseudomonas spp présomptifs en quantité importante,1,1,1,,pseudomonas|salmonella spp (agent responsable de la salmonellose)
+R09044,mise en évidence de la présence de la bactérie listeria monocytogenes,1,1,1,,listeria monocytogenes (agent responsable de la listériose)
+R09116,présence de listeria monocytogénese,1,1,1,,listeria monocytogenes (agent responsable de la listériose)
+R09167,suite à la présence de listéria monocytogene,1,1,1,,listeria monocytogenes (agent responsable de la listériose)
+R09196,suspicion de la présence d'un corps étranger métallique.,3,3,3,,"inertes (verre, métal, plastique, papier, textile…)"
+R09206,suspension agrément sanitaire - perte de maîtrise,7,7,7,,autre risque
+R09376,suspicion d’un risque de présence de morceaux de corps étrangers métalliques¤,3,3,3,,"inertes (verre, métal, plastique, papier, textile…)"
+R09390,dépassement possible des niveaux indicatifs en toxines d'alternaria,2,2,2,,autres contaminants chimiques
+R09583,potentiel risque de bris de verre,3,3,3,,"inertes (verre, métal, plastique, papier, textile…)"
+R09587,défaut de maîtrise des barèmes de pasteurisation,6,6,6,,"défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement"
+R09594,dépassement de la limite autorisée en pesticide (flonicamide),2,2,2,,dépassement des limites autorisées de pesticides
+R09632,"le produit présente un défaut d’étanchéité, ce qui peut entraîner une dégradation organoleptique du produit.",6,6,6,,"défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement"
+R09712,il ne peut être exclu que le produit contienne des noix de cajou (allergène non étiqueté sur l'emballage du produit).,4,4,4,,substances allergisantes non déclarées
+R09854,suite à la présence de substances allergisantes: histamine,2,2,2,,toxines endogènes : histamine
+R10063,dépassement du seuil réglementaire des limites maximales de résidus phytosanitaires.,2,2,2,,dépassement des limites autorisées de pesticides
+R10156,"suite à une suspicion de risque microbiologique, risque de gonflement",1,1,1,,"défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement"
+R10233,détection e.coli o157h7,1,1,1,,escherichia coli shiga toxinogène (stec)
+R10242,suspicion de défaut de conditionnement,6,6,6,,"défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement"
+R10289,mise en évidence de la présence de sulfites non mentionnés sur l’étiquetage,4,4,4,,substances allergisantes non déclarées
+R10335,"les produits ne possèdent pas de compostions, il manque les allergènes présents dans les produits.",4,4,4,,substances allergisantes non déclarées
+R10490,teneur en aflatoxine b1 supérieure à la limite réglementaire.,2,2,2,,aflatoxines
